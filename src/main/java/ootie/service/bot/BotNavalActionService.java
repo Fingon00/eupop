@@ -1,8 +1,15 @@
 package ootie.service.bot;
 
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
 import lombok.experimental.UtilityClass;
 import ootie.game.Game;
 import ootie.game.Player;
+import ootie.image.Mapper;
+import ootie.message.MessageHelper;
+import ootie.model.SeazoneModel;
 
 @UtilityClass
 public class BotNavalActionService {
@@ -32,12 +39,13 @@ public class BotNavalActionService {
                 }
             }
         }
-
         return resolved;
     }
 
     public static boolean placeShipNode(Player bot, Game game, String seazoneID) {
-        // TODO: Place ship in such a sea zone
+        int[] ships = {1,0};
+        bot.getLightShips().put(seazoneID, ships);
+        MessageHelper.sendMessageToChannel(game.getMainGameChannel(), bot.getRepresentation()+" placed a light ship in "+seazoneID);
         return pirateNode(bot, game, true);
     }
 
@@ -49,6 +57,34 @@ public class BotNavalActionService {
         } else {
             return tradeCardNode(bot, game, placedShip);
         }
+    }
+
+
+    public static String getPrefferedSeaZone(List<String> seazones){
+        List<String> noTradeNode = new ArrayList<>();
+        List<String> oneTradeNode = new ArrayList<>();
+        List<String> twoTradeNode = new ArrayList<>();
+        for(String sz : seazones){
+            SeazoneModel szM = Mapper.getSeazones().get(sz);
+            if(szM.getAdjacentTradeNodes().size() == 0){
+                noTradeNode.add(sz);
+            }
+            if(szM.getAdjacentTradeNodes().size() == 1){
+                oneTradeNode.add(sz);
+            }
+            if(szM.getAdjacentTradeNodes().size() == 2){
+                twoTradeNode.add(sz);
+            }
+        }
+        Collections.sort(twoTradeNode);
+        if(!twoTradeNode.isEmpty()){
+            return twoTradeNode.getFirst();
+        }
+        Collections.sort(oneTradeNode);
+        if(!oneTradeNode.isEmpty()){
+            return oneTradeNode.getFirst();
+        }
+        return noTradeNode.getFirst();
     }
 
     public static boolean tradeCardNode(Player bot, Game game, boolean placedShip) {

@@ -4,7 +4,9 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+
 import javax.annotation.Nullable;
+
 import lombok.Data;
 
 @Data
@@ -59,6 +61,8 @@ public class PlayerProperties {
     private List<String> smallProvinces = new ArrayList<>();
     private List<String> vassalProvinces = new ArrayList<>();
     private List<String> unrestProvinces = new ArrayList<>();
+    private List<String> rebelSiegedProvinces = new ArrayList<>();
+    private List<String> occupiedProvinces = new ArrayList<>();
     private List<String> coredAreas = new ArrayList<>();
     private List<String> botFocusCubes = new ArrayList<>();
     private List<String> actionCards = new ArrayList<>();

@@ -3,7 +3,11 @@ package ootie.game;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
+
 import javax.annotation.Nullable;
+
+import org.apache.commons.lang3.StringUtils;
+
 import lombok.Getter;
 import net.dv8tion.jda.api.entities.channel.concrete.TextChannel;
 import net.dv8tion.jda.api.entities.channel.concrete.ThreadChannel;
@@ -14,6 +18,7 @@ import ootie.discord.utility.DiscordChannelUtility;
 import ootie.discord.utility.DiscordErrorUtility;
 import ootie.discord.utility.DiscordThreadUtility;
 import ootie.helpers.Constants;
+import ootie.helpers.Helper;
 import ootie.image.Mapper;
 import ootie.logging.BotLogger;
 import ootie.logging.LogOrigin;
@@ -22,7 +27,6 @@ import ootie.model.AreaModel;
 import ootie.model.ProvinceModel;
 import ootie.service.bot.BotConvertActionService;
 import ootie.service.image.FileUploadService;
-import org.apache.commons.lang3.StringUtils;
 
 public class Player extends PlayerProperties {
 
@@ -123,7 +127,7 @@ public class Player extends PlayerProperties {
     public List<String> getCoreableAreas() {
         List<String> areas = new ArrayList<>();
         for (String province : getAllProvinces()) {
-            AreaModel area = BotConvertActionService.getAreaByProvince(province);
+            AreaModel area = Helper.getAreaByProvince(province);
             if (area.getProvinces().size() == 1) {
                 continue;
             }
@@ -300,6 +304,16 @@ public class Player extends PlayerProperties {
     }
 
     public String getRepresentation() {
+        if(isBot() && getRealm() != null){
+            return getRealm()+"Bot";
+        }
+        return getUserName();
+    }
+
+    public String getPing() {
+        if(isBot() && getRealm() != null){
+            return getRealm()+"Bot";
+        }
         return "<@" + getUserID() + ">";
     }
 

@@ -11,7 +11,9 @@ import java.util.stream.Collectors;
 import net.dv8tion.jda.api.entities.Guild;
 import net.dv8tion.jda.api.entities.channel.concrete.TextChannel;
 import net.dv8tion.jda.api.entities.channel.unions.DefaultGuildChannelUnion;
+import ootie.image.Mapper;
 import ootie.logging.BotLogger;
+import ootie.model.AreaModel;
 
 public final class Helper {
 
@@ -66,6 +68,15 @@ public final class Helper {
                     .getUrl();
         }
         return "Whoops invalid url. Have one of the players on the server generate an invite";
+    }
+
+    public static AreaModel getAreaByProvince(String province) {
+        for (AreaModel a : Mapper.getAreas().values()) {
+            if (a.getProvinces().contains(province)) {
+                return a;
+            }
+        }
+        return null;
     }
 
     public static double median(Collection<? extends Number> numbers) {

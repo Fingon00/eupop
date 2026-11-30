@@ -2,9 +2,11 @@ package ootie.service.bot;
 
 import java.util.HashMap;
 import java.util.Map;
+
 import lombok.experimental.UtilityClass;
 import ootie.game.Game;
 import ootie.game.Player;
+import ootie.helpers.Helper;
 import ootie.image.Mapper;
 import ootie.model.AreaModel;
 
@@ -89,14 +91,6 @@ public class BotConvertActionService {
         return preferredArea;
     }
 
-    public static AreaModel getAreaByProvince(String province) {
-        for (AreaModel a : Mapper.getAreas().values()) {
-            if (a.getProvinces().contains(province)) {
-                return a;
-            }
-        }
-        return null;
-    }
 
     public static Map<String, String> getAreasWithRD(Player player, Game game) {
         Map<String, String> areasWithRD = new HashMap<>();
@@ -105,7 +99,7 @@ public class BotConvertActionService {
             stateReligion = "Catholic";
         }
         for (String province : player.getAllProvinces()) {
-            AreaModel area = getAreaByProvince(province);
+            AreaModel area = Helper.getAreaByProvince(province);
             String areaReligion = area.getStartingReligion1444();
             if (area.getProvinces().size() == 1) {
                 continue;
