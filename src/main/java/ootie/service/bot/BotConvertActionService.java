@@ -2,7 +2,6 @@ package ootie.service.bot;
 
 import java.util.HashMap;
 import java.util.Map;
-
 import lombok.experimental.UtilityClass;
 import ootie.game.Game;
 import ootie.game.Player;
@@ -90,7 +89,6 @@ public class BotConvertActionService {
         }
         return preferredArea;
     }
-
 
     public static Map<String, String> getAreasWithRD(Player player, Game game) {
         Map<String, String> areasWithRD = new HashMap<>();

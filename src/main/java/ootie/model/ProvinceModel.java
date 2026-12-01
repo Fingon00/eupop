@@ -12,9 +12,11 @@ public class ProvinceModel implements ModelInterface, EmbeddableModel {
     private int x;
     private int y;
     private String realm1444;
+    private Integer territoryNumber;
     private String realm1618;
     private boolean capital;
     private boolean isLarge;
+    private boolean isPort;
     private ComponentSource source = ComponentSource.base;
 
     @Override

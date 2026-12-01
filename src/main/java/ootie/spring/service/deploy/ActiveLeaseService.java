@@ -211,7 +211,6 @@ public class ActiveLeaseService {
         }
     }
 
-    // TODO: Can we avoid littering these throughout the code?
     public static boolean shouldCurrentProcessRunScheduledWork() {
         try {
             ActiveLeaseService activeLeaseService = SpringContext.getBean(ActiveLeaseService.class);

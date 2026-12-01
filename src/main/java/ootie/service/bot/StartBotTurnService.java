@@ -82,7 +82,7 @@ public class StartBotTurnService {
                 // TODO: This
             }
             case "Naval" -> {
-                // TODO: This
+                return BotNavalActionService.navalAction(bot, game);
             }
             case "Explore" -> {
                 return BotExploreActionService.exploreAction(bot, game);

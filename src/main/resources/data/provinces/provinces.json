@@ -4,7 +4,7 @@
     "x": 571,
     "y": 1550,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Timbuktu",
     "realm1618": "Unknown",
     "large": false
   },
@@ -13,7 +13,7 @@
     "x": 686,
     "y": 1731,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Benin",
     "realm1618": "Unknown",
     "large": false
   },
@@ -22,7 +22,7 @@
     "x": 671,
     "y": 1607,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Songhai",
     "realm1618": "Unknown",
     "large": false
   },
@@ -31,7 +31,7 @@
     "x": 1017,
     "y": 1679,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Ethiopia",
     "realm1618": "Unknown",
     "large": false
   },
@@ -40,7 +40,7 @@
     "x": 1100,
     "y": 1670,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Adal",
     "realm1618": "Unknown",
     "large": false
   },
@@ -49,7 +49,8 @@
     "x": 585,
     "y": 1724,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Portugal",
     "large": false
   },
@@ -58,7 +59,7 @@
     "x": 495,
     "y": 1668,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Mali",
     "realm1618": "Unknown",
     "large": false
   },
@@ -67,7 +68,7 @@
     "x": 946,
     "y": 2000,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Mutapa",
     "realm1618": "Unknown",
     "large": false
   },
@@ -76,7 +77,7 @@
     "x": 1030,
     "y": 1917,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Kilwa",
     "realm1618": "Portugal",
     "large": false
   },
@@ -85,7 +86,7 @@
     "x": 759,
     "y": 1664,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Katsina",
     "realm1618": "Unknown",
     "large": false
   },
@@ -94,7 +95,7 @@
     "x": 772,
     "y": 1851,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Kongo",
     "realm1618": "Portugal",
     "large": true
   },
@@ -103,7 +104,7 @@
     "x": 1090,
     "y": 1771,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Ajuuraan",
     "realm1618": "Unknown",
     "large": false
   },
@@ -121,7 +122,8 @@
     "x": 774,
     "y": 1982,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Portugal",
     "large": false
   },
@@ -130,7 +132,7 @@
     "x": 1111,
     "y": 1999,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Madagascar",
     "realm1618": "Unknown",
     "large": false
   },
@@ -139,7 +141,7 @@
     "x": 933,
     "y": 1821,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Central Africa",
     "realm1618": "Unknown",
     "large": false
   },
@@ -148,7 +150,8 @@
     "x": 929,
     "y": 2118,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Unknown",
     "large": false
   },
@@ -157,7 +160,8 @@
     "x": 837,
     "y": 2156,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Unknown",
     "large": false
   },
@@ -166,7 +170,8 @@
     "x": 1117,
     "y": 855,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Portugal",
     "large": false
   },
@@ -175,7 +180,8 @@
     "x": 1120,
     "y": 962,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Portugal",
     "large": false
   },
@@ -184,7 +190,8 @@
     "x": 1077,
     "y": 1074,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Portugal",
     "large": false
   },
@@ -193,7 +200,8 @@
     "x": 916,
     "y": 885,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 3,
     "realm1618": "Unknown",
     "large": false
   },
@@ -202,7 +210,7 @@
     "x": 582,
     "y": 657,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Aztec",
     "realm1618": "Spain I (Castile)",
     "large": true
   },
@@ -211,7 +219,7 @@
     "x": 693,
     "y": 684,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Central America",
     "realm1618": "Spain I (Castile)",
     "large": true
   },
@@ -220,7 +228,8 @@
     "x": 837,
     "y": 753,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Spain I (Castile)",
     "large": false
   },
@@ -229,7 +238,8 @@
     "x": 946,
     "y": 773,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Netherlands",
     "large": false
   },
@@ -238,7 +248,8 @@
     "x": 633,
     "y": 528,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Unknown",
     "large": false
   },
@@ -247,7 +258,8 @@
     "x": 772,
     "y": 456,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Unknown",
     "large": false
   },
@@ -256,7 +268,8 @@
     "x": 729,
     "y": 563,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Spain I (Castile)",
     "large": false
   },
@@ -265,7 +278,8 @@
     "x": 811,
     "y": 638,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Spain I (Castile)",
     "large": false
   },
@@ -274,7 +288,8 @@
     "x": 669,
     "y": 276,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 3,
     "realm1618": "Unknown",
     "large": false
   },
@@ -283,7 +298,8 @@
     "x": 786,
     "y": 331,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Unknown",
     "large": false
   },
@@ -292,7 +308,8 @@
     "x": 685,
     "y": 404,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Unknown",
     "large": false
   },
@@ -301,7 +318,8 @@
     "x": 867,
     "y": 416,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Unknown",
     "large": false
   },
@@ -310,7 +328,7 @@
     "x": 821,
     "y": 961,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Inca",
     "realm1618": "Spain I (Castile)",
     "large": true
   },
@@ -319,7 +337,7 @@
     "x": 894,
     "y": 1027,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Inca",
     "realm1618": "Spain I (Castile)",
     "large": false
   },
@@ -328,7 +346,8 @@
     "x": 1006,
     "y": 967,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 3,
     "realm1618": "Unknown",
     "large": false
   },
@@ -337,7 +356,8 @@
     "x": 937,
     "y": 1159,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Spain I (Castile)",
     "large": false
   },
@@ -346,7 +366,8 @@
     "x": 566,
     "y": 413,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Unknown",
     "large": false
   },
@@ -355,7 +376,8 @@
     "x": 484,
     "y": 536,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Unknown",
     "large": false
   },
@@ -364,7 +386,7 @@
     "x": 830,
     "y": 1171,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Inca",
     "realm1618": "Spain I (Castile)",
     "large": false
   },
@@ -373,7 +395,7 @@
     "x": 761,
     "y": 862,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Inca",
     "realm1618": "Spain I (Castile)",
     "large": false
   },
@@ -391,7 +413,7 @@
     "x": 522,
     "y": 2762,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Yemen",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -400,7 +422,7 @@
     "x": 989,
     "y": 2831,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Vijayanagar",
     "realm1618": "Unknown",
     "large": false
   },
@@ -409,7 +431,7 @@
     "x": 1119,
     "y": 2637,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Bengal",
     "realm1618": "Unknown",
     "large": false
   },
@@ -418,7 +440,7 @@
     "x": 875,
     "y": 2630,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Gujarat",
     "realm1618": "Unknown",
     "large": false
   },
@@ -427,7 +449,7 @@
     "x": 1035,
     "y": 2571,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Delhi",
     "realm1618": "Unknown",
     "large": false
   },
@@ -436,7 +458,7 @@
     "x": 951,
     "y": 2505,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Delhi",
     "realm1618": "Unknown",
     "large": false
   },
@@ -445,7 +467,7 @@
     "x": 982,
     "y": 2707,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Vijayanagar",
     "realm1618": "Unknown",
     "large": false
   },
@@ -454,7 +476,7 @@
     "x": 767,
     "y": 2384,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Transoxiana",
     "realm1618": "Unknown",
     "large": false
   },
@@ -463,7 +485,7 @@
     "x": 596,
     "y": 2449,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Ajam",
     "realm1618": "Unknown",
     "large": false
   },
@@ -472,7 +494,7 @@
     "x": 914,
     "y": 2749,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Bijapur",
     "realm1618": "Portugal",
     "large": false
   },
@@ -481,7 +503,7 @@
     "x": 645,
     "y": 2568,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Fars",
     "realm1618": "Unknown",
     "large": false
   },
@@ -490,7 +512,7 @@
     "x": 816,
     "y": 2479,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Timurids",
     "realm1618": "Unknown",
     "large": false
   },
@@ -499,7 +521,7 @@
     "x": 712,
     "y": 2488,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Timurids",
     "realm1618": "Unknown",
     "large": false
   },
@@ -508,7 +530,7 @@
     "x": 769,
     "y": 2587,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Baluchistan",
     "realm1618": "Unknown",
     "large": false
   },
@@ -517,7 +539,7 @@
     "x": 525,
     "y": 2504,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Mushasha",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -526,7 +548,7 @@
     "x": 534,
     "y": 2614,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Najd",
     "realm1618": "Unknown",
     "large": false
   },
@@ -535,7 +557,7 @@
     "x": 671,
     "y": 2372,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Uzbek",
     "realm1618": "Unknown",
     "large": false
   },
@@ -544,7 +566,7 @@
     "x": 677,
     "y": 2666,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Hormuz",
     "realm1618": "Portugal",
     "large": false
   },
@@ -553,7 +575,7 @@
     "x": 639,
     "y": 3229,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Ming",
     "realm1618": "Unknown",
     "large": false
   },
@@ -562,7 +584,7 @@
     "x": 618,
     "y": 3086,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Ming",
     "realm1618": "Unknown",
     "large": false
   },
@@ -571,7 +593,7 @@
     "x": 930,
     "y": 3131,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Japan",
     "realm1618": "Unknown",
     "large": false
   },
@@ -580,7 +602,7 @@
     "x": 745,
     "y": 3175,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Ming",
     "realm1618": "Unknown",
     "large": false
   },
@@ -589,7 +611,7 @@
     "x": 590,
     "y": 3493,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Malacca",
     "realm1618": "Portugal",
     "large": false
   },
@@ -598,7 +620,7 @@
     "x": 568,
     "y": 3358,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Ayutthaya",
     "realm1618": "Unknown",
     "large": false
   },
@@ -607,7 +629,7 @@
     "x": 481,
     "y": 3286,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Ava",
     "realm1618": "Unknown",
     "large": false
   },
@@ -616,7 +638,8 @@
     "x": 574,
     "y": 3603,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Unknown",
     "large": false
   },
@@ -625,7 +648,8 @@
     "x": 832,
     "y": 3544,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Netherlands",
     "large": false
   },
@@ -634,7 +658,7 @@
     "x": 675,
     "y": 3628,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Majapahit",
     "realm1618": "Unknown",
     "large": false
   },
@@ -643,7 +667,8 @@
     "x": 1057,
     "y": 3603,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 3,
     "realm1618": "Unknown",
     "large": false
   },
@@ -652,7 +677,7 @@
     "x": 533,
     "y": 3172,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Ming",
     "realm1618": "Unknown",
     "large": false
   },
@@ -661,7 +686,8 @@
     "x": 816,
     "y": 3348,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Spain I (Castile)",
     "large": false
   },
@@ -670,7 +696,7 @@
     "x": 707,
     "y": 3482,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Brunei",
     "realm1618": "Unknown",
     "large": false
   },
@@ -679,7 +705,7 @@
     "x": 723,
     "y": 3024,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Ming",
     "realm1618": "Unknown",
     "large": false
   },
@@ -688,7 +714,7 @@
     "x": 1013,
     "y": 3059,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Japan",
     "realm1618": "Unknown",
     "large": false
   },
@@ -697,7 +723,7 @@
     "x": 856,
     "y": 3065,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Korea",
     "realm1618": "Unknown",
     "large": false
   },
@@ -706,7 +732,7 @@
     "x": 509,
     "y": 3514,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Pasai",
     "realm1618": "Unknown",
     "large": false
   },
@@ -715,7 +741,8 @@
     "x": 823,
     "y": 3657,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Netherlands",
     "large": false
   },
@@ -724,7 +751,8 @@
     "x": 940,
     "y": 3559,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Unknown",
     "large": false
   },
@@ -733,7 +761,8 @@
     "x": 1136,
     "y": 3857,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Unknown",
     "large": false
   },
@@ -742,7 +771,8 @@
     "x": 1049,
     "y": 3948,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Unknown",
     "large": false
   },
@@ -751,7 +781,8 @@
     "x": 786,
     "y": 3905,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 2,
     "realm1618": "Unknown",
     "large": false
   },
@@ -760,7 +791,8 @@
     "x": 6074,
     "y": 270,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Russia",
     "large": false
   },
@@ -769,7 +801,7 @@
     "x": 5965,
     "y": 408,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Uzbek",
     "realm1618": "Russia",
     "large": false
   },
@@ -778,7 +810,7 @@
     "x": 5783,
     "y": 423,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Golden Horde",
     "realm1618": "Russia",
     "large": true
   },
@@ -787,7 +819,7 @@
     "x": 5797,
     "y": 567,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Nogai",
     "realm1618": "Unknown",
     "large": false
   },
@@ -796,7 +828,8 @@
     "x": 5869,
     "y": 278,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Russia",
     "large": false
   },
@@ -805,7 +838,8 @@
     "x": 6302,
     "y": 375,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Unknown",
     "large": false
   },
@@ -814,7 +848,8 @@
     "x": 6505,
     "y": 396,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Territory",
+    "territoryNumber": 1,
     "realm1618": "Unknown",
     "large": false
   },
@@ -823,7 +858,7 @@
     "x": 6149,
     "y": 512,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Oirat",
     "realm1618": "Unknown",
     "large": false
   },
@@ -832,7 +867,7 @@
     "x": 6301,
     "y": 578,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Mongolia",
     "realm1618": "Unknown",
     "large": false
   },
@@ -841,7 +876,7 @@
     "x": 6408,
     "y": 589,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Manchu",
     "realm1618": "Unknown",
     "large": false
   },
@@ -850,7 +885,7 @@
     "x": 6502,
     "y": 594,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Manchu",
     "realm1618": "Unknown",
     "large": false
   },
@@ -859,7 +894,7 @@
     "x": 6054,
     "y": 596,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Chagatai",
     "realm1618": "Unknown",
     "large": false
   },
@@ -868,7 +903,7 @@
     "x": 6054,
     "y": 596,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Chagatai",
     "realm1618": "Unknown",
     "large": false
   },
@@ -877,7 +912,7 @@
     "x": 5921,
     "y": 563,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Uzbek",
     "realm1618": "Unknown",
     "large": false
   },
@@ -922,7 +957,7 @@
     "x": 3396,
     "y": 2700,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Genoa",
     "realm1618": "Unknown",
     "large": false
   },
@@ -931,7 +966,7 @@
     "x": 3653,
     "y": 2815,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Florence",
     "realm1618": "Unknown",
     "large": false
   },
@@ -949,7 +984,7 @@
     "x": 2448,
     "y": 3169,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Aragon",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -976,7 +1011,7 @@
     "x": 3129,
     "y": 2507,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Savoy",
     "realm1618": "Unknown",
     "large": false
   },
@@ -985,7 +1020,7 @@
     "x": 3151,
     "y": 2120,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Lorraine",
     "realm1618": "Unknown",
     "large": false
   },
@@ -994,7 +1029,7 @@
     "x": 3190,
     "y": 2379,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Switzerland",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1012,7 +1047,7 @@
     "x": 3395,
     "y": 2510,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Milan",
     "realm1618": "Spain II (Aragon)",
     "large": true
   },
@@ -1030,7 +1065,7 @@
     "x": 3987,
     "y": 2634,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Croatia",
     "realm1618": "Austria",
     "large": false
   },
@@ -1057,7 +1092,7 @@
     "x": 3990,
     "y": 1956,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Bohemia",
     "realm1618": "Austria",
     "large": false
   },
@@ -1075,7 +1110,7 @@
     "x": 3678,
     "y": 1665,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Magdeburg",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1084,7 +1119,7 @@
     "x": 3398,
     "y": 1876,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Frankfurt",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1093,7 +1128,7 @@
     "x": 3517,
     "y": 3611,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Tunis",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -1102,7 +1137,7 @@
     "x": 1737,
     "y": 3795,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Morocco",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1111,7 +1146,7 @@
     "x": 2391,
     "y": 3709,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Tlemcen",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -1120,7 +1155,7 @@
     "x": 2972,
     "y": 2312,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Burgundy",
     "realm1618": "France",
     "large": true
   },
@@ -1138,7 +1173,7 @@
     "x": 4253,
     "y": 2156,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Hungary",
     "realm1618": "Austria",
     "large": false
   },
@@ -1147,7 +1182,7 @@
     "x": 3714,
     "y": 2044,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Bavaria",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1165,7 +1200,7 @@
     "x": 4169,
     "y": 1865,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Silesia",
     "realm1618": "Austria",
     "large": false
   },
@@ -1174,7 +1209,7 @@
     "x": 2160,
     "y": 1085,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Scotland",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1183,7 +1218,7 @@
     "x": 2222,
     "y": 899,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Scotland",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1192,7 +1227,7 @@
     "x": 3230,
     "y": 585,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Norway",
     "realm1618": "Denmark",
     "large": false
   },
@@ -1201,7 +1236,7 @@
     "x": 3670,
     "y": 313,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Norway",
     "realm1618": "Denmark",
     "large": false
   },
@@ -1210,7 +1245,7 @@
     "x": 3648,
     "y": 1423,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Lubeck",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1237,7 +1272,7 @@
     "x": 3509,
     "y": 1488,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Hamburg",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1282,7 +1317,7 @@
     "x": 2739,
     "y": 2987,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Aragon",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -1291,7 +1326,7 @@
     "x": 3958,
     "y": 3503,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Aragon",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -1300,7 +1335,7 @@
     "x": 3955,
     "y": 3166,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Naples",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -1318,7 +1353,7 @@
     "x": 2250,
     "y": 2107,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Brittany",
     "realm1618": "France",
     "large": false
   },
@@ -1327,7 +1362,7 @@
     "x": 4241,
     "y": 2899,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Ragusa",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1345,7 +1380,7 @@
     "x": 3103,
     "y": 1840,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Liege",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1354,7 +1389,7 @@
     "x": 3648,
     "y": 2949,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Siena",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1363,7 +1398,7 @@
     "x": 4348,
     "y": 2302,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Hungary",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -1381,7 +1416,7 @@
     "x": 3876,
     "y": 1917,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Bohemia",
     "realm1618": "Austria",
     "large": false
   },
@@ -1399,7 +1434,7 @@
     "x": 2083,
     "y": 3979,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Morocco",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1408,7 +1443,7 @@
     "x": 1707,
     "y": 3930,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Morocco",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1417,7 +1452,7 @@
     "x": 3708,
     "y": 2195,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Bavaria",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1426,7 +1461,7 @@
     "x": 4333,
     "y": 1560,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Teutonic Order",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -1444,7 +1479,7 @@
     "x": 4333,
     "y": 1393,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Teutonic Order",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -1480,7 +1515,7 @@
     "x": 2950,
     "y": 1923,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Netherlands",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -1489,7 +1524,7 @@
     "x": 3265,
     "y": 2343,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Switzerland",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1516,7 +1551,7 @@
     "x": 2304,
     "y": 2777,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Navarra",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -1525,7 +1560,7 @@
     "x": 2304,
     "y": 2236,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Brittany",
     "realm1618": "France",
     "large": false
   },
@@ -1543,7 +1578,7 @@
     "x": 4002,
     "y": 1458,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Pomerania",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1552,7 +1587,7 @@
     "x": 3874,
     "y": 1813,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Saxony",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1561,7 +1596,7 @@
     "x": 3542,
     "y": 1735,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Brunswick",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1597,7 +1632,7 @@
     "x": 2087,
     "y": 968,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Scotland",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1615,7 +1650,7 @@
     "x": 1772,
     "y": 1506,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Leinster",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1624,7 +1659,7 @@
     "x": 3800,
     "y": 3964,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Mamluks",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -1651,7 +1686,7 @@
     "x": 3377,
     "y": 1519,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Bremen",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1678,7 +1713,7 @@
     "x": 3665,
     "y": 649,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Norway",
     "realm1618": "Denmark",
     "large": false
   },
@@ -1714,7 +1749,7 @@
     "x": 3632,
     "y": 2010,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Nuremberg",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1723,7 +1758,7 @@
     "x": 3396,
     "y": 1993,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Mainz",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1741,7 +1776,7 @@
     "x": 3735,
     "y": 2708,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Ferrara",
     "realm1618": "Papal States",
     "large": false
   },
@@ -1750,7 +1785,7 @@
     "x": 4295,
     "y": 2623,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Bosnia",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -1759,7 +1794,7 @@
     "x": 3803,
     "y": 2243,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Salzburg",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1786,7 +1821,7 @@
     "x": 1875,
     "y": 4003,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Morocco",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1822,7 +1857,7 @@
     "x": 3279,
     "y": 2046,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Palatinate",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1831,7 +1866,7 @@
     "x": 3100,
     "y": 2831,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Provence",
     "realm1618": "France",
     "large": true
   },
@@ -1840,7 +1875,7 @@
     "x": 3257,
     "y": 2622,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Savoy",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1867,7 +1902,7 @@
     "x": 4186,
     "y": 3100,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Naples",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -1903,7 +1938,7 @@
     "x": 1761,
     "y": 1192,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Tyrone",
     "realm1618": "England",
     "large": false
   },
@@ -1948,7 +1983,7 @@
     "x": 4151,
     "y": 2496,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Croatia",
     "realm1618": "Austria",
     "large": false
   },
@@ -1966,7 +2001,7 @@
     "x": 1999,
     "y": 1145,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Scotland",
     "realm1618": "Unknown",
     "large": false
   },
@@ -1975,7 +2010,7 @@
     "x": 1625,
     "y": 1558,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Desmond",
     "realm1618": "England",
     "large": false
   },
@@ -2011,7 +2046,7 @@
     "x": 2765,
     "y": 1895,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Netherlands",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -2020,7 +2055,7 @@
     "x": 2670,
     "y": 1879,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "France",
     "realm1618": "France",
     "large": false
   },
@@ -2029,7 +2064,7 @@
     "x": 2480,
     "y": 2302,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "France",
     "realm1618": "France",
     "large": false
   },
@@ -2047,7 +2082,7 @@
     "x": 2071,
     "y": 3762,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Morocco",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2056,7 +2091,7 @@
     "x": 1883,
     "y": 3654,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Morocco",
     "realm1618": "Portugal",
     "large": false
   },
@@ -2065,7 +2100,7 @@
     "x": 3342,
     "y": 3941,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Tunis",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -2074,7 +2109,7 @@
     "x": 2629,
     "y": 3625,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Tlemcen",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -2083,7 +2118,7 @@
     "x": 2866,
     "y": 3573,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Tlemcen",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -2092,7 +2127,7 @@
     "x": 3216,
     "y": 3592,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Tlemcen",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -2101,7 +2136,7 @@
     "x": 3051,
     "y": 3594,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Tlemcen",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2110,7 +2145,7 @@
     "x": 3385,
     "y": 3578,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Tunis",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -2119,7 +2154,7 @@
     "x": 3526,
     "y": 3757,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Tunis",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -2137,7 +2172,7 @@
     "x": 2462,
     "y": 2958,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Aragon",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -2146,7 +2181,7 @@
     "x": 2803,
     "y": 3218,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Aragon",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -2155,7 +2190,7 @@
     "x": 3920,
     "y": 3701,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Aragon",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2164,7 +2199,7 @@
     "x": 3748,
     "y": 3492,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Aragon",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -2173,7 +2208,7 @@
     "x": 4058,
     "y": 3268,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Naples",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -2182,7 +2217,7 @@
     "x": 3567,
     "y": 2875,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Florence",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2200,7 +2235,7 @@
     "x": 3460,
     "y": 2581,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Milan",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -2209,7 +2244,7 @@
     "x": 3581,
     "y": 2661,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Mantua",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2218,7 +2253,7 @@
     "x": 3504,
     "y": 2677,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Milan",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2227,7 +2262,7 @@
     "x": 3403,
     "y": 2323,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Switzerland",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2236,7 +2271,7 @@
     "x": 3110,
     "y": 2280,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Burgundy",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -2254,7 +2289,7 @@
     "x": 3149,
     "y": 1604,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Netherlands",
     "realm1618": "Netherlands",
     "large": false
   },
@@ -2272,7 +2307,7 @@
     "x": 3134,
     "y": 1470,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Netherlands",
     "realm1618": "Netherlands",
     "large": false
   },
@@ -2290,7 +2325,7 @@
     "x": 3103,
     "y": 1972,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Burgundy",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -2299,7 +2334,7 @@
     "x": 3480,
     "y": 1640,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Brunswick",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2308,7 +2343,7 @@
     "x": 3208,
     "y": 1717,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Cleves",
     "realm1618": "Brandenburg-Prussia",
     "large": false
   },
@@ -2317,7 +2352,7 @@
     "x": 3202,
     "y": 1827,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Cologne",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2326,7 +2361,7 @@
     "x": 3214,
     "y": 1952,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Trier",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2335,7 +2370,7 @@
     "x": 3319,
     "y": 1681,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Munster",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2344,7 +2379,7 @@
     "x": 3722,
     "y": 770,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Norway",
     "realm1618": "Denmark",
     "large": false
   },
@@ -2398,7 +2433,7 @@
     "x": 3781,
     "y": 1736,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Saxony",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2407,7 +2442,7 @@
     "x": 3637,
     "y": 1812,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Saxony",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2416,7 +2451,7 @@
     "x": 3580,
     "y": 2194,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Augsburg",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2425,7 +2460,7 @@
     "x": 3803,
     "y": 2136,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Bavaria",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2497,7 +2532,7 @@
     "x": 4093,
     "y": 1554,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Brandenburg",
     "realm1618": "Brandenburg-Prussia",
     "large": false
   },
@@ -2506,7 +2541,7 @@
     "x": 4173,
     "y": 1385,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Pomerania",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2515,7 +2550,7 @@
     "x": 3874,
     "y": 1382,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Pomerania",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2524,7 +2559,7 @@
     "x": 3762,
     "y": 1396,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Mecklenburg",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2533,7 +2568,7 @@
     "x": 4213,
     "y": 2735,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Bosnia",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2551,7 +2586,7 @@
     "x": 2098,
     "y": 3422,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Granada",
     "realm1618": "Spain I (Castile)",
     "large": false
   },
@@ -2560,7 +2595,7 @@
     "x": 1908,
     "y": 3523,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Granada",
     "realm1618": "Spain I (Castile)",
     "large": false
   },
@@ -2569,7 +2604,7 @@
     "x": 4191,
     "y": 2302,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Hungary",
     "realm1618": "Austria",
     "large": false
   },
@@ -2578,7 +2613,7 @@
     "x": 4188,
     "y": 1994,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Bohemia",
     "realm1618": "Austria",
     "large": false
   },
@@ -2587,7 +2622,7 @@
     "x": 3945,
     "y": 2079,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Bohemia",
     "realm1618": "Austria",
     "large": false
   },
@@ -2596,7 +2631,7 @@
     "x": 3448,
     "y": 2933,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Genoa",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2605,7 +2640,7 @@
     "x": 3429,
     "y": 3311,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Aragon",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -2650,7 +2685,7 @@
     "x": 4588,
     "y": 1706,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Poland",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -2686,7 +2721,7 @@
     "x": 5302,
     "y": 2523,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Moldavia",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -2695,7 +2730,7 @@
     "x": 6068,
     "y": 3015,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Trebizond",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -2704,7 +2739,7 @@
     "x": 6578,
     "y": 1374,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Kazan",
     "realm1618": "Russia",
     "large": false
   },
@@ -2740,7 +2775,7 @@
     "x": 6459,
     "y": 2900,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Georgia",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2749,7 +2784,7 @@
     "x": 5834,
     "y": 2553,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Genoa",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -2776,7 +2811,7 @@
     "x": 5452,
     "y": 983,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Novgorod",
     "realm1618": "Russia",
     "large": false
   },
@@ -2785,7 +2820,7 @@
     "x": 5311,
     "y": 860,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Novgorod",
     "realm1618": "Sweden",
     "large": false
   },
@@ -2794,7 +2829,7 @@
     "x": 5456,
     "y": 825,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Novgorod",
     "realm1618": "Russia",
     "large": false
   },
@@ -2803,7 +2838,7 @@
     "x": 5639,
     "y": 267,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Novgorod",
     "realm1618": "Russia",
     "large": false
   },
@@ -2830,7 +2865,7 @@
     "x": 5799,
     "y": 1252,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Tver",
     "realm1618": "Russia",
     "large": false
   },
@@ -2857,7 +2892,7 @@
     "x": 5375,
     "y": 1989,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -2866,7 +2901,7 @@
     "x": 5501,
     "y": 1513,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -2875,7 +2910,7 @@
     "x": 4911,
     "y": 1525,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -2884,7 +2919,7 @@
     "x": 5850,
     "y": 1615,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Muscovy",
     "realm1618": "Russia",
     "large": false
   },
@@ -2893,7 +2928,7 @@
     "x": 4837,
     "y": 1135,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Livonian Order",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -2902,7 +2937,7 @@
     "x": 4867,
     "y": 895,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Livonian Order",
     "realm1618": "Sweden",
     "large": false
   },
@@ -2911,7 +2946,7 @@
     "x": 4731,
     "y": 2491,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Hungary",
     "realm1618": "Unknown",
     "large": false
   },
@@ -2929,7 +2964,7 @@
     "x": 5270,
     "y": 1332,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -2938,7 +2973,7 @@
     "x": 6673,
     "y": 2321,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Astrakhan",
     "realm1618": "Russia",
     "large": false
   },
@@ -2947,7 +2982,7 @@
     "x": 6176,
     "y": 1722,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Ryazan",
     "realm1618": "Russia",
     "large": false
   },
@@ -2965,7 +3000,7 @@
     "x": 4887,
     "y": 1832,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -2992,7 +3027,7 @@
     "x": 5592,
     "y": 3462,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Karaman",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -3019,7 +3054,7 @@
     "x": 6502,
     "y": 1898,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Golden Horde",
     "realm1618": "Russia",
     "large": false
   },
@@ -3028,7 +3063,7 @@
     "x": 4542,
     "y": 1351,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Teutonic Order",
     "realm1618": "Brandenburg-Prussia",
     "large": false
   },
@@ -3037,7 +3072,7 @@
     "x": 4452,
     "y": 1439,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Teutonic Order",
     "realm1618": "Brandenburg-Prussia",
     "large": false
   },
@@ -3046,7 +3081,7 @@
     "x": 6098,
     "y": 2354,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Crimea",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -3064,7 +3099,7 @@
     "x": 6617,
     "y": 3270,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Qara Qoyunlu",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3073,7 +3108,7 @@
     "x": 6518,
     "y": 3680,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Qara Qoyunlu",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -3082,7 +3117,7 @@
     "x": 6125,
     "y": 2677,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Circassia",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3100,7 +3135,7 @@
     "x": 5008,
     "y": 3421,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Naxos",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -3109,7 +3144,7 @@
     "x": 5486,
     "y": 2403,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3127,7 +3162,7 @@
     "x": 4530,
     "y": 2674,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Serbia",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -3136,7 +3171,7 @@
     "x": 5014,
     "y": 1643,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -3145,7 +3180,7 @@
     "x": 5185,
     "y": 1562,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -3154,7 +3189,7 @@
     "x": 6212,
     "y": 3208,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Aq Qoyunlu",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -3163,7 +3198,7 @@
     "x": 6081,
     "y": 3352,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Aq Qoyunlu",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -3172,7 +3207,7 @@
     "x": 6385,
     "y": 3375,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Qara Qoyunlu",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -3208,7 +3243,7 @@
     "x": 5623,
     "y": 3611,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Cyprus",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -3226,7 +3261,7 @@
     "x": 6500,
     "y": 3493,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Qara Qoyunlu",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -3235,7 +3270,7 @@
     "x": 6404,
     "y": 3553,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Qara Qoyunlu",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -3244,7 +3279,7 @@
     "x": 6475,
     "y": 3081,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Qara Qoyunlu",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3253,7 +3288,7 @@
     "x": 5142,
     "y": 3536,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Knights",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -3280,7 +3315,7 @@
     "x": 5661,
     "y": 2941,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Isfendiyar",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -3289,7 +3324,7 @@
     "x": 5546,
     "y": 3300,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Karaman",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -3298,7 +3333,7 @@
     "x": 5761,
     "y": 3421,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Ramazanids",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -3334,7 +3369,7 @@
     "x": 5585,
     "y": 369,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Novgorod",
     "realm1618": "Russia",
     "large": false
   },
@@ -3343,7 +3378,7 @@
     "x": 5595,
     "y": 632,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Novgorod",
     "realm1618": "Russia",
     "large": false
   },
@@ -3370,7 +3405,7 @@
     "x": 6537,
     "y": 2184,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Golden Horde",
     "realm1618": "Russia",
     "large": false
   },
@@ -3379,7 +3414,7 @@
     "x": 6312,
     "y": 2493,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Golden Horde",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3388,7 +3423,7 @@
     "x": 6540,
     "y": 2631,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Circassia",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3397,7 +3432,7 @@
     "x": 6689,
     "y": 2790,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Shirvan",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3406,7 +3441,7 @@
     "x": 6269,
     "y": 2894,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Georgia",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3415,7 +3450,7 @@
     "x": 6331,
     "y": 2807,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Georgia",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3424,7 +3459,7 @@
     "x": 5889,
     "y": 2340,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Nogai",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3433,7 +3468,7 @@
     "x": 5767,
     "y": 2392,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Crimea",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3442,7 +3477,7 @@
     "x": 5707,
     "y": 2510,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Crimea",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3451,7 +3486,7 @@
     "x": 4588,
     "y": 2279,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Hungary",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -3460,7 +3495,7 @@
     "x": 4846,
     "y": 2411,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Hungary",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3469,7 +3504,7 @@
     "x": 4474,
     "y": 3070,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Albania",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -3478,7 +3513,7 @@
     "x": 4537,
     "y": 2927,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Serbia",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -3487,7 +3522,7 @@
     "x": 4617,
     "y": 2704,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Serbia",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -3514,7 +3549,7 @@
     "x": 4932,
     "y": 2648,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Wallachia",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3523,7 +3558,7 @@
     "x": 5126,
     "y": 2576,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Wallachia",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3532,7 +3567,7 @@
     "x": 4452,
     "y": 1437,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Teutonic Order",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3541,7 +3576,7 @@
     "x": 6361,
     "y": 3251,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Aq Qoyunlu",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -3550,7 +3585,7 @@
     "x": 5595,
     "y": 1837,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -3559,7 +3594,7 @@
     "x": 5717,
     "y": 2066,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -3568,7 +3603,7 @@
     "x": 5136,
     "y": 2351,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Moldavia",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3586,7 +3621,7 @@
     "x": 6052,
     "y": 1557,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Ryazan",
     "realm1618": "Russia",
     "large": false
   },
@@ -3595,7 +3630,7 @@
     "x": 4621,
     "y": 1090,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Livonian Order",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3604,7 +3639,7 @@
     "x": 4895,
     "y": 1031,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "Livonian Order",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -3613,7 +3648,7 @@
     "x": 4816,
     "y": 1428,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -3622,7 +3657,7 @@
     "x": 4735,
     "y": 1291,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -3649,7 +3684,7 @@
     "x": 4461,
     "y": 2147,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Hungary",
     "realm1618": "Austria",
     "large": false
   },
@@ -3694,7 +3729,7 @@
     "x": 6241,
     "y": 2151,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Golden Horde",
     "realm1618": "Russia",
     "large": false
   },
@@ -3748,7 +3783,7 @@
     "x": 6215,
     "y": 3083,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Aq Qoyunlu",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
   },
@@ -3757,7 +3792,7 @@
     "x": 5769,
     "y": 2274,
     "capital": false,
-    "realm1444": "Unknown",
+    "realm1444": "Lithuania",
     "realm1618": "Unknown",
     "large": false
   }

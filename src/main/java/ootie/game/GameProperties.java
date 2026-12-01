@@ -44,6 +44,7 @@ public class GameProperties {
     private List<String> passedPlayerOrder = new ArrayList<>();
     private List<String> playerOrder = new ArrayList<>();
     private List<String> rebels = new ArrayList<>();
+    private List<String> pirates = new ArrayList<>();
     private String romaCardinal;
     private String emperorer;
     private String hreReligion;

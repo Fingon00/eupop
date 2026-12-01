@@ -9,7 +9,6 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-
 import lombok.Getter;
 import lombok.Setter;
 import net.dv8tion.jda.api.entities.channel.concrete.TextChannel;
@@ -65,23 +64,21 @@ public class Game extends GameProperties {
         return player;
     }
 
-    public int getTaxValueOfProvince(String prov){
-        for(Player player : getGamePlayers()){
-            if(player.getSmallProvinces().contains(prov)){
+    public int getTaxValueOfProvince(String prov) {
+        for (Player player : getGamePlayers()) {
+            if (player.getSmallProvinces().contains(prov)) {
                 return 1;
             }
-            if(player.getLargeProvinces().contains(prov)){
+            if (player.getLargeProvinces().contains(prov)) {
                 return 2;
             }
         }
         ProvinceModel provM = Mapper.getProvinces().get(prov);
-        if(provM.isLarge()){
+        if (provM.isLarge()) {
             return 2;
         }
         return 1;
     }
-
-    
 
     public Player getNextPlayer(Player player) {
         List<String> playerOrder = new ArrayList<>();

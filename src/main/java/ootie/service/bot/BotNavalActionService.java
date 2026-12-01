@@ -3,7 +3,6 @@ package ootie.service.bot;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-
 import lombok.experimental.UtilityClass;
 import ootie.game.Game;
 import ootie.game.Player;
@@ -16,23 +15,27 @@ public class BotNavalActionService {
     public static boolean navalAction(Player bot, Game game) {
         boolean resolved = false;
 
-        boolean adjacentHostileSeazones = false; // TODO: Check this
+        List<String> seazones = getHostileSeaZonesNextToBotPortsOrShips(bot);
         boolean placedShip = false;
-        if (adjacentHostileSeazones) {
-            // TODO: Place ship in such a sea zone
+        if (!seazones.isEmpty()) {
+            String seazoneID = seazones.getFirst();
+            int[] ships = {1, 0};
+            bot.getLightShips().put(seazoneID, ships);
+            MessageHelper.sendMessageToChannel(
+                    game.getMainGameChannel(), bot.getRepresentation() + " placed a light ship in " + seazoneID);
             // TODO Naval battle
             resolved = true;
         } else {
-            boolean adjacentEmptySeazones = false;
-            if (adjacentEmptySeazones) {
-                placeShipNode(bot, game, ""); // TODO: Find the sea zone
+            seazones = getSeaZonesNextToBotPorts(bot);
+            if (!seazones.isEmpty()) {
+                placeShipNode(bot, game, seazones.getFirst());
             } else {
                 if (bot.getLightShips().size() > 4) {
                     return pirateNode(bot, game, placedShip);
                 } else {
-                    boolean adjacentSZWOShips = false;
-                    if (adjacentSZWOShips) {
-                        return placeShipNode(bot, game, ""); // TODO: Find the sea zone;
+                    seazones = getSeaZonesNextToBotShips(bot);
+                    if (!seazones.isEmpty()) {
+                        return placeShipNode(bot, game, seazones.getFirst());
                     } else {
                         return tradeCardNode(bot, game, placedShip);
                     }
@@ -43,45 +46,118 @@ public class BotNavalActionService {
     }
 
     public static boolean placeShipNode(Player bot, Game game, String seazoneID) {
-        int[] ships = {1,0};
+        int[] ships = {1, 0};
         bot.getLightShips().put(seazoneID, ships);
-        MessageHelper.sendMessageToChannel(game.getMainGameChannel(), bot.getRepresentation()+" placed a light ship in "+seazoneID);
+        MessageHelper.sendMessageToChannel(
+                game.getMainGameChannel(), bot.getRepresentation() + " placed a light ship in " + seazoneID);
         return pirateNode(bot, game, true);
     }
 
     public static boolean pirateNode(Player bot, Game game, boolean placedShip) {
-        boolean hasShipAdjacentToPirate = false;
-        if (hasShipAdjacentToPirate) {
-            // TODO: remove pirate
+        List<String> seazones = getSeaZonesWithPiratesNextToBotShips(bot);
+        if (!seazones.isEmpty()) {
+            String seazone = seazones.removeFirst();
+            game.getPirates().remove(seazone);
+            MessageHelper.sendMessageToChannel(
+                    game.getMainGameChannel(), bot.getRepresentation() + " removed a pirate from " + seazone + ".");
             return true;
         } else {
             return tradeCardNode(bot, game, placedShip);
         }
     }
 
+    public static List<String> getHostileSeaZonesNextToBotPortsOrShips(Player bot) {
+        List<String> seazones = new ArrayList<>();
+        List<String> portzones = getSeaZonesNextToBotPorts(bot);
+        portzones.addAll(getSeaZonesNextToBotShips(bot));
+        for (String portzone : portzones) {
+            if (bot.getGame().getPirates().contains(portzone)) {
+                seazones.add(portzone);
+            } else {
+                for (Player p2 : bot.getGame().getGamePlayers()) {
+                    if (!bot.getAtWarWith().contains(p2.getRealm())) {
+                        continue;
+                    }
+                    if (p2.getLightShips().keySet().contains(portzone)) {
+                        seazones.add(portzone);
+                    }
+                    if (portzone.equalsIgnoreCase(p2.getFleet().getLocation())) {
+                        seazones.add(portzone);
+                    }
+                }
+            }
+        }
+        return seazones;
+    }
 
-    public static String getPrefferedSeaZone(List<String> seazones){
+    public static List<String> getSeaZonesNextToBotPorts(Player bot) {
+        List<String> seazones = new ArrayList<>();
+        for (String prov : bot.getAllProvinces()) {
+            for (SeazoneModel sz : Mapper.getSeazones().values()) {
+                if (seazones.contains(sz.getAlias())
+                        || bot.getLightShips().keySet().contains(sz.getAlias())) {
+                    continue;
+                }
+                if (sz.getAdjacentPorts().contains(prov)) {
+                    seazones.add(sz.getAlias());
+                }
+            }
+        }
+        Collections.sort(seazones);
+        return seazones;
+    }
+
+    public static List<String> getSeaZonesNextToBotShips(Player bot) {
+        List<String> seazones = new ArrayList<>();
+        for (String seazone : bot.getLightShips().keySet()) {
+            for (SeazoneModel sz : Mapper.getSeazones().values()) {
+                if (seazones.contains(sz.getAlias())
+                        || bot.getLightShips().keySet().contains(sz.getAlias())) {
+                    continue;
+                }
+                if (sz.getBorders().contains(seazone)) {
+                    seazones.add(sz.getAlias());
+                }
+            }
+        }
+        Collections.sort(seazones);
+        return seazones;
+    }
+
+    public static List<String> getSeaZonesWithPiratesNextToBotShips(Player bot) {
+        List<String> seazones = getSeaZonesNextToBotShips(bot);
+        List<String> seazonesWithPs = new ArrayList<>();
+        for (String seazone : seazones) {
+            if (bot.getGame().getPirates().contains(seazone)) {
+                seazonesWithPs.add(seazone);
+            }
+        }
+        Collections.sort(seazones);
+        return seazones;
+    }
+
+    public static String getPrefferedSeaZone(List<String> seazones) {
         List<String> noTradeNode = new ArrayList<>();
         List<String> oneTradeNode = new ArrayList<>();
         List<String> twoTradeNode = new ArrayList<>();
-        for(String sz : seazones){
+        for (String sz : seazones) {
             SeazoneModel szM = Mapper.getSeazones().get(sz);
-            if(szM.getAdjacentTradeNodes().size() == 0){
+            if (szM.getAdjacentTradeNodes().size() == 0) {
                 noTradeNode.add(sz);
             }
-            if(szM.getAdjacentTradeNodes().size() == 1){
+            if (szM.getAdjacentTradeNodes().size() == 1) {
                 oneTradeNode.add(sz);
             }
-            if(szM.getAdjacentTradeNodes().size() == 2){
+            if (szM.getAdjacentTradeNodes().size() == 2) {
                 twoTradeNode.add(sz);
             }
         }
         Collections.sort(twoTradeNode);
-        if(!twoTradeNode.isEmpty()){
+        if (!twoTradeNode.isEmpty()) {
             return twoTradeNode.getFirst();
         }
         Collections.sort(oneTradeNode);
-        if(!oneTradeNode.isEmpty()){
+        if (!oneTradeNode.isEmpty()) {
             return oneTradeNode.getFirst();
         }
         return noTradeNode.getFirst();
