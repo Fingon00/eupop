@@ -1,7 +1,6 @@
 package ootie.message;
 
-import static ootie.discord.utility.DiscordErrorUtility.isDiscordServerError;
-import static ootie.discord.utility.DiscordErrorUtility.isIgnorableError;
+import static ootie.discord.utility.DiscordErrorUtility.*;
 
 import java.io.File;
 import java.net.SocketTimeoutException;
@@ -71,6 +70,10 @@ public class MessageHelper {
 
     public static void sendMessageToChannel(MessageChannel channel, String messageText) {
         splitAndSent(messageText, channel);
+    }
+
+    public static void sendMessageToChannel(MessageChannel channel, String messageText, FileUpload fileUpload) {
+        sendMessageWithFile(channel, fileUpload, messageText, false);
     }
 
     public static void sendMessageToChannel(MessageChannel channel, String messageText, List<Button> buttons) {

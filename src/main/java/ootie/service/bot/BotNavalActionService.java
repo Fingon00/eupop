@@ -168,9 +168,26 @@ public class BotNavalActionService {
         // TODO: Draw a trade card and resolve
         // TODO: Moved merchants of bots that gained botpower to topmost valid node on the card
         if (!placedShip) {
-            // TODO: check if under 3 colonial claims and a ship in or adjacent to sea zone, return explore if so
-            return true;
+            if (BotColonizeActionService.getColonialClaims(bot, game).size() < 3 && nextToExplorableSeaZone(bot)) {
+                return BotExploreActionService.exploreAction(bot, game);
+            }
         }
         return true;
+    }
+
+    public static boolean nextToExplorableSeaZone(Player bot) {
+        List<String> seazones = getSeaZonesNextToBotShips(bot);
+        seazones.addAll(bot.getLightShips().keySet());
+        for (String sz : seazones) {
+            for (String territory : bot.getGame().getUnoccupiedTerritories()) {
+                if (bot.getClaims().contains(territory)) {
+                    continue;
+                }
+                if (Mapper.getSeazones().get(sz).getAdjacentPorts().contains(territory)) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 }

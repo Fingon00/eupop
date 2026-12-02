@@ -3,6 +3,7 @@ package ootie.game;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
+import java.util.Random;
 import javax.annotation.Nullable;
 import lombok.Getter;
 import net.dv8tion.jda.api.entities.channel.concrete.TextChannel;
@@ -268,6 +269,69 @@ public class Player extends PlayerProperties {
         } catch (NumberFormatException e) {
             return null;
         }
+    }
+
+    public int getTaxIncome() {
+        return getSmallProvinces().size()
+                + (getLargeProvinces().size() * 2)
+                + (getVassalProvinces().size() / 2);
+    }
+
+    public List<Player> getAtWarPROpponents() {
+        List<Player> opponents = new ArrayList<>();
+        for (String opponentRealm : getAtWarWith()) {
+            Player opponent = getGame().getPlayerByRealmOrColor(opponentRealm);
+            if (opponent != null) {
+                opponents.add(opponent);
+            }
+        }
+        return opponents;
+    }
+
+    public Player selectOpponentForBotAction(List<Player> opponents) {
+        if (opponents.size() == 1) {
+            return opponents.get(0);
+        }
+        int result = new Random().nextInt(6) + 1;
+        Player opponent = null;
+        String msg = getRepresentation() + " had to roll a die to select an opponent. The die rolled a " + result;
+        if (result > 3) {
+            msg +=
+                    ". This means they will select the highest Prestige player, preferring humans in the case of a tie. ";
+            for (Player p : opponents) {
+                if (opponent == null) {
+                    opponent = p;
+                } else {
+                    if (p.getPrestige() > opponent.getPrestige()) {
+                        opponent = p;
+                    } else if (p.getPrestige() == opponent.getPrestige()) {
+                        if (!p.isBot() && opponent.isBot()) {
+                            opponent = p;
+                        }
+                    }
+                }
+            }
+        } else {
+            msg +=
+                    ". This means they will select the highest Tax Income player, preferring humans in the case of a tie. ";
+            for (Player p : opponents) {
+                if (opponent == null) {
+                    opponent = p;
+                } else {
+                    if (p.getTaxIncome() > opponent.getTaxIncome()) {
+                        opponent = p;
+                    } else if (p.getTaxIncome() == opponent.getTaxIncome()) {
+                        if (!p.isBot() && opponent.isBot()) {
+                            opponent = p;
+                        }
+                    }
+                }
+            }
+        }
+        msg += "The opponent selected is: " + opponent.getRepresentation();
+        MessageHelper.sendMessageToChannel(game.getMainGameChannel(), msg);
+
+        return opponent;
     }
 
     private static ThreadChannel retrieveCardsInfoThreadById(TextChannel parentChannel, Long id) {

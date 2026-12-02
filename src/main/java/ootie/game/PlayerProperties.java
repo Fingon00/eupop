@@ -45,6 +45,7 @@ public class PlayerProperties {
     private boolean usedEvent;
     private boolean defendingHRE;
     private boolean committedToCrusade;
+    private boolean isExcommunicated;
     private String botDifficulty = "Normal";
 
     // private Map<String, Integer> breakthroughTGs = new LinkedHashMap<>();

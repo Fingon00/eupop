@@ -1,5 +1,6 @@
 package ootie.service.bot;
 
+import java.util.List;
 import java.util.Random;
 import lombok.experimental.UtilityClass;
 import ootie.game.Game;
@@ -10,7 +11,8 @@ import ootie.message.MessageHelper;
 public class BotExploreActionService {
     public static boolean exploreAction(Player bot, Game game) {
         boolean resolved = false;
-        int colonialClaims = 0; // TODO: Figure out how to find this
+        int colonialClaims =
+                BotColonizeActionService.getColonialClaims(bot, game).size();
         if (colonialClaims > 2) {
             return colonialTownNode(bot, game);
         } else {
@@ -19,13 +21,13 @@ public class BotExploreActionService {
                 return rollDieNode(bot, game);
             } else {
                 if (bot.getIdeas().contains("Quest for the New World")) {
-                    boolean vacant1TerNextToBotShip = false;
+                    boolean vacant1TerNextToBotShip = false; // TODO: Figure this out;
                     if (vacant1TerNextToBotShip) {
                         return rollDieNode(bot, game);
                     } else {
-                        boolean canPlaceShipInExplorableSZ = false;
+                        boolean canPlaceShipInExplorableSZ = false; // TODO: Figure this out;
                         if (canPlaceShipInExplorableSZ) {
-                            // place ship
+                            // // TODO: Figure this out; place ship
                             boolean navalBattle = false;
                             if (navalBattle) {
                                 // go to naval battle
@@ -37,7 +39,11 @@ public class BotExploreActionService {
                         }
                     }
                 } else {
-                    // Reseatch QftNW and score normal
+                    bot.researchIdea("Quest for the New World");
+                    MessageHelper.sendMessageToChannel(
+                            bot.getActionsChannel(),
+                            bot.getRepresentation() + " has gained the idea: Quest for the New World");
+                    return true;
                 }
             }
         }
@@ -127,7 +133,10 @@ public class BotExploreActionService {
                         2 + bot.getColonists(),
                         "not being able to place a ship that would bring the bot closer to establishing a connection.");
                 bot.setColonists(0);
-                // TODO: Remove colonial claims
+                List<String> colonialClaims = BotColonizeActionService.getColonialClaims(bot, game);
+                for (String claim : colonialClaims) {
+                    bot.getClaims().remove(claim);
+                }
             }
             return true;
         }

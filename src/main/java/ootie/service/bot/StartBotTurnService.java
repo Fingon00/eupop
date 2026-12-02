@@ -1,10 +1,16 @@
 package ootie.service.bot;
 
+import java.awt.image.BufferedImage;
 import lombok.experimental.UtilityClass;
+import net.dv8tion.jda.api.utils.FileUpload;
+import ootie.ResourceHelper;
 import ootie.game.Game;
 import ootie.game.Player;
+import ootie.image.ImageHelper;
 import ootie.image.Mapper;
+import ootie.message.MessageHelper;
 import ootie.model.BotCardModel;
+import ootie.service.image.FileUploadService;
 import ootie.service.turn.PassService;
 import ootie.service.turn.TurnEndService;
 
@@ -45,6 +51,12 @@ public class StartBotTurnService {
         }
     }
 
+    public static FileUpload getACImage(String ac) {
+        BufferedImage cardImage = ImageHelper.read(ResourceHelper.getInstance().getCharacterFile(ac));
+        FileUpload fileUpload = FileUploadService.createFileUpload(cardImage, "ac");
+        return fileUpload;
+    }
+
     public static void botCardNode(Player bot, Game game) {
         if (bot.getBotDeck().isEmpty()) {
             bot.spendBotPower(1);
@@ -55,7 +67,36 @@ public class StartBotTurnService {
             int spentPower = Math.min(bot.getBotPower(), botCard.getBotPower());
             bot.spendBotPower(spentPower);
             if (!botCard.getActionCard().isEmpty()) {
-                // TODO: Write method to discard AC and declare what it was
+                switch (botCard.getActionCard()) {
+                    case "Military" -> {
+                        String militaryActionCard =
+                                game.getMilitaryActionCardDeck().removeFirst();
+                        game.getMilitaryActionCardDeckDiscard().add(militaryActionCard);
+                        MessageHelper.sendMessageToChannel(
+                                game.getMainGameChannel(),
+                                bot.getRepresentation() + " has drawn a Military Action Card: " + militaryActionCard,
+                                getACImage(militaryActionCard));
+                    }
+                    case "Diplomatic" -> {
+                        String diplomacyActionCard =
+                                game.getDiplomaticActionCardDeck().removeFirst();
+                        game.getDiplomaticActionCardDeckDiscard().add(diplomacyActionCard);
+                        MessageHelper.sendMessageToChannel(
+                                game.getMainGameChannel(),
+                                bot.getRepresentation() + " has drawn a Diplomatic Action Card: " + diplomacyActionCard,
+                                getACImage(diplomacyActionCard));
+                    }
+                    case "Administrative" -> {
+                        String administrativeActionCard =
+                                game.getAdministrativeActionCardDeck().removeFirst();
+                        game.getAdministrativeActionCardDeckDiscard().add(administrativeActionCard);
+                        MessageHelper.sendMessageToChannel(
+                                game.getMainGameChannel(),
+                                bot.getRepresentation() + " has drawn an Administrative Action Card: "
+                                        + administrativeActionCard,
+                                getACImage(administrativeActionCard));
+                    }
+                }
             }
             if (!botCard.getWarAction().isEmpty() && !bot.getAtWarWith().isEmpty()) {
                 boolean worked = doActionOfBotCard(bot, game, botCard.getWarAction());

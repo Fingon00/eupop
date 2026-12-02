@@ -4,6 +4,7 @@ import java.util.AbstractMap.SimpleEntry;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Date;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -80,6 +81,26 @@ public class Game extends GameProperties {
         return 1;
     }
 
+    public List<String> getUnoccupiedTerritories() {
+
+        List<String> unoccupiedTerritories = new ArrayList<>();
+        for (ProvinceModel prov : Mapper.getProvinces().values()) {
+            if (prov.getTerritoryNumber() > 0) {
+                boolean occupied = false;
+                for (Player player : getGamePlayers()) {
+                    if (player.getAllProvinces().contains(prov.getID())) {
+                        occupied = true;
+                        break;
+                    }
+                }
+                if (!occupied) {
+                    unoccupiedTerritories.add(prov.getID());
+                }
+            }
+        }
+        return unoccupiedTerritories;
+    }
+
     public Player getNextPlayer(Player player) {
         List<String> playerOrder = new ArrayList<>();
         playerOrder.addAll(getPlayerOrder());
@@ -101,6 +122,38 @@ public class Game extends GameProperties {
             }
         }
         return passed;
+    }
+
+    public Player getPapalController() {
+        List<String> cardinals = new ArrayList<>();
+        if (getRomaCardinal() != null && getRomaCardinal().isEmpty()) {
+            cardinals.add(getRomaCardinal());
+        }
+        cardinals.addAll(getNonRomaCardinals());
+
+        Map<String, Integer> cardinalCounts = new HashMap<>();
+        for (String cardinal : cardinals) {
+            cardinalCounts.put(cardinal, cardinalCounts.getOrDefault(cardinal, 0) + 1);
+        }
+        Player papalController = null;
+        int maxCount = 0;
+        for (Map.Entry<String, Integer> entry : cardinalCounts.entrySet()) {
+            if (entry.getValue() > maxCount) {
+                maxCount = entry.getValue();
+                papalController = getPlayerByRealmOrColor(entry.getKey());
+            } else if (entry.getValue() == maxCount) {
+                for (String cardinal : cardinals) {
+                    if (cardinal.equals(entry.getKey())) {
+                        papalController = getPlayerByRealmOrColor(entry.getKey());
+                        break;
+                    }
+                    if (cardinal.equals(papalController.getRealm())) {
+                        break;
+                    }
+                }
+            }
+        }
+        return papalController;
     }
 
     public boolean canPlayerTakeANormalTurn(Player player) {
