@@ -14,6 +14,7 @@ import net.dv8tion.jda.api.entities.channel.unions.DefaultGuildChannelUnion;
 import ootie.image.Mapper;
 import ootie.logging.BotLogger;
 import ootie.model.AreaModel;
+import ootie.model.ProvinceModel;
 
 public final class Helper {
 
@@ -77,6 +78,10 @@ public final class Helper {
             }
         }
         return null;
+    }
+
+    public static ProvinceModel getProvinceModel(String province) {
+        return Mapper.getProvinces().get(province);
     }
 
     public static double median(Collection<? extends Number> numbers) {

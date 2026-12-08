@@ -27,7 +27,7 @@ public class BotPapalCuriaActionService {
                         // Military Action
                         resolved = true;
                     } else {
-                        boolean otherCatholicsNNoActiveCrusadeExcom = false; // TODO: Figure this out
+                        boolean otherCatholicsNNoActiveCrusadeExcom = otherCatholicsNNoActiveCrusadeExcom(bot, game);
                         if (otherCatholicsNNoActiveCrusadeExcom) {
                             // TODO: EXCOM opponent
                             resolved = true;
@@ -35,7 +35,7 @@ public class BotPapalCuriaActionService {
                     }
                 }
             } else {
-                boolean otherCatholicsNNoActiveCrusadeExcom = false;
+                boolean otherCatholicsNNoActiveCrusadeExcom = otherCatholicsNNoActiveCrusadeExcom(bot, game);
                 if (game.getAge() < 3 && otherCatholicsNNoActiveCrusadeExcom) {
                     // EXCOM opponent
                     resolved = true;
@@ -53,6 +53,47 @@ public class BotPapalCuriaActionService {
         }
 
         return resolved;
+    }
+
+    public static boolean otherCatholicsNNoActiveCrusadeExcom(Player bot, Game game) {
+        return !isAnyoneExcommunicated(game)
+                && game.getCrusadeTokenArea() == null
+                && getEligibleOpponents(bot, game).size() > 0;
+    }
+
+    public static boolean isAnyoneExcommunicated(Game game) {
+        boolean isAnyoneExcommunicated = false;
+        for (Player player : game.getGamePlayers()) {
+            if (player.isExcommunicated()) {
+                isAnyoneExcommunicated = true;
+                break;
+            }
+        }
+        return isAnyoneExcommunicated;
+    }
+
+    public static List<Player> getEligibleOpponents(Player bot, Game game) {
+        List<Player> eligibleOpponents = new ArrayList<>();
+        for (String realm : bot.getAtWarWith()) {
+            Player player = game.getPlayerByRealmOrColor(realm);
+            if (player != null
+                    && !player.equals(bot)
+                    && (player.getStateReligion().contains("Catholic")
+                            || player.getStateReligion().contains("Counter"))) {
+                eligibleOpponents.add(player);
+            }
+        }
+        if (!eligibleOpponents.isEmpty()) {
+            return eligibleOpponents;
+        }
+        for (Player player : game.getGamePlayers()) {
+            if (!player.equals(bot)
+                    && (player.getStateReligion().contains("Catholic")
+                            || player.getStateReligion().contains("Counter"))) {
+                eligibleOpponents.add(player);
+            }
+        }
+        return eligibleOpponents;
     }
 
     public static boolean isUncontestedPapalController(Player bot, Game game) {

@@ -1,14 +1,17 @@
 package ootie.service.bot;
 
 import java.awt.image.BufferedImage;
+import java.util.List;
 import lombok.experimental.UtilityClass;
 import net.dv8tion.jda.api.utils.FileUpload;
 import ootie.ResourceHelper;
 import ootie.game.Game;
 import ootie.game.Player;
+import ootie.helpers.Helper;
 import ootie.image.ImageHelper;
 import ootie.image.Mapper;
 import ootie.message.MessageHelper;
+import ootie.model.AreaModel;
 import ootie.model.BotCardModel;
 import ootie.service.image.FileUploadService;
 import ootie.service.turn.PassService;
@@ -16,17 +19,44 @@ import ootie.service.turn.TurnEndService;
 
 @UtilityClass
 public class StartBotTurnService {
+
+    public static boolean isBotUnderAttack(Player bot, Game game) {
+        if (bot.getRebelSiegedProvinces().size() > 0) {
+            return true;
+        }
+        for (String realm : bot.getAtWarWith()) {
+            Player opponent = game.getPlayerByRealmOrColor(realm);
+            for (String province : opponent.getOccupiedProvinces()) {
+                if (bot.getAllProvinces().contains(province)) {
+                    return true;
+                }
+            }
+        }
+        for (String province : bot.getAllProvinces()) {
+            AreaModel area = Helper.getAreaByProvince(province);
+            List<String> realmsInArea = game.getRealmsWithUnitsInArea(area.getID());
+            if (realmsInArea.contains("rebel")) {
+                return true;
+            }
+            for (String realm : bot.getAtWarWith()) {
+                if (realmsInArea.contains(realm)) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
     public static void startBotTurn(Player bot, Game game) {
         boolean canTakeMoreTurns = game.canPlayerTakeANormalTurn(bot);
         if (!canTakeMoreTurns || bot.getBotPower() == 0) {
             botEventNode(bot, game);
         } else {
-            boolean botIsUnderAttack =
-                    false; // TODO: Write a method that checks every bot province area for any enemies, or if any
-            // enemies occupy bot provinces
+            boolean botIsUnderAttack = isBotUnderAttack(bot, game);
             if (botIsUnderAttack) {
-                // TODO: Implement Defend Action
                 bot.spendBotPower(1);
+                BotDefendAction.resolveDefendAction(bot, game);
+                return;
             } else {
                 boolean botCanSiege = false; // TODO: Write a method that checks if the bots army can siege
                 if (botCanSiege) {

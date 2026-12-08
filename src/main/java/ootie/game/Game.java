@@ -241,6 +241,35 @@ public class Game extends GameProperties {
         return claims;
     }
 
+    public List<String> getRealmsWithUnitsInArea(String area) {
+        List<String> realms = new ArrayList<>();
+        for (Player player : getGamePlayers()) {
+            for (String inf : player.getSingularInfantry()) {
+                if (inf.equalsIgnoreCase(area)) {
+                    realms.add(player.getRealm());
+                }
+            }
+            if (area.equalsIgnoreCase(player.getArmy1().getLocation())
+                    || area.equalsIgnoreCase(player.getArmy2().getLocation())
+                    || area.equalsIgnoreCase(player.getArmy3().getLocation())
+                    || area.equalsIgnoreCase(player.getFleet().getLocation())) {
+                realms.add(player.getRealm());
+            }
+            int[] ships = player.getLightShips().get(area);
+            if (ships != null && ships.length != 0) {
+                realms.add(player.getRealm());
+            }
+        }
+
+        for (String rebel : getRebels()) {
+            if (rebel.equalsIgnoreCase(area)) {
+                realms.add("rebel");
+            }
+        }
+
+        return realms;
+    }
+
     public List<String> getUnitsInArea(String area) {
         List<String> units = new ArrayList<>();
         for (Player player : getGamePlayers()) {

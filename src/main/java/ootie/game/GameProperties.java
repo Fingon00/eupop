@@ -47,6 +47,7 @@ public class GameProperties {
     private List<String> pirates = new ArrayList<>();
     private String romaCardinal;
     private String emperorer;
+    private String crusadeTokenArea;
     private String hreReligion;
     private int imperialAuthority = 3;
     private int imperialManpower = 0;
