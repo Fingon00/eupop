@@ -4,17 +4,28 @@ import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Objects;
 import java.util.Set;
 import java.util.StringTokenizer;
 import java.util.concurrent.TimeUnit;
+import java.util.function.Predicate;
 import java.util.stream.Collectors;
+import net.dv8tion.jda.api.components.actionrow.ActionRow;
+import net.dv8tion.jda.api.components.actionrow.ActionRowChildComponentUnion;
+import net.dv8tion.jda.api.components.buttons.Button;
+import net.dv8tion.jda.api.components.replacer.ComponentReplacer;
+import net.dv8tion.jda.api.components.tree.MessageComponentTree;
 import net.dv8tion.jda.api.entities.Guild;
 import net.dv8tion.jda.api.entities.channel.concrete.TextChannel;
 import net.dv8tion.jda.api.entities.channel.unions.DefaultGuildChannelUnion;
+import net.dv8tion.jda.api.events.interaction.GenericInteractionCreateEvent;
+import net.dv8tion.jda.api.events.interaction.component.ButtonInteractionEvent;
+import ootie.discord.routing.ButtonHandler;
 import ootie.image.Mapper;
 import ootie.logging.BotLogger;
 import ootie.model.AreaModel;
 import ootie.model.ProvinceModel;
+import org.apache.commons.lang3.function.Consumers;
 
 public final class Helper {
 
@@ -24,6 +35,67 @@ public final class Helper {
         currentTime %= (60 * 60 * 24);
         currentTime /= (60 * 60);
         return (int) currentTime;
+    }
+
+    @ButtonHandler("deleteButtons")
+    public static void deleteButtons(ButtonInteractionEvent event) {
+        event.getMessage().delete().queue();
+    }
+
+    public static void deleteTheOneButton(GenericInteractionCreateEvent event) {
+        if (event instanceof ButtonInteractionEvent) {
+            deleteButtonAndDeleteMessageIfEmpty(event);
+        }
+    }
+
+    public static void deleteButtonAndDeleteMessageIfEmpty(GenericInteractionCreateEvent event) {
+        if (event instanceof ButtonInteractionEvent bevent) {
+            deleteButtonAndDeleteMessageIfEmpty(bevent, true);
+        }
+    }
+
+    public static void deleteButtonAndDeleteMessageIfEmpty(ButtonInteractionEvent event, boolean deleteMessage) {
+        int uniqueId = event.getButton().getUniqueId();
+
+        MessageComponentTree updatedTree =
+                removeButtonsSafely(event.getMessage().getComponentTree(), b -> b.getUniqueId() == uniqueId);
+
+        deleteButtonAndDeleteMessageIfEmpty(event, updatedTree, deleteMessage);
+    }
+
+    public static void deleteButtonAndDeleteMessageIfEmpty(
+            ButtonInteractionEvent event, String customButtonId, boolean deleteMessage) {
+        MessageComponentTree updatedTree =
+                removeButtonsSafely(event.getMessage().getComponentTree(), b -> customButtonId.equals(b.getCustomId()));
+
+        deleteButtonAndDeleteMessageIfEmpty(event, updatedTree, deleteMessage);
+    }
+
+    private static MessageComponentTree removeButtonsSafely(MessageComponentTree tree, Predicate<Button> shouldRemove) {
+        return tree.replace(ComponentReplacer.of(
+                ActionRow.class,
+                row -> row.getComponents().stream().anyMatch(c -> c instanceof Button b && shouldRemove.test(b)),
+                row -> {
+                    List<ActionRowChildComponentUnion> kept = row.getComponents().stream()
+                            .filter(c -> !(c instanceof Button b && shouldRemove.test(b)))
+                            .toList();
+
+                    // If we'd end up with an empty row, remove the row entirely (null = remove)
+                    return kept.isEmpty() ? null : ActionRow.of(kept);
+                }));
+    }
+
+    private static void deleteButtonAndDeleteMessageIfEmpty(
+            ButtonInteractionEvent event, MessageComponentTree updatedTree, boolean deleteMessage) {
+        boolean hasRealButton = updatedTree.findAll(Button.class).stream()
+                .map(Button::getCustomId)
+                .filter(Objects::nonNull)
+                .anyMatch(id -> !"deleteButtons".equalsIgnoreCase(id) && !id.contains("ultimateUndo"));
+        if (deleteMessage && !hasRealButton) {
+            event.getHook().deleteOriginal().queue(Consumers.nop(), BotLogger::catchRestError);
+        } else {
+            event.getMessage().editMessageComponents(updatedTree).queue(Consumers.nop(), BotLogger::catchRestError);
+        }
     }
 
     /**

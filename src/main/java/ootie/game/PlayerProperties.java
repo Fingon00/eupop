@@ -25,6 +25,7 @@ public class PlayerProperties {
     private int militaryPower = 3;
     private int stability;
     private int botPower = 9;
+    private int loans;
     private int spentBotPower;
     private int colonists;
     private int prestige;
