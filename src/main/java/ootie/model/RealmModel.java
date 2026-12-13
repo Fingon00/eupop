@@ -1,0 +1,52 @@
+package ootie.model;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import lombok.Data;
+import net.dv8tion.jda.api.EmbedBuilder;
+import net.dv8tion.jda.api.entities.MessageEmbed;
+import ootie.model.Source.ComponentSource;
+
+@Data
+public class RealmModel implements ModelInterface, EmbeddableModel {
+    private ComponentSource source = ComponentSource.base;
+    private String id;
+    private List<String> provinces1444 = new ArrayList<>();
+    private List<String> provinces1618 = new ArrayList<>();
+    private String startingReligion1444;
+    private String startingReligion1618;
+    private int taxIncome1444;
+    private int taxIncome1618;
+    private String capital;
+
+    @Override
+    public boolean isValid() {
+        return id != null;
+    }
+
+    @Override
+    public String getAlias() {
+        return id;
+    }
+
+    @Override
+    public MessageEmbed getRepresentationEmbed() {
+        return new EmbedBuilder().build();
+    }
+
+    @Override
+    public boolean search(String searchString) {
+        return id != null && id.contains(searchString);
+    }
+
+    @Override
+    public String getAutoCompleteName() {
+        return id;
+    }
+
+    @Override
+    public String getNameRepresentation() {
+        return id;
+    }
+}

@@ -2,6 +2,7 @@ package ootie.service.action;
 
 import java.util.ArrayList;
 import java.util.List;
+
 import net.dv8tion.jda.api.components.buttons.Button;
 import ootie.discord.buttons.Buttons;
 import ootie.discord.routing.ButtonHandler;
@@ -78,7 +79,14 @@ public class GetAllActionButtonsService {
     public static List<Button> getAdministrativeActions(Game game, Player player) {
         List<Button> buttons = new ArrayList<>();
         if (player.getAdminPower() > 1) {
-            if (player.getAdminPower() > 4 + player.getStability()) {
+            int bonus = 0;
+            if(player == game.getPapalController()){
+                bonus++;
+            }
+            if("Orthodox".equalsIgnoreCase(player.getStateReligion()) && (player.getStability() < 1 && player.getStability() > -2 )){
+                bonus++;
+            }
+            if (player.getAdminPower() + bonus > 4 + player.getStability()) {
                 buttons.add(Buttons.green("increaseStabilityStart", "Increase Stability"));
             }
             buttons.add(Buttons.green("convertAreaStart", "Convert Area"));
@@ -94,7 +102,9 @@ public class GetAllActionButtonsService {
         if (!player.isUsedEvent()) {
             buttons.add(Buttons.gray("useEventStart", "Use Event"));
         }
-        buttons.add(Buttons.gray("ptpDiploStart", "Player To Player Diplomacy"));
+        if(game.getNotBotPlayers().size() > 1){
+            buttons.add(Buttons.gray("ptpDiploStart", "Player to Player Diplomacy"));
+        }
         if (player.getDiploPower() > 4 || player.getAdminPower() > 4 || player.getMilitaryPower() > 4) {
             buttons.add(Buttons.gray("researchIdeaStart", "Research Idea"));
         }

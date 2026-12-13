@@ -3,14 +3,13 @@ package ootie.service.scenario;
 import java.util.ArrayList;
 import java.util.List;
 import lombok.experimental.UtilityClass;
-import net.dv8tion.jda.api.components.actionrow.ActionRow;
 import net.dv8tion.jda.api.components.buttons.Button;
-import net.dv8tion.jda.api.components.tree.MessageComponentTree;
 import net.dv8tion.jda.api.events.interaction.component.ButtonInteractionEvent;
 import ootie.discord.buttons.Buttons;
 import ootie.discord.routing.ButtonHandler;
 import ootie.game.Game;
 import ootie.game.Player;
+import ootie.helpers.Helper;
 import ootie.helpers.ScenarioHelper;
 import ootie.image.Mapper;
 import ootie.message.MessageHelper;
@@ -140,17 +139,13 @@ public class StartScenarioService {
         return buttons;
     }
 
-    public MessageComponentTree getMessageComponentTree(List<Button> buttons) {
-        return MessageComponentTree.of(ActionRow.partitionOf(buttons));
-    }
-
     @ButtonHandler("putBotInSeat")
     public static void putBotInSeat(Game game, String buttonID, ButtonInteractionEvent event) {
         String realm = buttonID.split("_")[1];
         game.setStoredValue(realm + "State", "bot");
         event.getMessage()
                 .editMessage(getStateMessage(game, realm))
-                .setComponents(getMessageComponentTree(getStateButtons(game, realm)))
+                .setComponents(Helper.getMessageComponentTree(getStateButtons(game, realm)))
                 .queue();
     }
 
@@ -164,7 +159,7 @@ public class StartScenarioService {
         }
         event.getMessage()
                 .editMessage("Please choose the player who should take the seat of " + realm)
-                .setComponents(getMessageComponentTree(buttons))
+                .setComponents(Helper.getMessageComponentTree(buttons))
                 .queue();
     }
 
@@ -175,7 +170,7 @@ public class StartScenarioService {
         game.setStoredValue(realm + "State", userID);
         event.getMessage()
                 .editMessage(getStateMessage(game, realm))
-                .setComponents(getMessageComponentTree(getStateButtons(game, realm)))
+                .setComponents(Helper.getMessageComponentTree(getStateButtons(game, realm)))
                 .queue();
     }
 }

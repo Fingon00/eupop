@@ -48,6 +48,10 @@ public final class Helper {
         }
     }
 
+    public static MessageComponentTree getMessageComponentTree(List<Button> buttons) {
+        return MessageComponentTree.of(ActionRow.partitionOf(buttons));
+    }
+
     public static void deleteButtonAndDeleteMessageIfEmpty(GenericInteractionCreateEvent event) {
         if (event instanceof ButtonInteractionEvent bevent) {
             deleteButtonAndDeleteMessageIfEmpty(bevent, true);

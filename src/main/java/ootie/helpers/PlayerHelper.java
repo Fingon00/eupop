@@ -215,6 +215,13 @@ public class PlayerHelper {
         MessageHelper.sendFileUploadToChannel(player.getCardsInfoThread(), fileUpload);
     }
 
+    public static void showActionCard(String ac, Player player) {
+
+        BufferedImage cardImage = ImageHelper.read(ResourceHelper.getInstance().getCharacterFile(ac));
+        FileUpload fileUpload = FileUploadService.createFileUpload(cardImage, "actioncard");
+        MessageHelper.sendFileUploadToChannel(player.getActionsChannel(), fileUpload);
+    }
+
     public static void showMissions(Player player) {
         if (player.getMissions().isEmpty()) {
             return;

@@ -10,6 +10,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+
 import lombok.Getter;
 import lombok.Setter;
 import net.dv8tion.jda.api.entities.channel.concrete.TextChannel;
@@ -30,6 +31,16 @@ public class Game extends GameProperties {
 
     public List<Player> getGamePlayers() {
         return new ArrayList<>(getPlayers().values());
+    }
+
+    public List<Player> getNotBotPlayers() {
+        ArrayList<Player> players = new ArrayList<>();
+        for(Player p : getGamePlayers()){
+            if(!p.isBot()){
+                players.add(p);
+            }
+        }
+        return players;
     }
 
     @Setter
@@ -122,6 +133,27 @@ public class Game extends GameProperties {
             }
         }
         return passed;
+    }
+
+    public boolean isUncontestedPapalController(Player bot) {
+        boolean isUncontestedPapalController = true;
+        List<String> cardinals = new ArrayList<>();
+        cardinals.addAll(getNonRomaCardinals());
+        if (getRomaCardinal() != null && getRomaCardinal().isEmpty()) {
+            cardinals.add(getRomaCardinal());
+        }
+        Map<String, Integer> cardinalCounts = new HashMap<>();
+        for (String cardinal : cardinals) {
+            cardinalCounts.put(cardinal, cardinalCounts.getOrDefault(cardinal, 0) + 1);
+        }
+        int botCardinalCount = cardinalCounts.getOrDefault(bot.getRealm(), 0);
+        for (Map.Entry<String, Integer> entry : cardinalCounts.entrySet()) {
+            if (!entry.getKey().equals(bot.getRealm()) && entry.getValue() >= botCardinalCount) {
+                isUncontestedPapalController = false;
+                break;
+            }
+        }
+        return isUncontestedPapalController;
     }
 
     public Player getPapalController() {
