@@ -2,7 +2,6 @@ package ootie.service.bot;
 
 import java.util.ArrayList;
 import java.util.List;
-
 import lombok.experimental.UtilityClass;
 import ootie.game.Game;
 import ootie.game.Player;
@@ -94,6 +93,4 @@ public class BotPapalCuriaActionService {
         }
         return eligibleOpponents;
     }
-
-    
 }

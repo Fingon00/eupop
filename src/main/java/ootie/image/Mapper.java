@@ -21,6 +21,7 @@ import ootie.model.MilestoneModel;
 import ootie.model.ModelInterface;
 import ootie.model.PowerStruggleModel;
 import ootie.model.ProvinceModel;
+import ootie.model.RealmModel;
 import ootie.model.ScenarioModel;
 import ootie.model.SeazoneModel;
 import ootie.model.SetupCardModel;
@@ -46,6 +47,7 @@ public class Mapper {
     private static final Map<String, BotCardModel> botCards = new HashMap<>();
     private static final Map<String, ScenarioModel> scenarios = new HashMap<>();
     private static final Map<String, SeazoneModel> seazones = new HashMap<>();
+    private static final Map<String, RealmModel> realms = new HashMap<>();
 
     private static final JsonMapper jsonMapper =
             JsonMapperManager.basic().rebuild().build();
@@ -73,6 +75,7 @@ public class Mapper {
         importJsonObjectsFromFolder("botcards", botCards, BotCardModel.class);
         importJsonObjectsFromFolder("scenarios", scenarios, ScenarioModel.class);
         importJsonObjectsFromFolder("seazones", seazones, SeazoneModel.class);
+        importJsonObjectsFromFolder("realms", realms, RealmModel.class);
     }
 
     public static boolean isValidEvent(String eventID) {
@@ -93,6 +96,10 @@ public class Mapper {
 
     public static Map<String, ScenarioModel> getScenarios() {
         return new HashMap<>(scenarios);
+    }
+
+    public static Map<String, RealmModel> getRealms() {
+        return new HashMap<>(realms);
     }
 
     public static Map<String, ProvinceModel> getProvinces() {

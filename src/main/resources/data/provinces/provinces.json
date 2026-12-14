@@ -478,7 +478,7 @@
     "capital": true,
     "realm1444": "Transoxiana",
     "realm1618": "Unknown",
-    "large": false
+    "large": true
   },
   {
     "province": "isfahan",
@@ -557,7 +557,7 @@
     "x": 671,
     "y": 2372,
     "capital": false,
-    "realm1444": "Uzbek",
+    "realm1444": "Transoxiana",
     "realm1618": "Unknown",
     "large": false
   },
@@ -810,7 +810,7 @@
     "x": 5783,
     "y": 423,
     "capital": false,
-    "realm1444": "Golden Horde",
+    "realm1444": "Kazan",
     "realm1618": "Russia",
     "large": true
   },
@@ -986,7 +986,7 @@
     "capital": true,
     "realm1444": "Aragon",
     "realm1618": "Spain II (Aragon)",
-    "large": false
+    "large": true
   },
   {
     "province": "normandie",
@@ -1094,7 +1094,7 @@
     "capital": true,
     "realm1444": "Bohemia",
     "realm1618": "Austria",
-    "large": false
+    "large": true
   },
   {
     "province": "berlin",
@@ -1118,7 +1118,7 @@
     "province": "frankfurt",
     "x": 3398,
     "y": 1876,
-    "capital": false,
+    "capital": true,
     "realm1444": "Frankfurt",
     "realm1618": "Unknown",
     "large": false
@@ -1490,7 +1490,7 @@
     "capital": true,
     "realm1444": "Sweden",
     "realm1618": "Sweden",
-    "large": true
+    "large": false
   },
   {
     "province": "karnten",
@@ -1515,7 +1515,7 @@
     "x": 2950,
     "y": 1923,
     "capital": false,
-    "realm1444": "Netherlands",
+    "realm1444": "Burgundy",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -1577,7 +1577,7 @@
     "province": "stettin",
     "x": 4002,
     "y": 1458,
-    "capital": false,
+    "capital": true,
     "realm1444": "Pomerania",
     "realm1618": "Unknown",
     "large": false
@@ -1793,7 +1793,7 @@
     "province": "salzburg",
     "x": 3803,
     "y": 2243,
-    "capital": false,
+    "capital": true,
     "realm1444": "Salzburg",
     "realm1618": "Unknown",
     "large": false
@@ -2046,7 +2046,7 @@
     "x": 2765,
     "y": 1895,
     "capital": false,
-    "realm1444": "Netherlands",
+    "realm1444": "Burgundy",
     "realm1618": "Spain II (Aragon)",
     "large": false
   },
@@ -2055,7 +2055,7 @@
     "x": 2670,
     "y": 1879,
     "capital": false,
-    "realm1444": "France",
+    "realm1444": "Burgundy",
     "realm1618": "France",
     "large": false
   },
@@ -2532,7 +2532,7 @@
     "x": 4093,
     "y": 1554,
     "capital": false,
-    "realm1444": "Brandenburg",
+    "realm1444": null,
     "realm1618": "Brandenburg-Prussia",
     "large": false
   },
@@ -2541,7 +2541,7 @@
     "x": 4173,
     "y": 1385,
     "capital": false,
-    "realm1444": "Pomerania",
+    "realm1444": null,
     "realm1618": "Unknown",
     "large": false
   },
@@ -2675,7 +2675,7 @@
     "province": "krakow",
     "x": 4482,
     "y": 1977,
-    "capital": false,
+    "capital": true,
     "realm1444": "Poland",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": true
@@ -2685,7 +2685,7 @@
     "x": 4588,
     "y": 1706,
     "capital": true,
-    "realm1444": "Poland",
+    "realm1444": "Mazovia",
     "realm1618": "Polish-Lithuanian Commonwealth",
     "large": false
   },
@@ -2813,7 +2813,7 @@
     "capital": true,
     "realm1444": "Novgorod",
     "realm1618": "Russia",
-    "large": false
+    "large": true
   },
   {
     "province": "neva",
@@ -2973,7 +2973,7 @@
     "x": 6673,
     "y": 2321,
     "capital": false,
-    "realm1444": "Astrakhan",
+    "realm1444": "Great Horde",
     "realm1618": "Russia",
     "large": false
   },
@@ -3026,7 +3026,7 @@
     "province": "karaman",
     "x": 5592,
     "y": 3462,
-    "capital": false,
+    "capital": true,
     "realm1444": "Karaman",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
@@ -3054,7 +3054,7 @@
     "x": 6502,
     "y": 1898,
     "capital": true,
-    "realm1444": "Golden Horde",
+    "realm1444": "Great Horde",
     "realm1618": "Russia",
     "large": false
   },
@@ -3072,7 +3072,7 @@
     "x": 4452,
     "y": 1439,
     "capital": false,
-    "realm1444": "Teutonic Order",
+    "realm1444": null,
     "realm1618": "Brandenburg-Prussia",
     "large": false
   },
@@ -3101,7 +3101,7 @@
     "capital": true,
     "realm1444": "Qara Qoyunlu",
     "realm1618": "Unknown",
-    "large": false
+    "large": true
   },
   {
     "province": "baghdad",
@@ -3155,14 +3155,14 @@
     "capital": false,
     "realm1444": "Ottomans",
     "realm1618": "Ottomans I (Rumelia)",
-    "large": true
+    "large": false
   },
   {
     "province": "beograd",
     "x": 4530,
     "y": 2674,
     "capital": false,
-    "realm1444": "Serbia",
+    "realm1444": "Hungary",
     "realm1618": "Ottomans I (Rumelia)",
     "large": false
   },
@@ -3242,7 +3242,7 @@
     "province": "cyprus",
     "x": 5623,
     "y": 3611,
-    "capital": false,
+    "capital": true,
     "realm1444": "Cyprus",
     "realm1618": "Ottomans II (Egypt)",
     "large": false
@@ -3296,7 +3296,7 @@
     "province": "edirne",
     "x": 5066,
     "y": 2995,
-    "capital": false,
+    "capital": true,
     "realm1444": "Ottomans",
     "realm1618": "Ottomans I (Rumelia)",
     "large": true
@@ -3405,7 +3405,7 @@
     "x": 6537,
     "y": 2184,
     "capital": false,
-    "realm1444": "Golden Horde",
+    "realm1444": "Great Horde",
     "realm1618": "Russia",
     "large": false
   },
@@ -3414,7 +3414,7 @@
     "x": 6312,
     "y": 2493,
     "capital": false,
-    "realm1444": "Golden Horde",
+    "realm1444": "Great Horde",
     "realm1618": "Unknown",
     "large": false
   },
@@ -3729,7 +3729,7 @@
     "x": 6241,
     "y": 2151,
     "capital": false,
-    "realm1444": "Golden Horde",
+    "realm1444": "Great Horde",
     "realm1618": "Russia",
     "large": false
   },
@@ -3791,9 +3791,9 @@
     "province": "zaporoze",
     "x": 5769,
     "y": 2274,
-    "capital": false,
-    "realm1444": "Lithuania",
-    "realm1618": "Unknown",
+    "capital": true,
+    "realm1444": "Unknown",
+    "realm1618": "Zaporozhie",
     "large": false
   }
 ]

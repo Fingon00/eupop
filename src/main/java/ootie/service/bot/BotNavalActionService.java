@@ -9,6 +9,7 @@ import ootie.game.Player;
 import ootie.image.Mapper;
 import ootie.message.MessageHelper;
 import ootie.model.SeazoneModel;
+import ootie.service.action.administrative.ColonizeService;
 
 @UtilityClass
 public class BotNavalActionService {
@@ -168,7 +169,7 @@ public class BotNavalActionService {
         // TODO: Draw a trade card and resolve
         // TODO: Moved merchants of bots that gained botpower to topmost valid node on the card
         if (!placedShip) {
-            if (BotColonizeActionService.getColonialClaims(bot, game).size() < 3 && nextToExplorableSeaZone(bot)) {
+            if (ColonizeService.getColonialClaims(bot, game).size() < 3 && nextToExplorableSeaZone(bot)) {
                 return BotExploreActionService.exploreAction(bot, game);
             }
         }

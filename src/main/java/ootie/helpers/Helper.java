@@ -21,10 +21,13 @@ import net.dv8tion.jda.api.entities.channel.unions.DefaultGuildChannelUnion;
 import net.dv8tion.jda.api.events.interaction.GenericInteractionCreateEvent;
 import net.dv8tion.jda.api.events.interaction.component.ButtonInteractionEvent;
 import ootie.discord.routing.ButtonHandler;
+import ootie.game.Game;
+import ootie.game.Player;
 import ootie.image.Mapper;
 import ootie.logging.BotLogger;
 import ootie.model.AreaModel;
 import ootie.model.ProvinceModel;
+import ootie.model.RealmModel;
 import org.apache.commons.lang3.function.Consumers;
 
 public final class Helper {
@@ -112,6 +115,22 @@ public final class Helper {
             values.add(tokenizer.nextToken().trim());
         }
         return values;
+    }
+
+    public static String getRealmOfProvinceOwner(Game game, String province) {
+        String owner = null;
+        for (Player p : game.getGamePlayers()) {
+            if (p.getAllProvinces().contains(province)) {
+                return p.getRealm();
+            }
+        }
+        for (RealmModel realm : Mapper.getRealms().values()) {
+            if (realm.getProvinces1444().contains(province)) {
+                owner = realm.getId();
+            }
+        }
+
+        return owner;
     }
 
     // Function to find the

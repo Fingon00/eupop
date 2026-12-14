@@ -367,7 +367,11 @@ public class Player extends PlayerProperties {
         if (isBot() && getRealm() != null) {
             return getRealm() + "Bot";
         }
-        return getUserName();
+        String rep = getUserName();
+        if (getRealm() != null) {
+            rep += " **" + getRealm() + "**";
+        }
+        return rep;
     }
 
     public String getPing() {

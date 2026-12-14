@@ -30,7 +30,7 @@ public class LoanService {
                 player.getActionsChannel(),
                 player.getRepresentation() + " took 1 loan (" + (player.getLoans() - 1) + " -> " + player.getLoans()
                         + ") acquiring 5 ducats (" + (player.getDucats() - 5) + " -> " + player.getDucats() + ").");
-        if (player.getLoans() > 4) {
+        if (player.getLoans() > 4 && event != null) {
             Helper.deleteTheOneButton(event);
         }
     }

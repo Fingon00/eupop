@@ -18,6 +18,7 @@ import ootie.message.MessageHelper;
 import ootie.model.AreaModel;
 import ootie.model.ProvinceModel;
 import ootie.model.SeazoneModel;
+import ootie.service.action.administrative.ColonizeService;
 
 @UtilityClass
 public class BotExploreActionService {
@@ -28,8 +29,7 @@ public class BotExploreActionService {
     private record ColonialChainStep(ColonialChainNode node, int distance) {}
 
     public static boolean exploreAction(Player bot, Game game) {
-        int colonialClaims =
-                BotColonizeActionService.getColonialClaims(bot, game).size();
+        int colonialClaims = ColonizeService.getColonialClaims(bot, game).size();
         if (colonialClaims > 2) {
             return colonialTownNode(bot, game);
         } else {
@@ -149,7 +149,7 @@ public class BotExploreActionService {
     }
 
     public static SeazoneModel getSeazoneToPlaceShipToConnectColonialClaimToCapital(Player bot, Game game) {
-        List<String> colonialClaims = BotColonizeActionService.getColonialClaims(bot, game);
+        List<String> colonialClaims = ColonizeService.getColonialClaims(bot, game);
         AreaModel capitalArea = Helper.getAreaByProvince(bot.getCapital());
         if (colonialClaims.isEmpty() || capitalArea == null) {
             return null;
@@ -359,9 +359,7 @@ public class BotExploreActionService {
     }
 
     public static boolean colonialTownNode(Player bot, Game game) {
-        if (BotColonizeActionService.getColonialClaimsConnectedToBotCapital(bot, game)
-                        .size()
-                > 0) {
+        if (ColonizeService.getColonialClaimsConnectedToCapital(bot, game).size() > 0) {
             if (bot.getColonists() > 2) {
                 return BotColonizeActionService.colonizeAction(bot, game);
             } else {
@@ -387,7 +385,7 @@ public class BotExploreActionService {
                         2 + bot.getColonists(),
                         "not being able to place a ship that would bring the bot closer to establishing a connection.");
                 bot.setColonists(0);
-                List<String> colonialClaims = BotColonizeActionService.getColonialClaims(bot, game);
+                List<String> colonialClaims = ColonizeService.getColonialClaims(bot, game);
                 for (String claim : colonialClaims) {
                     bot.getClaims().remove(claim);
                 }

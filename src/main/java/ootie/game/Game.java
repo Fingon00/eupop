@@ -10,7 +10,6 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-
 import lombok.Getter;
 import lombok.Setter;
 import net.dv8tion.jda.api.entities.channel.concrete.TextChannel;
@@ -35,8 +34,8 @@ public class Game extends GameProperties {
 
     public List<Player> getNotBotPlayers() {
         ArrayList<Player> players = new ArrayList<>();
-        for(Player p : getGamePlayers()){
-            if(!p.isBot()){
+        for (Player p : getGamePlayers()) {
+            if (!p.isBot()) {
                 players.add(p);
             }
         }
