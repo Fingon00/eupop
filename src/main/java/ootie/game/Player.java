@@ -58,10 +58,18 @@ public class Player extends PlayerProperties {
         return getCardsInfoThread(true);
     }
 
-    public List<String> getAllProvinces() {
+    public List<String> getAllProvinces(boolean countOccupied) {
         List<String> allProvinces = new ArrayList<>();
         allProvinces.addAll(getSmallProvinces());
         allProvinces.addAll(getLargeProvinces());
+        if (!countOccupied) {
+            List<String> temp = new ArrayList<>(allProvinces);
+            for (String prov : temp) {
+                if (game.isProvinceOccupied(prov)) {
+                    allProvinces.remove(prov);
+                }
+            }
+        }
         return allProvinces;
     }
 
@@ -123,7 +131,7 @@ public class Player extends PlayerProperties {
 
     public List<String> getCoreableAreas() {
         List<String> areas = new ArrayList<>();
-        for (String province : getAllProvinces()) {
+        for (String province : getAllProvinces(false)) {
             AreaModel area = Helper.getAreaByProvince(province);
             if (area.getProvinces().size() == 1) {
                 continue;
@@ -134,7 +142,7 @@ public class Player extends PlayerProperties {
             boolean allOwned = true;
             boolean allCore = true;
             for (String prov : area.getProvinces()) {
-                if (!getAllProvinces().contains(prov)) {
+                if (!getAllProvinces(false).contains(prov)) {
                     allOwned = false;
                 }
                 ProvinceModel pro = Mapper.getProvinces().get(prov);

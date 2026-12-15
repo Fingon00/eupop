@@ -27,12 +27,12 @@ public class StartBotTurnService {
         for (String realm : bot.getAtWarWith()) {
             Player opponent = game.getPlayerByRealmOrColor(realm);
             for (String province : opponent.getOccupiedProvinces()) {
-                if (bot.getAllProvinces().contains(province)) {
+                if (bot.getAllProvinces(true).contains(province)) {
                     return true;
                 }
             }
         }
-        for (String province : bot.getAllProvinces()) {
+        for (String province : bot.getAllProvinces(false)) {
             AreaModel area = Helper.getAreaByProvince(province);
             List<String> realmsInArea = game.getRealmsWithUnitsInArea(area.getID());
             if (realmsInArea.contains("rebel")) {

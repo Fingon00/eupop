@@ -52,7 +52,7 @@ public class ColonizeService {
                 buttons);
     }
 
-    @ButtonHandler("colonize_")
+    @ButtonHandler("payColonize_")
     public static void payColonize(Game game, Player player, ButtonInteractionEvent event, String buttonID) {
         String x = buttonID.split("_")[1];
         Helper.deleteButtons(event);
@@ -116,7 +116,7 @@ public class ColonizeService {
                     return true;
                 }
                 for (String prov : adjacentAreaModel.getProvinces()) {
-                    if (bot.getAllProvinces().contains(prov)) {
+                    if (bot.getAllProvinces(false).contains(prov)) {
                         return isColonialClaimConnectedToBotCapital(bot, game, adjacentArea, visitedClaims);
                     }
                 }

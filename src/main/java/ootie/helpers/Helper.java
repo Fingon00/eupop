@@ -2,6 +2,7 @@ package ootie.helpers;
 
 import java.util.ArrayList;
 import java.util.Collection;
+import java.util.Collections;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Objects;
@@ -59,6 +60,108 @@ public final class Helper {
         if (event instanceof ButtonInteractionEvent bevent) {
             deleteButtonAndDeleteMessageIfEmpty(bevent, true);
         }
+    }
+
+    public static List<String> getAreasInRealm(Game game, String realm) {
+        List<String> areas = new ArrayList<>();
+        Player player = game.getPlayerByRealmOrColor(realm);
+        if (player != null) {
+            for (String prov : player.getAllProvinces(false)) {
+                AreaModel area = Helper.getAreaByProvince(prov);
+                if (!areas.contains(area.getId())) {
+                    areas.add(area.getId());
+                }
+            }
+
+        } else {
+            RealmModel realmM = Mapper.getRealms().get(realm);
+            for (String prov : realmM.getProvinces1444()) {
+                if (!getRealmOfProvinceOwner(game, prov).equalsIgnoreCase(realm)) {
+                    continue;
+                }
+                AreaModel area = Helper.getAreaByProvince(prov);
+                if (!areas.contains(area.getId())) {
+                    areas.add(area.getId());
+                }
+            }
+        }
+        return areas;
+    }
+
+    public static boolean doesPlayerOwnAllProvincesInArea(Player player, String area) {
+        AreaModel aM = Mapper.getAreas().get(area);
+        for (String prov : aM.getProvinces()) {
+            if (!player.getAllProvinces(false).contains(prov)) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    public static int getAllInfluenceInNPRAreas(Game game, String realm, Player player) {
+        int influence = 0;
+        for (String area : getAreasInRealm(game, realm)) {
+            List<String> influenceInArea = game.getInfluenceInArea(area);
+            influence += Collections.frequency(influenceInArea, player.getColor());
+        }
+        return influence;
+    }
+
+    public static int getBaseTaxOfRealm(Game game, String realm) {
+        int baseTax = 0;
+        Player player = game.getPlayerByRealmOrColor(realm);
+        if (player != null) {
+            for (String prov : player.getAllProvinces(false)) {
+                if (player.getSmallProvinces().contains(prov)) {
+                    baseTax++;
+                } else {
+                    baseTax += 2;
+                }
+            }
+
+        } else {
+            RealmModel realmM = Mapper.getRealms().get(realm);
+            for (String prov : realmM.getProvinces1444()) {
+                if (!getRealmOfProvinceOwner(game, prov).equalsIgnoreCase(realm)) {
+                    continue;
+                }
+                ProvinceModel pM = Mapper.getProvinces().get(prov);
+                if (pM.isLarge()) {
+                    baseTax += 2;
+                } else {
+                    baseTax++;
+                }
+            }
+        }
+        return baseTax;
+    }
+
+    public static List<String> getRealmsInArea(Game game, String area) {
+        List<String> realms = new ArrayList<>();
+        AreaModel aM = Mapper.getAreas().get(area);
+        for (String prov : aM.getProvinces()) {
+            boolean foundOwner = false;
+            for (Player player : game.getGamePlayers()) {
+                if (player.getAllProvinces(false).contains(prov)) {
+                    foundOwner = true;
+                    if (!realms.contains(player.getRealm())) {
+                        realms.add(player.getRealm());
+                    }
+                    break;
+                }
+            }
+            if (!foundOwner) {
+                for (RealmModel realm : Mapper.getRealms().values()) {
+                    if (realm.getProvinces1444().contains(prov)) {
+                        if (!realms.contains(realm.getID())) {
+                            realms.add(realm.getId());
+                        }
+                        break;
+                    }
+                }
+            }
+        }
+        return realms;
     }
 
     public static void deleteButtonAndDeleteMessageIfEmpty(ButtonInteractionEvent event, boolean deleteMessage) {
@@ -120,7 +223,7 @@ public final class Helper {
     public static String getRealmOfProvinceOwner(Game game, String province) {
         String owner = null;
         for (Player p : game.getGamePlayers()) {
-            if (p.getAllProvinces().contains(province)) {
+            if (p.getAllProvinces(true).contains(province)) {
                 return p.getRealm();
             }
         }

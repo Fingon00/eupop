@@ -96,7 +96,7 @@ public class BotConvertActionService {
         if ("Counter-Reformed".equalsIgnoreCase(stateReligion)) {
             stateReligion = "Catholic";
         }
-        for (String province : player.getAllProvinces()) {
+        for (String province : player.getAllProvinces(false)) {
             AreaModel area = Helper.getAreaByProvince(province);
             String areaReligion = area.getStartingReligion1444();
             if (area.getProvinces().size() == 1) {

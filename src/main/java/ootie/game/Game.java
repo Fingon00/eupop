@@ -98,7 +98,7 @@ public class Game extends GameProperties {
             if (prov.getTerritoryNumber() > 0) {
                 boolean occupied = false;
                 for (Player player : getGamePlayers()) {
-                    if (player.getAllProvinces().contains(prov.getID())) {
+                    if (player.getAllProvinces(true).contains(prov.getID())) {
                         occupied = true;
                         break;
                     }
@@ -197,10 +197,22 @@ public class Game extends GameProperties {
         }
     }
 
+    public boolean isProvinceOccupied(String province) {
+        for (Player p : getGamePlayers()) {
+            if (p.getOccupiedProvinces().contains(province)) {
+                return true;
+            }
+        }
+        if (getRebelOccupiedProvinces().contains(province)) {
+            return true;
+        }
+        return false;
+    }
+
     public Player getProvinceOwner(String province) {
         Player owner = null;
         for (Player player : getGamePlayers()) {
-            if (player.getAllProvinces().contains(province)) {
+            if (player.getAllProvinces(true).contains(province)) {
                 return player;
             }
         }

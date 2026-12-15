@@ -21,6 +21,7 @@ import ootie.model.ProvinceModel;
 import ootie.model.SeazoneModel;
 import ootie.model.Source.ComponentSource;
 import ootie.service.image.FileUploadService;
+import org.apache.commons.lang3.StringUtils;
 
 public class GameImageHelper {
 
@@ -389,11 +390,13 @@ public class GameImageHelper {
             int protectedShips = 0;
             for (String ship : game.getUnitsInArea(seazoneModel.getId())) {
                 float scale = 0.25f;
+                String name = "Ship";
                 if (ship.contains("fleet")) {
                     scale = 0.35f;
+                    name = "Fleet1";
                 }
                 BufferedImage playerShip = ImageHelper.readScaled(
-                        ResourceHelper.getInstance().getPlayerFile(ship.split("_")[0], "Ship"), scale);
+                        ResourceHelper.getInstance().getPlayerFile(ship.split("_")[0], name), scale);
                 int xCoord = seazoneModel.getTradeProtection1()[0] - playerShip.getWidth() / 2;
                 int yCoord = seazoneModel.getTradeProtection1()[1] - playerShip.getHeight() / 2 - 5;
 
@@ -482,7 +485,9 @@ public class GameImageHelper {
                     scale = 0.35f;
                 }
                 BufferedImage playerInf = ImageHelper.readScaled(
-                        ResourceHelper.getInstance().getPlayerFile(infantry.split("_")[0], "Infantry"), scale);
+                        ResourceHelper.getInstance()
+                                .getPlayerFile(infantry.split("_")[0], StringUtils.capitalize(infantry.split("_")[1])),
+                        scale);
                 g.drawImage(
                         playerInf,
                         area.getInfantryPlacement()[0] - rebelImage.getWidth() + x,

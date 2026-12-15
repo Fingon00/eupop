@@ -93,7 +93,7 @@ public class BotNavalActionService {
 
     public static List<String> getSeaZonesNextToBotPorts(Player bot) {
         List<String> seazones = new ArrayList<>();
-        for (String prov : bot.getAllProvinces()) {
+        for (String prov : bot.getAllProvinces(false)) {
             for (SeazoneModel sz : Mapper.getSeazones().values()) {
                 if (seazones.contains(sz.getAlias())
                         || bot.getLightShips().keySet().contains(sz.getAlias())) {

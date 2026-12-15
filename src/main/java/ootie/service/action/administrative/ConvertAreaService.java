@@ -20,10 +20,10 @@ public class ConvertAreaService {
 
     @ButtonHandler("convertAreaStart")
     public static void convertAreaStart(Game game, Player player, ButtonInteractionEvent event) {
-        if (player.getDucats() < 3 || player.getDiploPower() < 2) {
+        if (player.getDucats() < 3 || player.getAdminPower() < 2) {
             MessageHelper.sendMessageToChannel(
                     player.getActionsChannel(),
-                    "You do not have enough resources to do this action (need 2 diplo power and 3 ducats).");
+                    "You do not have enough resources to do this action (need 2 admin power and 3 ducats).");
             return;
         }
         Helper.deleteButtons(event);
@@ -32,11 +32,11 @@ public class ConvertAreaService {
             buttons.add(Buttons.green("convertArea_" + area, StringUtils.upperCase(area)));
         }
         player.setDucats(player.getDucats() - 3);
-        player.setDiploPower(player.getDiploPower() - 2);
+        player.setAdminPower(player.getAdminPower() - 2);
         MessageHelper.sendMessageToChannel(
                 player.getActionsChannel(),
                 player.getRepresentation() + " is converting an area using 2 administrative power ("
-                        + (player.getDiploPower() + 2) + " -> " + player.getDiploPower() + ") and 3 ducats ("
+                        + (player.getAdminPower() + 2) + " -> " + player.getAdminPower() + ") and 3 ducats ("
                         + (player.getDucats() + 3) + " -> " + player.getDucats() + ").");
         MessageHelper.sendMessageToChannel(
                 player.getActionsChannel(), "Use buttons to decide which area to convert.", buttons);
@@ -54,7 +54,7 @@ public class ConvertAreaService {
         AreaModel aM = Mapper.getAreas().get(area);
         List<Button> buttons = new ArrayList<>();
         for (String prov : aM.getProvinces()) {
-            if (player.getAllProvinces().contains(prov)
+            if (player.getAllProvinces(false).contains(prov)
                     && !player.getUnrestProvinces().contains(prov)) {
                 buttons.add(Buttons.red("addConvertAreaUnrest_" + prov, StringUtils.capitalize(prov)));
             }
@@ -83,7 +83,7 @@ public class ConvertAreaService {
 
     public static List<String> getAreasToConvert(Player player, Game game) {
         List<String> areas = new ArrayList<>();
-        for (String province : player.getAllProvinces()) {
+        for (String province : player.getAllProvinces(false)) {
             AreaModel areaM = Helper.getAreaByProvince(province);
             if (areaM != null) {
                 String aiD = areaM.getID();
@@ -99,7 +99,7 @@ public class ConvertAreaService {
                 }
                 boolean allControlled = true;
                 for (String prov : areaM.getProvinces()) {
-                    if (player.getAllProvinces().contains(prov)) {
+                    if (player.getAllProvinces(true).contains(prov)) {
                         continue;
                     }
                     String realm = Helper.getRealmOfProvinceOwner(game, prov);

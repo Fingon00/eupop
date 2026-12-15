@@ -76,7 +76,7 @@ public class BotExploreActionService {
                 continue;
             }
             for (String border : seazone.getBorders()) {
-                if (bot.getAllProvinces().contains(border.toLowerCase())) {
+                if (bot.getAllProvinces(false).contains(border.toLowerCase())) {
                     seazonesBotCanPlaceIn.add(seazone);
                 }
                 if (bot.getLightShips().containsKey(border)) {
@@ -84,7 +84,7 @@ public class BotExploreActionService {
                 }
             }
             for (String adjacentPort : seazone.getAdjacentPorts()) {
-                if (bot.getAllProvinces().contains(adjacentPort.toLowerCase())) {
+                if (bot.getAllProvinces(false).contains(adjacentPort.toLowerCase())) {
                     seazonesBotCanPlaceIn.add(seazone);
                 }
             }
@@ -155,7 +155,7 @@ public class BotExploreActionService {
             return null;
         }
 
-        Set<String> botProvinces = new HashSet<>(bot.getAllProvinces());
+        Set<String> botProvinces = new HashSet<>(bot.getAllProvinces(false));
         SeazoneModel bestPlacement = null;
         int shortestChain = Integer.MAX_VALUE;
         Set<String> checkedPlacementIDs = new HashSet<>();
@@ -256,7 +256,7 @@ public class BotExploreActionService {
             }
             AreaModel area = Helper.getAreaByProvince(territory);
             for (String border : area.getBorders()) {
-                if (bot.getAllProvinces().contains(border.toLowerCase())) {
+                if (bot.getAllProvinces(false).contains(border.toLowerCase())) {
                     territories.add(territory);
                 }
             }

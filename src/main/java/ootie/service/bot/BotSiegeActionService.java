@@ -52,7 +52,7 @@ public class BotSiegeActionService {
             return false;
         }
         for (String prov : areaM.getProvinces()) {
-            if (!bot.getAllProvinces().contains(prov)
+            if (!bot.getAllProvinces(false).contains(prov)
                     && !bot.getOccupiedProvinces().contains(prov)) {
                 return true;
             }
