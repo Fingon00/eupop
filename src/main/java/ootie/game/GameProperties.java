@@ -49,6 +49,7 @@ public class GameProperties {
     private String romaCardinal;
     private String emperorer;
     private String crusadeTokenArea;
+    private String phaseOfGame;
     private String hreReligion;
     private int imperialAuthority = 3;
     private int imperialManpower = 0;

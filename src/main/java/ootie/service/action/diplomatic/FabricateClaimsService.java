@@ -20,7 +20,7 @@ public class FabricateClaimsService {
     public static void fabricateClaimsStart(Game game, Player player, ButtonInteractionEvent event) {
         List<Button> buttons = new ArrayList<>();
         Helper.deleteButtons(event);
-        for (String area : getAreasPlayerCanInfluence(player, game)) {
+        for (String area : getAreasPlayerCanClaim(player, game)) {
             buttons.add(Buttons.green("addClaimToArea_" + area, StringUtils.upperCase(area)));
         }
         MessageHelper.sendMessageToChannel(
@@ -48,9 +48,10 @@ public class FabricateClaimsService {
                 player.getRepresentation() + " used 2 Diplo Power (" + (player.getDiploPower() + 2) + " -> "
                         + player.getDiploPower() + ") to add a claim to " + StringUtils.upperCase(area) + ".");
         Helper.deleteTheOneButton(event);
+        // TODO: Add ability for any realms in area to use counter-espionage
     }
 
-    public static List<String> getAreasPlayerCanInfluence(Player player, Game game) {
+    public static List<String> getAreasPlayerCanClaim(Player player, Game game) {
         List<String> areas = new ArrayList<>();
         List<String> areasPlayerIsIn = Helper.getAreasInRealm(game, player.getRealm());
         for (String area : areasPlayerIsIn) {

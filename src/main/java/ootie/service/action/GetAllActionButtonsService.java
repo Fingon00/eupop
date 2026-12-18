@@ -10,6 +10,7 @@ import ootie.game.Player;
 import ootie.message.MessageHelper;
 import ootie.service.action.administrative.ColonizeService;
 import ootie.service.action.administrative.ConvertAreaService;
+import ootie.service.action.diplomatic.FabricateClaimsService;
 import ootie.service.action.diplomatic.ForgeAllianceService;
 
 public class GetAllActionButtonsService {
@@ -70,7 +71,10 @@ public class GetAllActionButtonsService {
                         > 0) {
                     buttons.add(Buttons.blue("forgeAllianceStart", "Forge Alliance"));
                 }
-                if (player.getDiploPower() > 1) {
+                if (player.getDiploPower() > 1
+                        && FabricateClaimsService.getAreasPlayerCanClaim(player, game)
+                                        .size()
+                                > 0) {
                     buttons.add(Buttons.blue("fabricateClaimsStart", "Fabricate Claims"));
                 }
             }

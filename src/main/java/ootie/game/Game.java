@@ -48,6 +48,13 @@ public class Game extends GameProperties {
 
     private boolean autoPingEnabled;
 
+    public Player getActivePlayer() {
+        if (getActivePlayerID() != null) {
+            return getPlayer(getActivePlayerID());
+        }
+        return null;
+    }
+
     @Getter
     @Setter
     private List<String> savedButtons = new ArrayList<>();

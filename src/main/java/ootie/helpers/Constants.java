@@ -41,6 +41,7 @@ public final class Constants {
     public static final String ROLL_DICE = "roll_dice";
     public static final String DICE_TYPE = "dice_type";
     public static final String DICE_COUNT = "dice_count";
+    public static final String UNDO_OPTION = "undo_option";
     public static final int MAX_DICE_PER_ROLL = 30;
     public static final List<String> DICE_TYPES = List.of("infantry", "exploration", "artillery", "cavalry", "rebel");
 
