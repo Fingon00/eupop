@@ -26,6 +26,7 @@ import net.dv8tion.jda.api.utils.ChunkingFilter;
 import net.dv8tion.jda.api.utils.MemberCachePolicy;
 import net.dv8tion.jda.api.utils.cache.CacheFlag;
 import ootie.OotieBot;
+import ootie.cron.AutoPingCron;
 import ootie.discord.commands.SlashCommandManager;
 import ootie.discord.listeners.ListenerManager;
 import ootie.executors.ExecutorServiceManager;
@@ -173,7 +174,7 @@ public class JdaService {
     }
 
     public static void registerAndStartCronJobs() {
-        // AutoPingCron.register();
+        AutoPingCron.register();
         // PersistToSqlCron.register();
     }
 

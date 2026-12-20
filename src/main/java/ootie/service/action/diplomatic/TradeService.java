@@ -1,7 +1,10 @@
 package ootie.service.action.diplomatic;
 
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Optional;
+import java.util.Set;
 import net.dv8tion.jda.api.components.buttons.Button;
 import net.dv8tion.jda.api.events.interaction.component.ButtonInteractionEvent;
 import ootie.discord.routing.ButtonHandler;
@@ -16,6 +19,8 @@ import ootie.model.SeazoneModel;
 import ootie.model.TradeCardModel;
 
 public class TradeService {
+
+    public record ShipMove(String sourceSeaZone, String destinationSeaZone) {}
 
     @ButtonHandler("tradeStart")
     public static void tradeStart(Game game, Player player, ButtonInteractionEvent event) {
@@ -96,26 +101,106 @@ public class TradeService {
     }
 
     public static boolean isPlayerConnectedToTradeNode(Game game, Player player, TradeNode tradenode) {
-        List<String> areas = Helper.getAreasInRealm(game, player.getRealm());
+        return isPlayerConnectedToTradeNode(
+                game, player, tradenode, player.getLightShips().keySet());
+    }
+
+    public static Optional<ShipMove> getShipMoveToConnectToTradeNode(Game game, Player player, TradeNode tradenode) {
+        if (isPlayerConnectedToTradeNode(game, player, tradenode)) {
+            return Optional.empty();
+        }
+
+        Set<String> occupiedSeaZones = new HashSet<>(player.getLightShips().keySet());
+        for (var source : player.getLightShips().entrySet()) {
+            int[] ships = source.getValue();
+            if (ships == null || ships.length == 0 || ships[0] < 1) {
+                continue;
+            }
+
+            SeazoneModel sourceSeaZone = Mapper.getSeazones().get(source.getKey());
+            if (sourceSeaZone == null) {
+                continue;
+            }
+
+            for (String destinationSeaZone : sourceSeaZone.getBorders()) {
+                if (!Mapper.getSeazones().containsKey(destinationSeaZone)
+                        || occupiedSeaZones.contains(destinationSeaZone)) {
+                    continue;
+                }
+
+                boolean isLegalMove = true; // TODO: Replace with the actual ship-movement legality check.
+                if (!isLegalMove) {
+                    continue;
+                }
+
+                Set<String> hypotheticalSeaZones = new HashSet<>(occupiedSeaZones);
+                if (ships[0] == 1) {
+                    hypotheticalSeaZones.remove(source.getKey());
+                }
+                hypotheticalSeaZones.add(destinationSeaZone);
+
+                if (isPlayerConnectedToTradeNode(game, player, tradenode, hypotheticalSeaZones)) {
+                    return Optional.of(new ShipMove(source.getKey(), destinationSeaZone));
+                }
+            }
+        }
+
+        return Optional.empty();
+    }
+
+    private static boolean isPlayerConnectedToTradeNode(
+            Game game, Player player, TradeNode tradenode, Set<String> occupiedSeaZones) {
+        List<String> placesPlayerIsIn = Helper.getAreasInRealm(game, player.getRealm());
         for (String prov : player.getVassalProvinces()) {
             AreaModel area = Helper.getAreaByProvince(prov);
-            if (!areas.contains(area.getId())) {
-                areas.add(area.getId());
+            if (!placesPlayerIsIn.contains(area.getId())) {
+                placesPlayerIsIn.add(area.getId());
             }
         }
         for (String area : player.getInfluence()) {
-            if (!areas.contains(area)) {
-                areas.add(area);
+            if (!placesPlayerIsIn.contains(area)) {
+                placesPlayerIsIn.add(area);
             }
         }
-        for (String seazone : player.getLightShips().keySet()) {
-            areas.add(seazone);
-        }
-        for (SeazoneModel seazone : Mapper.getSeazones().values()) {
-            if (seazone.getAdjacentTradeNodes().contains(tradenode.getTradeNodeName())) {}
+        for (String seazone : occupiedSeaZones) {
+            placesPlayerIsIn.add(seazone);
         }
 
-        return true;
+        AreaModel startingArea = Helper.getAreaByProvince(player.getCapital());
+        List<String> searchedPlaces = new ArrayList<>();
+        List<String> placesToSearch = new ArrayList<>();
+        boolean foundTradeNode = false;
+        placesToSearch.add(startingArea.getId());
+        while (!foundTradeNode && !placesToSearch.isEmpty()) {
+            String areaOrSZ = placesToSearch.removeFirst();
+            searchedPlaces.add(areaOrSZ);
+            AreaModel area = Mapper.getAreas().get(areaOrSZ);
+            SeazoneModel seazone = Mapper.getSeazones().get(areaOrSZ);
+            if (area != null) {
+                if (area.getAdjacentTradeNodes().contains(tradenode.getTradeNodeName())) {
+                    foundTradeNode = true;
+                    break;
+                }
+                for (String border : area.getBorders()) {
+                    if (placesPlayerIsIn.contains(border) && !searchedPlaces.contains(border)) {
+                        placesToSearch.add(border);
+                    }
+                }
+            }
+            if (seazone != null) {
+                if (seazone.getAdjacentTradeNodes().contains(tradenode.getTradeNodeName())) {
+                    foundTradeNode = true;
+                    break;
+                }
+                for (String border : seazone.getBorders()) {
+                    if (placesPlayerIsIn.contains(border) && !searchedPlaces.contains(border)) {
+                        placesToSearch.add(border);
+                    }
+                }
+            }
+        }
+
+        return foundTradeNode;
     }
 
     public static int getTradeValue(Player player, TradeNode tradeNode, boolean includeKeyProvinces) {

@@ -12,6 +12,9 @@ import java.util.Map;
 import java.util.Set;
 import lombok.Getter;
 import lombok.Setter;
+import net.dv8tion.jda.api.entities.Guild;
+import net.dv8tion.jda.api.entities.Role;
+import net.dv8tion.jda.api.entities.User;
 import net.dv8tion.jda.api.entities.channel.concrete.TextChannel;
 import ootie.discord.JdaService;
 import ootie.helpers.Constants;
@@ -19,6 +22,7 @@ import ootie.image.Mapper;
 import ootie.json.JsonMapperManager;
 import ootie.model.ActionCardModel;
 import ootie.model.ProvinceModel;
+import org.apache.commons.lang3.StringUtils;
 import tools.jackson.databind.json.JsonMapper;
 
 public class Game extends GameProperties {
@@ -72,6 +76,48 @@ public class Game extends GameProperties {
 
     public Game() {
         long currentTimeMillis = System.currentTimeMillis();
+    }
+
+    public String getPing() {
+        Role role = getGameRole();
+        if (role != null) {
+            return role.getAsMention();
+        }
+        StringBuilder sb = new StringBuilder(getName()).append(' ');
+        for (String playerID : getPlayers().keySet()) {
+            User user = JdaService.jda.getUserById(playerID);
+            if (user != null) sb.append(user.getAsMention()).append(' ');
+        }
+        return sb.toString();
+    }
+
+    public TextChannel getActionsChannel() {
+        return getMainGameChannel();
+    }
+
+    public Guild getGuild() {
+        if (JdaService.jda != null && StringUtils.isNumeric(getGuildID())) {
+            return JdaService.jda.getGuildById(getGuildID());
+        }
+
+        TextChannel actionsChannel = getActionsChannel();
+        if (actionsChannel != null) {
+            return actionsChannel.getGuild();
+        }
+
+        return null;
+    }
+
+    private Role getGameRole() {
+        if (getGuild() == null) {
+            return null;
+        }
+        for (Role role : getGuild().getRoles()) {
+            if (getName().equals(role.getName().toLowerCase())) {
+                return role;
+            }
+        }
+        return null;
     }
 
     public Player addPlayer(String id, String name) {

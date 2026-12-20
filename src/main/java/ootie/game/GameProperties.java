@@ -45,11 +45,13 @@ public class GameProperties {
     private List<String> playerOrder = new ArrayList<>();
     private List<String> rebels = new ArrayList<>();
     private List<String> rebelOccupiedProvinces = new ArrayList<>();
+    private List<String> devastatedAreas = new ArrayList<>();
     private List<String> pirates = new ArrayList<>();
     private String romaCardinal;
     private String emperorer;
     private String crusadeTokenArea;
     private String phaseOfGame;
+    String guildID;
     private String hreReligion;
     private int imperialAuthority = 3;
     private int imperialManpower = 0;
