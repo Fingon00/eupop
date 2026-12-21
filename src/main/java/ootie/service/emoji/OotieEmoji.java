@@ -37,6 +37,7 @@ public interface OotieEmoji {
     static Set<OotieEmoji> allEmojiEnums() {
         Set<OotieEmoji> values = new HashSet<>();
         values.addAll(Arrays.asList(DiceEmojis.values()));
+        values.addAll(Arrays.asList(MiscEmojis.values()));
         // And then everything else
 
         return values;
@@ -54,6 +55,7 @@ public interface OotieEmoji {
     static OotieEmoji findEmoji(String category, String name) {
         return switch (category.toLowerCase()) {
             case "dice", "diceemojis" -> getEmojiFromName(DiceEmojis.class, name);
+            case "misc", "miscemojis" -> getEmojiFromName(MiscEmojis.class, name);
             default -> null;
         };
     }

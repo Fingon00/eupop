@@ -21,7 +21,10 @@ public class BotColonizeActionService {
             } else {
                 bot.setColonists(0);
             }
-            String claimToReplace = colonialClaimsConnectedToBotCapital.get(0);
+            if (colonialClaimsConnectedToBotCapital.isEmpty()) {
+                return false;
+            }
+            String claimToReplace = colonialClaimsConnectedToBotCapital.getFirst();
             bot.getClaims().remove(claimToReplace);
             bot.getSmallProvinces().add(claimToReplace);
             MessageHelper.sendMessageToChannel(

@@ -6,6 +6,7 @@ import lombok.experimental.UtilityClass;
 import ootie.game.Game;
 import ootie.game.Player;
 import ootie.message.MessageHelper;
+import ootie.service.action.minor.ExcommunicationService;
 
 @UtilityClass
 public class BotPapalCuriaActionService {
@@ -27,7 +28,8 @@ public class BotPapalCuriaActionService {
                     } else {
                         boolean otherCatholicsNNoActiveCrusadeExcom = otherCatholicsNNoActiveCrusadeExcom(bot, game);
                         if (otherCatholicsNNoActiveCrusadeExcom) {
-                            // TODO: EXCOM opponent
+                            Player opponent = getEligibleOpponents(bot, game).getFirst();
+                            ExcommunicationService.excommunicate(game, bot, opponent);
                             resolved = true;
                         }
                     }
@@ -35,7 +37,8 @@ public class BotPapalCuriaActionService {
             } else {
                 boolean otherCatholicsNNoActiveCrusadeExcom = otherCatholicsNNoActiveCrusadeExcom(bot, game);
                 if (game.getAge() < 3 && otherCatholicsNNoActiveCrusadeExcom) {
-                    // EXCOM opponent
+                    Player opponent = getEligibleOpponents(bot, game).getFirst();
+                    ExcommunicationService.excommunicate(game, bot, opponent);
                     resolved = true;
                 } else {
                     game.getNonRomaCardinals().add(0, bot.getRealm());

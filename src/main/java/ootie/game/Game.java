@@ -108,6 +108,34 @@ public class Game extends GameProperties {
         return null;
     }
 
+    public Player getWinner() {
+        Player p = null;
+        int highestScore = 0;
+        for (Player player : getGamePlayers()) {
+            if (player.getPrestige() > highestScore) {
+                p = player;
+                continue;
+            }
+            if (player.getPrestige() == highestScore && p != null) {
+                if (player.getTotalMonarchPower() > p.getTotalMonarchPower()) {
+                    p = player;
+                    continue;
+                }
+                if (player.getTotalMonarchPower() == p.getTotalMonarchPower()) {
+                    if (player.getDucats() > p.getDucats()) {
+                        p = player;
+                        continue;
+                    }
+                    if (player.getDucats() == p.getDucats()) {
+                        p = null;
+                        continue;
+                    }
+                }
+            }
+        }
+        return p;
+    }
+
     private Role getGameRole() {
         if (getGuild() == null) {
             return null;
@@ -118,6 +146,45 @@ public class Game extends GameProperties {
             }
         }
         return null;
+    }
+
+    public List<Player> getCatholicPRRealms() {
+        List<Player> players = new ArrayList<>();
+        for (Player player : getGamePlayers()) {
+            if ("Catholic".equalsIgnoreCase(player.getStateReligion())
+                    || "Counter-Reformed".equalsIgnoreCase(player.getStateReligion())) {
+                players.add(player);
+            }
+        }
+        return players;
+    }
+
+    public List<Player> getCommittedToCrusadeRealms() {
+        List<Player> players = new ArrayList<>();
+        for (Player player : getGamePlayers()) {
+            if (player.isCommittedToCrusade()) {
+                players.add(player);
+            }
+        }
+        return players;
+    }
+
+    public void increaseWaitCount(Player player, int amount) {
+        int waitAmount = amount;
+        if (!getStoredValue(player.getRealm() + "waitAmount").isEmpty()) {
+            waitAmount += Integer.parseInt(getStoredValue(player.getRealm() + "waitAmount"));
+        }
+        setStoredValue(player.getRealm() + "waitAmount", "" + waitAmount);
+    }
+
+    public boolean decreaseWaitCount(Player player) {
+        int waitAmount = 0;
+        if (!getStoredValue(player.getRealm() + "waitAmount").isEmpty()) {
+            waitAmount += Integer.parseInt(getStoredValue(player.getRealm() + "waitAmount"));
+        }
+        waitAmount--;
+        setStoredValue(player.getRealm() + "waitAmount", "" + waitAmount);
+        return waitAmount == 0;
     }
 
     public Player addPlayer(String id, String name) {

@@ -2,6 +2,7 @@ package ootie.game;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 import java.util.Objects;
 import java.util.Random;
 import javax.annotation.Nullable;
@@ -42,6 +43,10 @@ public class Player extends PlayerProperties {
 
     public Player(Game game) {
         this.game = game;
+    }
+
+    public int getTotalMonarchPower() {
+        return getDiploPower() + getAdminPower() + getMilitaryPower();
     }
 
     public boolean is(Player p2) {
@@ -181,6 +186,43 @@ public class Player extends PlayerProperties {
         } else {
             announcement += ".";
         }
+        MessageHelper.sendMessageToChannel(getCardsInfoThreadParentChannel(), announcement);
+    }
+
+    public void adjustMonarchPower(String type, int amount, String reason) {
+        if (amount == 0) {
+            return;
+        }
+
+        String powerName;
+        int previousAmount;
+        switch (type.toLowerCase(Locale.ROOT)) {
+            case "admin", "administrative" -> {
+                powerName = "Administrative";
+                previousAmount = getAdminPower();
+                setAdminPower(previousAmount + amount);
+            }
+            case "diplo", "diplomatic" -> {
+                powerName = "Diplomatic";
+                previousAmount = getDiploPower();
+                setDiploPower(previousAmount + amount);
+            }
+            case "military" -> {
+                powerName = "Military";
+                previousAmount = getMilitaryPower();
+                setMilitaryPower(previousAmount + amount);
+            }
+            default -> throw new IllegalArgumentException("Unknown monarch power type: " + type);
+        }
+
+        int currentAmount = previousAmount + amount;
+        String action = amount > 0 ? "gained" : "lost";
+        String announcement = getUserName() + " " + action + " " + Math.abs(amount) + " " + powerName + " power ("
+                + previousAmount + " -> " + currentAmount + ")";
+        if (reason != null && !reason.isBlank()) {
+            announcement += " due to " + reason;
+        }
+        announcement += ".";
         MessageHelper.sendMessageToChannel(getCardsInfoThreadParentChannel(), announcement);
     }
 

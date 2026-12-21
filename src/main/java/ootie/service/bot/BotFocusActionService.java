@@ -19,7 +19,7 @@ public class BotFocusActionService {
             if (bot.getBotFocusCubes().size() >= threshold) {
                 bot.setBotFocusCubes(new ArrayList<>());
                 String availableMilestone = getAvailableMilestone(bot, game, type);
-                if (availableMilestone.isEmpty()) {
+                if (!availableMilestone.isEmpty()) {
                     bot.setBotPower(bot.getBotPower() + 2);
                     bot.completeMilestone(availableMilestone);
                 } else {

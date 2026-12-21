@@ -16,7 +16,8 @@ public class BotSpyActionService {
             if (!bot.getAtWarPROpponents().isEmpty()) {
                 Player pr = bot.selectOpponentForBotAction(bot.getAtWarPROpponents());
                 if (pr.getUnrestProvinces().size() > 2) {
-                    // TODO: PR must roll rebel dice
+                    // TODO: PR rebel-dice resolution is not implemented.
+                    resolved = true;
                 } else {
                     String town1 = getTownToAddUnrest(pr);
                     if (town1 != null) {
@@ -33,8 +34,7 @@ public class BotSpyActionService {
                 }
                 resolved = true;
             } else {
-                // Military
-                resolved = true;
+                resolved = BotMilitaryActionService.militaryAction(bot, game);
             }
         } else {
             Player pr = bot.selectOpponentForBotAction(bot.getGame().getGamePlayers());

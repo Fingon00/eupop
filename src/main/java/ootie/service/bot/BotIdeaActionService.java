@@ -25,6 +25,7 @@ public class BotIdeaActionService {
                         bot.researchIdea(matchingIdea);
                         resolved = true;
                     }
+                    x++;
                 }
             }
         } else {
@@ -36,6 +37,7 @@ public class BotIdeaActionService {
                     bot.researchIdea(matchingIdea);
                     resolved = true;
                 }
+                x++;
             }
         }
 

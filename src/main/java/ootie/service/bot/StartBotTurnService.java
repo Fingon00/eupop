@@ -58,7 +58,7 @@ public class StartBotTurnService {
                 BotDefendAction.resolveDefendAction(bot, game);
                 return;
             } else {
-                boolean botCanSiege = false; // TODO: Write a method that checks if the bots army can siege
+                boolean botCanSiege = BotSiegeActionService.canBotSiegeHere(bot, game);
                 if (botCanSiege) {
                     BotSiegeActionService.siegeAction(bot, game);
                 } else {
@@ -147,10 +147,10 @@ public class StartBotTurnService {
                 return BotEventActionService.eventAction(bot, game);
             }
             case "Military" -> {
-                // TODO: This
+                return BotMilitaryActionService.militaryAction(bot, game);
             }
             case "Diplomacy" -> {
-                // TODO: This
+                return BotDiplomacyActionService.diplomacyAction(bot, game);
             }
             case "Naval" -> {
                 return BotNavalActionService.navalAction(bot, game);

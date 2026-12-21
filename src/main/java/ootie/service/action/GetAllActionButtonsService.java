@@ -12,6 +12,7 @@ import ootie.service.action.administrative.ColonizeService;
 import ootie.service.action.administrative.ConvertAreaService;
 import ootie.service.action.diplomatic.FabricateClaimsService;
 import ootie.service.action.diplomatic.ForgeAllianceService;
+import ootie.service.action.minor.ExcommunicationService;
 
 public class GetAllActionButtonsService {
 
@@ -136,7 +137,12 @@ public class GetAllActionButtonsService {
             buttons.add(Buttons.gray(
                     "acStart", "Play Action Card (" + player.getActionCards().size() + ")"));
         }
-        // Papal Controller actions
+        if (player == game.getPapalController()
+                && game.getCrusadeTokenArea() == null
+                && ExcommunicationService.getEligibleTargets(game, player).size() > 0
+                && player.getDiploPower() > 1) {
+            buttons.add(Buttons.red("excommunicateStart", "Excommunicate"));
+        }
         return buttons;
     }
 }
