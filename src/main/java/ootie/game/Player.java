@@ -5,7 +5,11 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Objects;
 import java.util.Random;
+
 import javax.annotation.Nullable;
+
+import org.apache.commons.lang3.StringUtils;
+
 import lombok.Getter;
 import net.dv8tion.jda.api.entities.channel.concrete.TextChannel;
 import net.dv8tion.jda.api.entities.channel.concrete.ThreadChannel;
@@ -24,7 +28,6 @@ import ootie.message.MessageHelper;
 import ootie.model.AreaModel;
 import ootie.model.ProvinceModel;
 import ootie.service.image.FileUploadService;
-import org.apache.commons.lang3.StringUtils;
 
 public class Player extends PlayerProperties {
 
@@ -76,6 +79,19 @@ public class Player extends PlayerProperties {
             }
         }
         return allProvinces;
+    }
+
+
+    public List<String> getUnoccupiedVassalProvinces(){
+        List<String> allV = new ArrayList<>();
+        allV.addAll(getVassalProvinces());
+        List<String> temp = new ArrayList<>(allV);
+        for (String prov : temp) {
+            if (game.isProvinceOccupied(prov)) {
+                allV.remove(prov);
+            }
+        }
+        return allV;
     }
 
     @Nullable

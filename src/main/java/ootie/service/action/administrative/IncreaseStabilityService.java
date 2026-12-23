@@ -16,6 +16,9 @@ public class IncreaseStabilityService {
         if (player == game.getPapalController()) {
             bonus++;
         }
+        if (player.getIdeas().contains("ADM-Inquisition")) {
+            bonus++;
+        }
         if ("Orthodox".equalsIgnoreCase(player.getStateReligion())
                 && (player.getStability() < 1 && player.getStability() > -2)) {
             bonus++;

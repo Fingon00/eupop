@@ -11,25 +11,33 @@ public class LoanService {
 
     @ButtonHandler("payLoan")
     public static void payLoan(Game game, Player player, ButtonInteractionEvent event) {
-        player.setDucats(player.getDucats() - 6);
+        int loanAmount = 6;
+        if (player.getIdeas().contains("ADM-National-Bank")) {
+            loanAmount = 9;
+        }
+        player.setDucats(player.getDucats() - loanAmount);
         player.setLoans(player.getLoans() - 1);
         MessageHelper.sendMessageToChannel(
                 player.getActionsChannel(),
                 player.getRepresentation() + " paid off 1 loan (" + (player.getLoans() + 1) + " -> " + player.getLoans()
-                        + ") using 6 ducats (" + (player.getDucats() + 6) + " -> " + player.getDucats() + ").");
-        if (player.getDucats() < 6 || player.getLoans() < 1) {
+                        + ") using "+loanAmount+" ducats (" + (player.getDucats() + loanAmount) + " -> " + player.getDucats() + ").");
+        if (player.getDucats() < loanAmount || player.getLoans() < 1) {
             Helper.deleteTheOneButton(event);
         }
     }
 
     @ButtonHandler("takeLoan")
     public static void takeLoan(Game game, Player player, ButtonInteractionEvent event) {
-        player.setDucats(player.getDucats() + 5);
+        int loanAmount = 5;
+        if (player.getIdeas().contains("ADM-National-Bank")) {
+            loanAmount = 8;
+        }
+        player.setDucats(player.getDucats() + loanAmount);
         player.setLoans(player.getLoans() + 1);
         MessageHelper.sendMessageToChannel(
                 player.getActionsChannel(),
                 player.getRepresentation() + " took 1 loan (" + (player.getLoans() - 1) + " -> " + player.getLoans()
-                        + ") acquiring 5 ducats (" + (player.getDucats() - 5) + " -> " + player.getDucats() + ").");
+                        + ") acquiring "+loanAmount+" ducats (" + (player.getDucats() - loanAmount) + " -> " + player.getDucats() + ").");
         if (player.getLoans() > 4 && event != null) {
             Helper.deleteTheOneButton(event);
         }

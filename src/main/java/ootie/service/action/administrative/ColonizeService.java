@@ -3,6 +3,7 @@ package ootie.service.action.administrative;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+
 import net.dv8tion.jda.api.components.buttons.Button;
 import net.dv8tion.jda.api.events.interaction.component.ButtonInteractionEvent;
 import ootie.discord.buttons.Buttons;
@@ -41,9 +42,13 @@ public class ColonizeService {
                 player.getActionsChannel(),
                 player.getRepresentation() + " colonized " + StringUtils.capitalize(province) + ".");
         List<Button> buttons = new ArrayList<>();
-        for (int x = 0; x < 5; x++) {
-            if (player.getColonists() + x > 3 && player.getAdminPower() - x >= 0) {
-                buttons.add(Buttons.green("payColonize_" + x, (4 - x) + " Colonists and " + x + " Admin Power"));
+        int threshold = 4;
+        if (player.getIdeas().contains("ADM-Colonization-Policy")) {
+            threshold--;
+        }
+        for (int x = 0; x < threshold+1; x++) {
+            if (player.getColonists() + x > threshold-1 && player.getAdminPower() - x >= 0) {
+                buttons.add(Buttons.green("payColonize_" + x, (threshold - x) + " Colonists and " + x + " Admin Power"));
             }
         }
         MessageHelper.sendMessageToChannel(
@@ -57,12 +62,16 @@ public class ColonizeService {
         String x = buttonID.split("_")[1];
         Helper.deleteButtons(event);
         Integer adminPower = Integer.parseInt(x);
-        int colonists = 4 - adminPower;
+        int threshold = 4;
+        if (player.getIdeas().contains("ADM-Colonization-Policy")) {
+            threshold--;
+        }
+        int colonists = threshold - adminPower;
         player.setColonists(player.getColonists() - colonists);
         player.setAdminPower(player.getAdminPower() - adminPower);
         MessageHelper.sendMessageToChannel(
                 player.getActionsChannel(),
-                player.getRepresentation() + " used " + (4 - adminPower) + " colonists ("
+                player.getRepresentation() + " used " + (threshold - adminPower) + " colonists ("
                         + (player.getColonists() + colonists) + " -> " + player.getColonists() + ") and " + adminPower
                         + " Admin Power (" + (player.getAdminPower() + adminPower) + " -> " + player.getAdminPower()
                         + ").");

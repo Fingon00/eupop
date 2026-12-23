@@ -2,6 +2,7 @@ package ootie.service.action;
 
 import java.util.ArrayList;
 import java.util.List;
+
 import net.dv8tion.jda.api.components.buttons.Button;
 import ootie.discord.buttons.Buttons;
 import ootie.discord.routing.ButtonHandler;
@@ -35,7 +36,11 @@ public class GetAllActionButtonsService {
         if (player.getLoans() < 5) {
             buttons.add(Buttons.green("takeLoan", "Take Loan"));
         }
-        if (player.getLoans() > 0 && player.getDucats() > 5) {
+        int loanAmount = 6;
+        if (player.getIdeas().contains("ADM-National-Bank")) {
+            loanAmount = 9;
+        }
+        if (player.getLoans() > 0 && player.getDucats() >= loanAmount) {
             buttons.add(Buttons.blue("payLoan", "Pay Loan"));
         }
         if (player.getActionCards().size() > 0) {
@@ -89,28 +94,40 @@ public class GetAllActionButtonsService {
 
     public static List<Button> getAdministrativeActions(Game game, Player player) {
         List<Button> buttons = new ArrayList<>();
-        if (player.getAdminPower() > 1) {
-            int bonus = 0;
-            if (player == game.getPapalController()) {
-                bonus++;
-            }
-            if ("Orthodox".equalsIgnoreCase(player.getStateReligion())
-                    && (player.getStability() < 1 && player.getStability() > -2)) {
-                bonus++;
-            }
-            if (player.getAdminPower() + bonus > 4 + player.getStability()) {
-                buttons.add(Buttons.green("increaseStabilityStart", "Increase Stability"));
-            }
-            if (!ConvertAreaService.getAreasToConvert(player, game).isEmpty()) {
-                buttons.add(Buttons.green("convertAreaStart", "Convert Area"));
-            }
-            if (player.getColonists() + player.getAdminPower() > 3
-                    && ColonizeService.getColonialClaimsConnectedToCapital(player, game)
-                                    .size()
-                            > 0) {
-                buttons.add(Buttons.green("colonizeStart", "Colonize"));
-            }
+       
+        int bonus = 0;
+        if (player == game.getPapalController()) {
+            bonus++;
         }
+        if ("Orthodox".equalsIgnoreCase(player.getStateReligion())
+                && (player.getStability() < 1 && player.getStability() > -2)) {
+            bonus++;
+        }
+        if (player.getIdeas().contains("ADM-Church-Attendance-Duty")) {
+            bonus++;
+        }
+        int cost = 5+player.getStability()-bonus;
+        if (player.getAdminPower()>= cost) {
+            buttons.add(Buttons.green("increaseStabilityStart", "Increase Stability ("+cost+" Admin Power)"));
+        }
+        bonus = 0;
+        if (player.getIdeas().contains("ADM-Inquisition")) {
+            bonus++;
+        }
+        if (player.getAdminPower() + bonus > 1 && !ConvertAreaService.getAreasToConvert(player, game).isEmpty()) {
+            buttons.add(Buttons.green("convertAreaStart", "Convert Area"));
+        }
+        bonus = 0;
+        if (player.getIdeas().contains("ADM-Colonization-Policy")) {
+            bonus++;
+        }
+        if (player.getColonists() + player.getAdminPower() + bonus> 3
+                && ColonizeService.getColonialClaimsConnectedToCapital(player, game)
+                                .size()
+                        > 0) {
+            buttons.add(Buttons.green("colonizeStart", "Colonize"));
+        }
+        
         return buttons;
     }
 

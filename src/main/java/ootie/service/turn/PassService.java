@@ -9,12 +9,13 @@ public class PassService {
     public static void pass(Player player, Game game) {
         MessageHelper.sendMessageToChannel(game.getMainGameChannel(), player.getRepresentation() + " passed.");
         player.setPassed(true);
+        game.getPassOrder().add(player.getRealm());
         giveOutPassingRewards(player, game);
         Player nextPlayer = game.getNextPlayer(player);
         if (nextPlayer != null) {
             TurnStartService.startTurn(nextPlayer, game);
         } else {
-            // TODO: Start next phase
+            //TODO: Peace and rebels
         }
     }
 

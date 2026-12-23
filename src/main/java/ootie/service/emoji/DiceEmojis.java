@@ -43,6 +43,15 @@ public enum DiceEmojis implements OotieEmoji {
         };
     }
 
+    public static String getDieResult(String type, int value) {
+        return switch (type) {
+            case "infantry" -> getInfantryDieResult(value);
+            case "artillery" -> getArtilleryDieResult(value);
+            case "cavalry" -> getCavalryDieResult(value);
+            default -> String.valueOf(value);
+        };
+    }
+
     public static String getInfantryDieEmoji(int value) {
         return switch (value) {
             case 1 -> infantry1.toString();
@@ -51,6 +60,35 @@ public enum DiceEmojis implements OotieEmoji {
             case 4 -> infantry4.toString();
             case 5 -> infantry5.toString();
             case 6 -> infantry6.toString();
+            default -> String.valueOf(value);
+        };
+    }
+
+    public static String getInfantryDieResult(int value) {
+        return switch (value) {
+            case 1, 2 -> "infantry";
+            case 3 -> "cavalry";
+            case 4 -> "blank";
+            case 5 -> "infantry_hollow";
+            case 6 -> "artillery";
+            default -> String.valueOf(value);
+        };
+    }
+
+    public static String getArtilleryDieResult(int value) {
+        return switch (value) {
+            case 1, 2 -> "infantry";
+            case 3,4,6 -> "artillery";
+            case 5 -> "infantry_hollow";
+            default -> String.valueOf(value);
+        };
+    }
+
+    public static String getCavalryDieResult(int value) {
+        return switch (value) {
+            case 1, 2 -> "infantry";
+            case 3,4,6 -> "cavalry";
+            case 5 -> "infantry_hollow";
             default -> String.valueOf(value);
         };
     }

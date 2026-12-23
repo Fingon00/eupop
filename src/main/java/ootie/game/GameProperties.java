@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+
 import lombok.Getter;
 import lombok.Setter;
 
@@ -39,6 +40,7 @@ public class GameProperties {
     private List<String> politicalMilestones = new ArrayList<>();
     private List<String> warfareMilestones = new ArrayList<>();
     private List<String> eventDeck = new ArrayList<>();
+    private List<String> eventDeckForCurrentAge = new ArrayList<>();
     private List<String> powerStruggleDeck = new ArrayList<>();
     private List<String> nonRomaCardinals = new ArrayList<>();
     private List<String> passedPlayerOrder = new ArrayList<>();
@@ -47,6 +49,7 @@ public class GameProperties {
     private List<String> rebelOccupiedProvinces = new ArrayList<>();
     private List<String> devastatedAreas = new ArrayList<>();
     private List<String> pirates = new ArrayList<>();
+    private List<String> passOrder = new ArrayList<>();
     private String romaCardinal;
     private String emperorer;
     private String crusadeTokenArea;

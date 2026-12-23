@@ -4,7 +4,9 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+
 import javax.annotation.Nullable;
+
 import lombok.Data;
 
 @Data
@@ -42,6 +44,7 @@ public class PlayerProperties {
     private String adminAdvisor;
     private String ruler;
     private boolean isBot;
+    private boolean isFirstPlayer;
     private boolean changedNatFocus;
     private boolean usedEvent;
     private boolean defendingHRE;

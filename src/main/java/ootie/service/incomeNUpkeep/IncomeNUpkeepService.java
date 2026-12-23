@@ -3,7 +3,6 @@ package ootie.service.incomeNUpkeep;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
-
 import net.dv8tion.jda.api.components.buttons.Button;
 import net.dv8tion.jda.api.events.interaction.component.ButtonInteractionEvent;
 import ootie.discord.buttons.Buttons;
