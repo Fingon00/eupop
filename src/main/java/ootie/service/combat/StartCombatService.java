@@ -1,7 +1,3 @@
 package ootie.service.combat;
 
-public class StartCombatService {
-
-    
-    
-}
+public class StartCombatService {}

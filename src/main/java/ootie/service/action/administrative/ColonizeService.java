@@ -3,7 +3,6 @@ package ootie.service.action.administrative;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-
 import net.dv8tion.jda.api.components.buttons.Button;
 import net.dv8tion.jda.api.events.interaction.component.ButtonInteractionEvent;
 import ootie.discord.buttons.Buttons;
@@ -46,9 +45,10 @@ public class ColonizeService {
         if (player.getIdeas().contains("ADM-Colonization-Policy")) {
             threshold--;
         }
-        for (int x = 0; x < threshold+1; x++) {
-            if (player.getColonists() + x > threshold-1 && player.getAdminPower() - x >= 0) {
-                buttons.add(Buttons.green("payColonize_" + x, (threshold - x) + " Colonists and " + x + " Admin Power"));
+        for (int x = 0; x < threshold + 1; x++) {
+            if (player.getColonists() + x > threshold - 1 && player.getAdminPower() - x >= 0) {
+                buttons.add(
+                        Buttons.green("payColonize_" + x, (threshold - x) + " Colonists and " + x + " Admin Power"));
             }
         }
         MessageHelper.sendMessageToChannel(

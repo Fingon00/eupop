@@ -2,7 +2,6 @@ package ootie.service.action;
 
 import java.util.ArrayList;
 import java.util.List;
-
 import net.dv8tion.jda.api.components.buttons.Button;
 import ootie.discord.buttons.Buttons;
 import ootie.discord.routing.ButtonHandler;
@@ -94,7 +93,7 @@ public class GetAllActionButtonsService {
 
     public static List<Button> getAdministrativeActions(Game game, Player player) {
         List<Button> buttons = new ArrayList<>();
-       
+
         int bonus = 0;
         if (player == game.getPapalController()) {
             bonus++;
@@ -106,28 +105,29 @@ public class GetAllActionButtonsService {
         if (player.getIdeas().contains("ADM-Church-Attendance-Duty")) {
             bonus++;
         }
-        int cost = 5+player.getStability()-bonus;
-        if (player.getAdminPower()>= cost) {
-            buttons.add(Buttons.green("increaseStabilityStart", "Increase Stability ("+cost+" Admin Power)"));
+        int cost = 5 + player.getStability() - bonus;
+        if (player.getAdminPower() >= cost) {
+            buttons.add(Buttons.green("increaseStabilityStart", "Increase Stability (" + cost + " Admin Power)"));
         }
         bonus = 0;
         if (player.getIdeas().contains("ADM-Inquisition")) {
             bonus++;
         }
-        if (player.getAdminPower() + bonus > 1 && !ConvertAreaService.getAreasToConvert(player, game).isEmpty()) {
+        if (player.getAdminPower() + bonus > 1
+                && !ConvertAreaService.getAreasToConvert(player, game).isEmpty()) {
             buttons.add(Buttons.green("convertAreaStart", "Convert Area"));
         }
         bonus = 0;
         if (player.getIdeas().contains("ADM-Colonization-Policy")) {
             bonus++;
         }
-        if (player.getColonists() + player.getAdminPower() + bonus> 3
+        if (player.getColonists() + player.getAdminPower() + bonus > 3
                 && ColonizeService.getColonialClaimsConnectedToCapital(player, game)
                                 .size()
                         > 0) {
             buttons.add(Buttons.green("colonizeStart", "Colonize"));
         }
-        
+
         return buttons;
     }
 

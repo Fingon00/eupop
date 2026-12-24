@@ -2,7 +2,6 @@ package ootie.service.cleanup;
 
 import java.util.ArrayList;
 import java.util.List;
-
 import ootie.game.Army;
 import ootie.game.Game;
 import ootie.game.Player;
@@ -23,42 +22,42 @@ public class CleanupService {
             addColonistsToPool(player);
             player.setChangedNatFocus(false);
             player.setUsedEvent(false);
-            if(player.isBot()){
+            if (player.isBot()) {
                 player.setAlliances(new ArrayList<>());
             }
         }
 
         game.setDevastatedAreas(new ArrayList<>());
-        //TODO: Reallocate imperial influence, roll for imperial authority if NPR emperor
-        //TODO: More HRE stuff here
+        // TODO: Reallocate imperial influence, roll for imperial authority if NPR emperor
+        // TODO: More HRE stuff here
         boolean setAlready = false;
-        for(String realm : game.getPassOrder()){
+        for (String realm : game.getPassOrder()) {
             Player p = game.getPlayerByRealmOrColor(realm);
-            if(!p.isFirstPlayer()){
-                if(!setAlready){
+            if (!p.isFirstPlayer()) {
+                if (!setAlready) {
                     p.setFirstPlayer(true);
-                    MessageHelper.sendMessageToChannel(game.getMainGameChannel(), p.getRepresentation()+" was made first player.");
+                    MessageHelper.sendMessageToChannel(
+                            game.getMainGameChannel(), p.getRepresentation() + " was made first player.");
                     setAlready = true;
                 }
-            }else{
+            } else {
                 p.setFirstPlayer(false);
             }
         }
         game.setPassOrder(new ArrayList<>());
-        //TODO: Force discard down to 5 ACs
+        // TODO: Force discard down to 5 ACs
 
-        if(game.getEventDeckForCurrentAge().isEmpty()){
+        if (game.getEventDeckForCurrentAge().isEmpty()) {
             endOfAgeRoutine(game);
-        }else{
-            
+        } else {
+
         }
     }
 
-
-    public static void endOfAgeRoutine(Game game){
-        if(game.getEventDeck().isEmpty()){
+    public static void endOfAgeRoutine(Game game) {
+        if (game.getEventDeck().isEmpty()) {
             FinalScoringService.doFinalScoring(game);
-        }else{
+        } else {
 
         }
     }
@@ -75,20 +74,22 @@ public class CleanupService {
         army.setAlliedCavalry(0);
     }
 
-    public static void reconcileManpower(Player player){
+    public static void reconcileManpower(Player player) {
         int usedManpower = getUsedManpower(player);
         int availM = getTotalManpowerFromOwnings(player);
-        if(usedManpower < availM){
+        if (usedManpower < availM) {
             int diff = availM - usedManpower;
-            player.setManpowerAvailable(player.getManpowerAvailable()+diff);
+            player.setManpowerAvailable(player.getManpowerAvailable() + diff);
             MessageHelper.sendMessageToChannel(
                     player.getActionsChannel(), player.getRepresentation() + " gained " + diff + " manpower.");
         }
-        if(availM < usedManpower){
+        if (availM < usedManpower) {
             int diff = usedManpower - availM;
-            //TODO: Disband units buttons
+            // TODO: Disband units buttons
             MessageHelper.sendMessageToChannel(
-                    player.getActionsChannel(), player.getRepresentation() + " has a shortage of " + diff + " manpower and must return that many units to the Supply.");
+                    player.getActionsChannel(),
+                    player.getRepresentation() + " has a shortage of " + diff
+                            + " manpower and must return that many units to the Supply.");
         }
     }
 
@@ -108,29 +109,27 @@ public class CleanupService {
     public static int getTotalManpowerFromOwnings(Player player) {
         int totalM = 0;
         int counter = 0;
-        for(String prov : player.getAllProvinces(false)){
-            if(player.getLargeProvinces().contains(prov)){
+        for (String prov : player.getAllProvinces(false)) {
+            if (player.getLargeProvinces().contains(prov)) {
                 totalM++;
-            }else{
+            } else {
                 counter++;
-                if(counter == 1){
+                if (counter == 1) {
                     counter = -1;
                     totalM++;
                 }
             }
         }
         counter = 0;
-        for(String prov : player.getUnoccupiedVassalProvinces()){
+        for (String prov : player.getUnoccupiedVassalProvinces()) {
             counter++;
-            if(counter == 1){
+            if (counter == 1) {
                 counter = -1;
                 totalM++;
             }
         }
-        
 
         return totalM;
-
     }
 
     public static void repairShipsAndRefreshManpower(Player player) {

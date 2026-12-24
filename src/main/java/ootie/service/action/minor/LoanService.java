@@ -20,7 +20,8 @@ public class LoanService {
         MessageHelper.sendMessageToChannel(
                 player.getActionsChannel(),
                 player.getRepresentation() + " paid off 1 loan (" + (player.getLoans() + 1) + " -> " + player.getLoans()
-                        + ") using "+loanAmount+" ducats (" + (player.getDucats() + loanAmount) + " -> " + player.getDucats() + ").");
+                        + ") using " + loanAmount + " ducats (" + (player.getDucats() + loanAmount) + " -> "
+                        + player.getDucats() + ").");
         if (player.getDucats() < loanAmount || player.getLoans() < 1) {
             Helper.deleteTheOneButton(event);
         }
@@ -37,7 +38,8 @@ public class LoanService {
         MessageHelper.sendMessageToChannel(
                 player.getActionsChannel(),
                 player.getRepresentation() + " took 1 loan (" + (player.getLoans() - 1) + " -> " + player.getLoans()
-                        + ") acquiring "+loanAmount+" ducats (" + (player.getDucats() - loanAmount) + " -> " + player.getDucats() + ").");
+                        + ") acquiring " + loanAmount + " ducats (" + (player.getDucats() - loanAmount) + " -> "
+                        + player.getDucats() + ").");
         if (player.getLoans() > 4 && event != null) {
             Helper.deleteTheOneButton(event);
         }

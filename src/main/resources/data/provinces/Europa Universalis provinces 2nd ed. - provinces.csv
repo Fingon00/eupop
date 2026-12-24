@@ -1,0 +1,419 @@
+province_name,area_name,area_religion_1444,area_religion_1618,area_is_electoral_area,owner_realm_1444,owner_realm_1618,province_size_1444,province_size_1618,has_port,is_gold_province,is_island_province
+Aberdeen,Scotland,Catholic,Protestant,FALSE,Scotland,Scotland,small,small,TRUE,FALSE,FALSE
+Aceh,Far East,,,FALSE,Pasai,Aceh,small,small,TRUE,FALSE,FALSE
+Adal,Africa,,,FALSE,Adal,Warsangali,small,small,TRUE,FALSE,FALSE
+Adana,Karaman,Muslim,Muslim,FALSE,Ramazan,Ottomans,small,small,TRUE,FALSE,FALSE
+Ajuuraan,Africa,,,FALSE,Ajuuraan,Papal States,small,small,TRUE,FALSE,FALSE
+Akershus,Østlandet,Catholic,Protestant,FALSE,Norway,Denmark,small,small,TRUE,FALSE,FALSE
+Al-Quds,Palestine,Muslim,Muslim,FALSE,Mamluks,Ottomans,small,small,FALSE,FALSE,FALSE
+Albania,Serbia & Albania,Orthodox,Diverse Faiths,FALSE,Frankfurt,Ottomans,small,small,TRUE,FALSE,FALSE
+Altmark,Brandenburg,Catholic,Protestant,TRUE,Brandenburg,Brandenburg-Prussia,small,small,FALSE,FALSE,FALSE
+Amasya,Rum,Diverse Faiths,Diverse Faiths,FALSE,Ottomans,Hormuz,small,small,FALSE,FALSE,FALSE
+Amazonas,Americas,,,FALSE,,,small,small,FALSE,FALSE,FALSE
+Amsterdam,Netherlands,Catholic,Protestant,FALSE,Holland,Netherlands,small,large,TRUE,FALSE,FALSE
+Ancona,Central Italy,Catholic,Counter-Reformed Catholic,FALSE,Papal States,Papal States,small,small,FALSE,FALSE,FALSE
+Angola,Africa,,,FALSE,,Portugal,small,small,TRUE,FALSE,FALSE
+Anjou,Aquitaine,Catholic,Protestant,FALSE,Provence,France,small,small,FALSE,FALSE,FALSE
+Ankara,Northern Anatolia,Muslim,Muslim,FALSE,Ottomans,Ottomans,small,small,FALSE,FALSE,FALSE
+Antilles,Americas,,,FALSE,,Spain,small,small,TRUE,FALSE,FALSE
+Antwerpen,Flanders & Wallonia,Catholic,Catholic,FALSE,Brabant,Spain,large,small,TRUE,FALSE,FALSE
+Arkhangelsk,Pomorye,Orthodox,Orthodox,FALSE,Novgorod,Russia,small,small,FALSE,FALSE,FALSE
+Armagnac,Aquitaine,Catholic,Protestant,FALSE,France,France,small,small,FALSE,FALSE,FALSE
+Artois,Seine,Catholic,Counter-Reformed Catholic,FALSE,Burgundy,Spain,small,small,FALSE,FALSE,FALSE
+Astrakhan,Astrakhan,Diverse Faiths,Muslim,FALSE,Great Horde,Russia,small,small,FALSE,FALSE,FALSE
+Athína,Greece,Orthodox,Orthodox,FALSE,Athens,Ottomans,small,small,TRUE,FALSE,FALSE
+Augsburg,Bavaria & Swabia,Catholic,Catholic,FALSE,Augsburg,Augsburg,small,small,FALSE,FALSE,FALSE
+Avignon,Languedoc,Catholic,Diverse Faiths,FALSE,Papal States,Papal States,small,small,FALSE,FALSE,FALSE
+Ayrshire,Scotland,Catholic,Protestant,FALSE,Scotland,Scotland,small,small,TRUE,FALSE,FALSE
+Azov,Crimea,Muslim,Diverse Faiths,FALSE,Crimea,Ottomans,small,small,TRUE,FALSE,FALSE
+Badajoz,Leon,Catholic,Counter-Reformed Catholic,FALSE,Castile,Spain,small,small,FALSE,FALSE,FALSE
+Baghdad,Iraq,Muslim,Muslim,FALSE,Qara Qoyunlu,Ottomans,small,small,FALSE,FALSE,FALSE
+Bahia,Americas,,,FALSE,,Portugal,small,small,TRUE,FALSE,FALSE
+Baleares,Aragon,Catholic,Catholic,FALSE,Aragon,Spain,small,small,TRUE,FALSE,TRUE
+Balkh,India & Arabia,,,FALSE,Timurids,Bukhara,small,small,FALSE,FALSE,FALSE
+Baluchistan,India & Arabia,,,FALSE,Baluchistan,Baluchistan,small,small,TRUE,FALSE,FALSE
+Bangazi,Cyrenaica,Muslim,Muslim,FALSE,Mamluks,Ottomans,small,small,TRUE,FALSE,FALSE
+Barcelona,Aragon,Catholic,Catholic,FALSE,Aragon,Spain,small,small,TRUE,FALSE,FALSE
+Bari,Naples,Catholic,Counter-Reformed Catholic,FALSE,Naples,Spain,small,small,TRUE,FALSE,FALSE
+Basarabia,Moldavia,Orthodox,Orthodox,FALSE,Moldavia,Ottomans,small,small,TRUE,FALSE,FALSE
+Basra,India & Arabia,,,FALSE,Mushasha,Basra,small,small,TRUE,FALSE,FALSE
+Begenhus,Vestlandet,Catholic,Protestant,FALSE,Norway,Denmark,small,small,TRUE,FALSE,FALSE
+Beijing,Far East,,,FALSE,Ming,Ming,large,large,TRUE,FALSE,FALSE
+Beira,Portugal,Catholic,Catholic,FALSE,Portugal,Portugal,small,small,FALSE,FALSE,FALSE
+Beloozero,Vologda,Orthodox,Orthodox,FALSE,Beloozero,Russia,small,small,FALSE,FALSE,FALSE
+Bengal,India & Arabia,,,FALSE,Bengal,Mughals,large,large,TRUE,FALSE,FALSE
+Benin,Africa,,,FALSE,Benin,Benin,small,small,TRUE,TRUE,FALSE
+Beograd,Serbia & Albania,Orthodox,Diverse Faiths,FALSE,Hungary,Ottomans,small,small,FALSE,FALSE,FALSE
+Bergslagen,Svealand,Catholic,Protestant,FALSE,Sweden,Sweden,small,small,FALSE,FALSE,FALSE
+Berlin,Brandenburg,Catholic,Protestant,TRUE,Brandenburg,Brandenburg-Prussia,small,small,FALSE,FALSE,FALSE
+Bern,Switzerland,Catholic,Protestant,FALSE,Switzerland,Switzerland,small,small,FALSE,FALSE,FALSE
+Berry,Loire,Catholic,Protestant,FALSE,France,France,small,small,FALSE,FALSE,FALSE
+Bitlis,Kurdistan,Muslim,Muslim,FALSE,Bitlis,,small,none,FALSE,FALSE,FALSE
+Bizerte,Tunisia,Muslim,Muslim,FALSE,Tunis,Tunis,small,small,TRUE,FALSE,FALSE
+Bordeaux,Aquitaine,Catholic,Protestant,FALSE,England,France,large,large,TRUE,FALSE,FALSE
+Borgarsylsa,Østlandet,Catholic,Protestant,FALSE,Norway,Denmark,small,small,TRUE,FALSE,FALSE
+Bosnia,Croatia & Bosnia,Diverse Faiths,Diverse Faiths,FALSE,Bosnia,Ottomans,small,small,FALSE,FALSE,FALSE
+Bourbon,Loire,Catholic,Protestant,FALSE,France,France,small,small,FALSE,FALSE,FALSE
+Bourgogne,Burgundy,Catholic,Counter-Reformed Catholic,FALSE,Burgundy,France,large,small,FALSE,FALSE,FALSE
+Braunsweig,Lower Saxony,Catholic,Protestant,FALSE,Brunswick,Brunswick,small,small,FALSE,FALSE,FALSE
+Breda,Netherlands,Catholic,Protestant,FALSE,Brabant,Netherlands,small,small,FALSE,FALSE,FALSE
+Bremen,Lower Saxony,Catholic,Protestant,FALSE,Bremen,Bremen,small,small,TRUE,FALSE,FALSE
+Brescia,Lombardy,Catholic,Counter-Reformed Catholic,FALSE,Venice,Brabant,small,small,FALSE,FALSE,FALSE
+Brugge,Flanders & Wallonia,Catholic,Catholic,FALSE,Flanders,Spain,large,small,TRUE,FALSE,FALSE
+Brunei,Far East,,,FALSE,Brunei,Brunei,small,small,TRUE,FALSE,FALSE
+Budejovice,Bohemia,Diverse Faiths,Diverse Faiths,TRUE,Bohemia,Bohemia,small,small,FALSE,FALSE,FALSE
+Burgos,Castile,Catholic,Counter-Reformed Catholic,FALSE,Castile,Spain,small,small,FALSE,FALSE,FALSE
+Burma,Far East,,,FALSE,Ava,Taungu,small,large,FALSE,FALSE,FALSE
+Buzau,Wallachia,Orthodox,Orthodox,FALSE,Wallachia,Wallachia,small,small,FALSE,FALSE,FALSE
+Caffa,Crimea,Muslim,Diverse Faiths,FALSE,Genoa,Ottomans,small,small,TRUE,FALSE,FALSE
+California,Americas,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+Canada,Americas,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+Canarias,Macronesia,Catholic,Catholic,FALSE,Castile,Spain,small,small,TRUE,FALSE,TRUE
+Canton,Far East,,,FALSE,Ming,Ming,large,large,TRUE,FALSE,FALSE
+Cape of Good Hope,Africa,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+Caux,Britanny & Normandy,Catholic,Catholic,FALSE,England,France,small,small,TRUE,FALSE,FALSE
+Central Africa,Africa,,,FALSE,Central Africa,Central Africa,large,large,FALSE,FALSE,FALSE
+Central America,Americas,,,FALSE,Central America,Spain,large,large,FALSE,FALSE,FALSE
+Cernigovas,Eastern Ukraine,Orthodox,Orthodox,FALSE,Lithuania,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Ceuta,Northern Morocco,Muslim,Muslim,FALSE,Portugal,Portugal,small,small,TRUE,FALSE,TRUE
+Chagatai,Northern/Central Asia,,,FALSE,Chagatai,,large,none,FALSE,FALSE,FALSE
+Champagne,Seine,Catholic,Counter-Reformed Catholic,FALSE,France,France,large,large,FALSE,FALSE,FALSE
+Charcas,Americas,,,FALSE,Inca,Spain,small,small,FALSE,TRUE,FALSE
+Chengdu,Far East,,,FALSE,Ming,Ming,large,large,FALSE,FALSE,FALSE
+Chile,Americas,,,FALSE,Inca,Spain,small,small,TRUE,FALSE,FALSE
+Circassia,Circassia,Orthodox,Orthodox,FALSE,Circassia,Circassia,small,small,TRUE,FALSE,FALSE
+Constantinople,Macedonia & Thrace,Orthodox,Muslim,FALSE,Byzantium,Ottomans,large,large,TRUE,FALSE,FALSE
+Coromandel,India & Arabia,,,FALSE,Vijayanagar,Vijayanagar,small,small,TRUE,FALSE,FALSE
+Corsica,Corsica & Sardinia,Catholic,Catholic,FALSE,Genoa,Trier,small,small,TRUE,FALSE,TRUE
+Cremona,Lombardy,Catholic,Counter-Reformed Catholic,FALSE,Milan,Spain,small,small,FALSE,FALSE,FALSE
+Creta,Aegean Archipelago,Orthodox,Orthodox,FALSE,Venice,Venice,small,small,TRUE,FALSE,TRUE
+Crimea,Crimea,Muslim,Diverse Faiths,FALSE,Crimea,Crimea,small,small,TRUE,FALSE,FALSE
+Cuzco,Americas,,,FALSE,Inca,Spain,large,large,TRUE,TRUE,FALSE
+Cyprus,Cyprus,Orthodox,Orthodox,FALSE,Cyprus,Cyprus,small,small,TRUE,FALSE,FALSE
+Córdoba,Andalucia,Diverse Faiths,Counter-Reformed Catholic,FALSE,Castile,Spain,small,small,FALSE,FALSE,FALSE
+Danzig,Prussia,Catholic,Protestant,FALSE,Teutonic Order,Polish–Lithuanian Commonwealth,small,small,TRUE,FALSE,FALSE
+Deccan,India & Arabia,,,FALSE,Vijayanagar,Bijapur,large,large,FALSE,FALSE,FALSE
+Delhi,India & Arabia,,,FALSE,Delhi,Mughals,large,large,FALSE,FALSE,FALSE
+Dimashq,Syria,Muslim,Muslim,TRUE,Mamluks,Ottomans,small,small,FALSE,FALSE,FALSE
+Doab,India & Arabia,,,FALSE,Delhi,Mughals,large,large,FALSE,FALSE,FALSE
+Don,Saratov,Muslim,Muslim,FALSE,Great Horde,,small,none,FALSE,FALSE,FALSE
+Dresden,Saxony,Catholic,Protestant,TRUE,Saxony,Saxony,small,small,FALSE,FALSE,FALSE
+Dumyat,Egypt,Muslim,Muslim,FALSE,Mamluks,Ottomans,small,small,TRUE,FALSE,FALSE
+East Siberia,Northern/Central Asia,,,FALSE,,,small,small,FALSE,FALSE,FALSE
+Eastern Australia,Far East,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+Edirne,Macedonia & Thrace,Orthodox,Muslim,FALSE,Ottomans,Ottomans,large,large,TRUE,FALSE,FALSE
+Edisanas,Moldavia,Orthodox,Orthodox,FALSE,Lithuania,Zaporozhie,small,small,TRUE,FALSE,FALSE
+Erzurum,Rum,Diverse Faiths,Diverse Faiths,FALSE,Aq Qoyunlu,Ottomans,small,small,FALSE,FALSE,FALSE
+Essex,East Anglia,Catholic,Protestant,FALSE,England,England,small,small,TRUE,FALSE,FALSE
+Ethiopia,Africa,,,FALSE,Ethiopia,Ethiopia,large,large,FALSE,TRUE,FALSE
+Fars,India & Arabia,,,FALSE,Fars,Persia,small,small,TRUE,FALSE,FALSE
+Fayyum,Egypt,Muslim,Muslim,FALSE,Mamluks,,small,none,FALSE,FALSE,FALSE
+Ferrara,Central Italy,Catholic,Counter-Reformed Catholic,FALSE,Ferrara,Papal States,small,small,TRUE,FALSE,FALSE
+Fez,Northern Morocco,Muslim,Muslim,FALSE,Morocco,Morocco,small,small,FALSE,FALSE,FALSE
+Firenze,Central Italy,Catholic,Counter-Reformed Catholic,FALSE,Florence,Tuscany,large,large,FALSE,FALSE,FALSE
+Florida,Americas,,,FALSE,,Spain,small,small,TRUE,FALSE,FALSE
+Franche-Comté,Burgundy,Catholic,Counter-Reformed Catholic,FALSE,Burgundy,Spain,small,small,FALSE,FALSE,FALSE
+Frankfurt,Westphalia,Catholic,Diverse Faiths,TRUE,Frankfurt,Frankfurt,small,small,FALSE,FALSE,FALSE
+Friesland,Netherlands,Catholic,Protestant,FALSE,Friesland,Netherlands,small,small,TRUE,FALSE,FALSE
+Furdan,Northern/Central Asia,,,FALSE,Manchu,Manchu,small,small,TRUE,FALSE,FALSE
+Galich,Perm,Orthodox,Orthodox,FALSE,Muscovy,,small,none,FALSE,FALSE,FALSE
+Galicia,Leon,Catholic,Counter-Reformed Catholic,FALSE,Castile,Spain,small,small,TRUE,FALSE,FALSE
+Gazzah,Palestine,Muslim,Muslim,FALSE,Mamluks,Ottomans,small,small,TRUE,FALSE,FALSE
+Gelre,Netherlands,Catholic,Protestant,FALSE,Gelre,Netherlands,small,small,FALSE,FALSE,FALSE
+Genova,Lombardy,Catholic,Counter-Reformed Catholic,FALSE,Genoa,Trier,large,large,TRUE,FALSE,FALSE
+Gent,Flanders & Wallonia,Catholic,Catholic,FALSE,Flanders,Spain,small,small,TRUE,FALSE,FALSE
+Genève,Switzerland,Catholic,Protestant,FALSE,Savoie,Switzerland,small,small,FALSE,FALSE,FALSE
+Gharb,Northern Morocco,Muslim,Muslim,FALSE,Morocco,Morocco,small,small,TRUE,FALSE,FALSE
+Gibraltar,Andalucia,Diverse Faiths,Counter-Reformed Catholic,FALSE,Granada,Spain,small,small,TRUE,FALSE,TRUE
+Goa,India & Arabia,,,FALSE,Bijapur,Portugal,small,small,TRUE,FALSE,FALSE
+Gold Coast,Africa,,,FALSE,,Portugal,small,small,TRUE,TRUE,FALSE
+Goldingen,Estonia & Livonia,Catholic,Protestant,FALSE,Livonian Order,Kurland,small,small,TRUE,FALSE,FALSE
+Gotland,Gotaland & Skane,Catholic,Protestant,FALSE,Denmark,Denmark,small,small,TRUE,FALSE,TRUE
+Granada,Andalucia,Diverse Faiths,Counter-Reformed Catholic,FALSE,Granada,Spain,large,small,FALSE,FALSE,FALSE
+Great Lakes,Americas,,,FALSE,,,small,small,FALSE,FALSE,FALSE
+Great Plains,Americas,,,FALSE,,,small,small,FALSE,FALSE,FALSE
+Gujarat,India & Arabia,,,FALSE,Aceh,Mughals,large,large,TRUE,FALSE,FALSE
+Guria,Circassia,Orthodox,Orthodox,FALSE,Imereti,Imereti,small,small,TRUE,FALSE,FALSE
+Guyana,Americas,,,FALSE,,Netherlands,small,small,TRUE,FALSE,FALSE
+Halab,Syria,Muslim,Muslim,TRUE,Mamluks,Ottomans,large,large,FALSE,FALSE,FALSE
+Hamburg,Lower Saxony,Catholic,Protestant,FALSE,Hamburg,Hamburg,small,small,TRUE,FALSE,FALSE
+Hangzhou,Far East,,,FALSE,Ming,Ming,large,large,TRUE,FALSE,FALSE
+Hanover,Lower Saxony,Catholic,Protestant,FALSE,Brunswick,Brunswick,small,small,FALSE,FALSE,FALSE
+Hejaz,India & Arabia,,,FALSE,Hejaz,Hejaz,small,small,TRUE,FALSE,FALSE
+Herat,India & Arabia,,,FALSE,Timurids,Persia,large,large,FALSE,FALSE,FALSE
+Holstein,Jutland,Catholic,Protestant,FALSE,Holstein,Holstein,large,small,TRUE,FALSE,FALSE
+Honshu,Far East,,,FALSE,Japan,Japan,large,large,TRUE,FALSE,FALSE
+Hormuz,India & Arabia,,,FALSE,Hormuz,Portugal,small,small,TRUE,FALSE,FALSE
+Hudson Bay,Americas,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+Hum,Croatia & Bosnia,Diverse Faiths,Diverse Faiths,FALSE,Bosnia,,small,none,FALSE,FALSE,FALSE
+Hunyad,Transylvania,Diverse Faiths,Protestant,FALSE,Hungary,Transylvania,small,small,FALSE,FALSE,FALSE
+Hälsingland,Norrland,Catholic,Protestant,FALSE,Sweden,Sweden,small,small,TRUE,FALSE,FALSE
+Hüdavendigar,Northern Anatolia,Muslim,Muslim,FALSE,Ottomans,Kilwa,large,large,TRUE,FALSE,FALSE
+Imereti,Circassia,Orthodox,Orthodox,FALSE,Imereti,Imereti,small,small,FALSE,FALSE,FALSE
+Isfahan,India & Arabia,,,FALSE,Ajam,Persia,large,large,FALSE,FALSE,FALSE
+Iskandariyya,Egypt,Muslim,Muslim,FALSE,Mamluks,Ottomans,small,small,TRUE,FALSE,FALSE
+Izmir,Aydin,Muslim,Muslim,FALSE,Ottomans,Ottomans,small,small,TRUE,FALSE,FALSE
+Jaffa,Palestine,Muslim,Muslim,FALSE,Mamluks,Ottomans,small,small,TRUE,FALSE,FALSE
+Java,Far East,,,FALSE,Majapahit,Demak,small,small,TRUE,FALSE,FALSE
+Kabylia,Algiers,Muslim,Muslim,FALSE,Tunis,,small,none,TRUE,FALSE,FALSE
+Kalisz,Wielkopolska,Catholic,Catholic,FALSE,Poland,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Karaman,Karaman,Muslim,Muslim,FALSE,Karaman,Ottomans,small,small,TRUE,FALSE,FALSE
+Kargopol,Pomorye,Orthodox,Orthodox,FALSE,Novgorod,,small,none,FALSE,FALSE,FALSE
+Kasimov,Central Russia,Orthodox,Orthodox,FALSE,Muscovy,,small,none,FALSE,FALSE,FALSE
+Kastamonu,Northern Anatolia,Muslim,Muslim,FALSE,Candar,Ottomans,small,small,TRUE,FALSE,FALSE
+Katsina,Africa,,,FALSE,Katsina,Kanem Bornu,small,large,FALSE,FALSE,FALSE
+Kaunas,Lithuania,Catholic,Catholic,FALSE,Lithuania,,small,none,FALSE,FALSE,FALSE
+Kazakhstan,Northern/Central Asia,,,FALSE,Uzbek,Kazakhs,large,large,FALSE,FALSE,FALSE
+Kazan,Kazan,Muslim,Muslim,FALSE,Kazan,Russia,small,small,FALSE,FALSE,FALSE
+Khiva,India & Arabia,,,FALSE,Transoxiana,Khiva,small,small,FALSE,FALSE,FALSE
+Kijevas,Western Ukraine,Orthodox,Orthodox,FALSE,Lithuania,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Kilwa,Africa,,,FALSE,Kilwa,Kilwa,small,small,TRUE,TRUE,FALSE
+Kirkuk,Iraq,Muslim,Muslim,FALSE,Qara Qoyunlu,Ottomans,small,small,FALSE,FALSE,FALSE
+Kleve,Westphalia,Catholic,Diverse Faiths,TRUE,Cleves,Brandenburg-Prussia,small,small,FALSE,FALSE,FALSE
+Kongo,Africa,,,FALSE,Kongo,Kongo,large,large,TRUE,FALSE,FALSE
+Konya,Karaman,Muslim,Muslim,FALSE,Karaman,,small,none,FALSE,FALSE,FALSE
+Korea,Far East,,,FALSE,,Korea,small,small,TRUE,FALSE,FALSE
+Kosovo,Serbia & Albania,Orthodox,Diverse Faiths,FALSE,Serbia,Ottomans,small,small,FALSE,FALSE,FALSE
+Krain,Venetia,Catholic,Catholic,FALSE,Austria,Austria,small,small,TRUE,FALSE,FALSE
+Kraków,Mazovia & Malopolska,Catholic,Catholic,FALSE,Poland,Polish–Lithuanian Commonwealth,large,large,FALSE,FALSE,FALSE
+Kulm,Prussia,Catholic,Protestant,FALSE,Teutonic Order,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Kyushu,Far East,,,FALSE,Japan,Japan,small,small,TRUE,FALSE,FALSE
+Kyzyl-Yar,Crimea,Muslim,Diverse Faiths,FALSE,Crimea,Crimea,small,small,FALSE,FALSE,FALSE
+Kärnten,Tirol,Catholic,Counter-Reformed Catholic,FALSE,Austria,Austria,small,small,FALSE,FALSE,FALSE
+Köln,Westphalia,Catholic,Diverse Faiths,TRUE,Cologne,Cologne,small,small,FALSE,FALSE,FALSE
+Königsberg,Prussia,Catholic,Protestant,FALSE,Teutonic Order,Brandenburg-Prussia,small,small,TRUE,FALSE,FALSE
+Köslin,Pomerania,Catholic,Protestant,FALSE,,Stettin,none,small,TRUE,FALSE,FALSE
+København,Sjælland & Fyn,Catholic,Protestant,FALSE,Denmark,Denmark,large,large,TRUE,FALSE,FALSE
+Kütahya,Aydin,Muslim,Muslim,FALSE,Ottomans,,small,none,FALSE,FALSE,FALSE
+La Plata,Americas,,,FALSE,,Spain,small,small,TRUE,TRUE,FALSE
+Ladoga,Karelia,Orthodox,Orthodox,FALSE,Novgorod,Russia,small,small,FALSE,FALSE,FALSE
+Laighin,Ireland,Catholic,Catholic,FALSE,Leinster,Leinster,small,small,TRUE,FALSE,FALSE
+Lancashire,Northumbria,Catholic,Protestant,FALSE,England,England,small,large,TRUE,FALSE,FALSE
+Landschut,Bavaria & Swabia,Catholic,Catholic,FALSE,Bavaria,Bavaria,small,small,FALSE,FALSE,FALSE
+Leipzig,Saxony,Catholic,Protestant,TRUE,Saxony,Saxony,small,small,FALSE,FALSE,FALSE
+Lienz,Tirol,Catholic,Counter-Reformed Catholic,FALSE,Austria,Austria,small,small,FALSE,FALSE,FALSE
+Limousin,Loire,Catholic,Protestant,FALSE,France,France,small,small,FALSE,FALSE,FALSE
+Lisboa,Portugal,Catholic,Catholic,FALSE,Portugal,Portugal,large,small,TRUE,FALSE,FALSE
+Livland,Estonia & Livonia,Catholic,Protestant,FALSE,Livonian Order,Polish–Lithuanian Commonwealth,small,small,TRUE,FALSE,FALSE
+Liège,Flanders & Wallonia,Catholic,Catholic,FALSE,Liège,Liège,small,small,FALSE,FALSE,FALSE
+London,East Anglia,Catholic,Protestant,FALSE,England,England,large,large,TRUE,FALSE,FALSE
+Lorraine,Rhineland,Catholic,Protestant,TRUE,Lorraine,Lorraine,large,small,FALSE,FALSE,FALSE
+Lothian,Scotland,Catholic,Protestant,FALSE,Scotland,Scotland,large,small,TRUE,FALSE,FALSE
+Lublin,Mazovia & Malopolska,Catholic,Catholic,FALSE,Poland,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Lund,Gotaland & Skane,Catholic,Protestant,FALSE,Denmark,Denmark,large,large,TRUE,FALSE,FALSE
+Luxembourg,Flanders & Wallonia,Catholic,Catholic,FALSE,Burgundy,Spain,small,small,FALSE,FALSE,FALSE
+Lwów,Red Ruthenia,Orthodox,Catholic,FALSE,Poland,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Lyon,Burgundy,Catholic,Counter-Reformed Catholic,FALSE,France,France,large,large,FALSE,FALSE,FALSE
+Lübeck,Pomerania,Catholic,Protestant,FALSE,Lübeck,Lübeck,small,small,TRUE,FALSE,FALSE
+Madagascar,Africa,,,FALSE,Madagascar,Madagascar,small,small,TRUE,FALSE,FALSE
+Madeira,Macronesia,Catholic,Catholic,FALSE,Portugal,Portugal,small,small,TRUE,FALSE,TRUE
+Madrid,Castile,Catholic,Counter-Reformed Catholic,FALSE,Castile,Spain,large,small,FALSE,FALSE,FALSE
+Magdeburg,Lower Saxony,Catholic,Protestant,FALSE,Magdeburg,Magdeburg,small,small,FALSE,FALSE,FALSE
+Maine,Britanny & Normandy,Catholic,Catholic,FALSE,England,France,small,small,FALSE,FALSE,FALSE
+Mainz,Rhineland,Catholic,Protestant,TRUE,Mainz,Mainz,small,small,FALSE,FALSE,FALSE
+Majar,Astrakhan,Diverse Faiths,Muslim,FALSE,Great Horde,Nogai,small,small,FALSE,FALSE,FALSE
+Malacca,Far East,,,FALSE,Malacca,Portugal,small,small,TRUE,FALSE,FALSE
+Mali,Africa,,,FALSE,Mali,Fulo,large,large,TRUE,TRUE,FALSE
+Malta,Sicily,Catholic,Catholic,FALSE,Aragon,Knights,small,small,TRUE,FALSE,TRUE
+Manchu,Northern/Central Asia,,,FALSE,Manchu,Manchu,small,small,FALSE,FALSE,FALSE
+Mantova,Lombardy,Catholic,Counter-Reformed Catholic,FALSE,Mantua,Mantua,small,small,FALSE,FALSE,FALSE
+Marienburg,Prussia,Catholic,Protestant,FALSE,Teutonic Order,Brandenburg-Prussia,small,small,FALSE,FALSE,FALSE
+Marrakech,Northern Morocco,Muslim,Muslim,FALSE,Morocco,Morocco,small,small,FALSE,TRUE,FALSE
+Mecklenberg,Pomerania,Catholic,Protestant,FALSE,Mecklenburg,Mecklenburg,small,small,TRUE,FALSE,FALSE
+Mentese,Aydin,Muslim,Muslim,FALSE,Ottomans,Ottomans,small,small,TRUE,FALSE,FALSE
+Mesina,Sicily,Catholic,Catholic,FALSE,Aragon,Spain,small,small,TRUE,FALSE,FALSE
+Mexico,Americas,,,FALSE,Aztec,Spain,large,large,TRUE,TRUE,FALSE
+Mhumhain,Ireland,Catholic,Catholic,FALSE,Desmond,England,small,small,TRUE,FALSE,FALSE
+Milano,Lombardy,Catholic,Counter-Reformed Catholic,FALSE,Milan,Spain,large,large,FALSE,FALSE,FALSE
+Minas Gerais,Americas,,,FALSE,,,small,small,FALSE,TRUE,FALSE
+Minskas,White Ruthenia,Orthodox,Orthodox,FALSE,Lithuania,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Mississippi,Americas,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+Mitidja,Algiers,Muslim,Muslim,FALSE,Tunis,Algiers,small,small,TRUE,FALSE,FALSE
+Moluccas,Far East,,,FALSE,,Netherlands,small,small,TRUE,FALSE,FALSE
+Mongolia,Northern/Central Asia,,,FALSE,Mongolia,Mongolia,large,large,FALSE,FALSE,FALSE
+Montpellier,Languedoc,Catholic,Diverse Faiths,FALSE,France,France,small,small,TRUE,FALSE,FALSE
+Morea,Greece,Orthodox,Orthodox,FALSE,Byzantium,Ottomans,small,small,TRUE,FALSE,FALSE
+Moskva,Moscow & Ryazan,Orthodox,Orthodox,FALSE,Muscovy,Russia,small,large,FALSE,FALSE,FALSE
+Mosul,Kurdistan,Muslim,Muslim,FALSE,Qara Qoyunlu,Ottomans,small,small,FALSE,FALSE,FALSE
+Murcia,Castile,Catholic,Counter-Reformed Catholic,FALSE,Castile,Spain,small,small,TRUE,FALSE,FALSE
+Murom,Central Russia,Orthodox,Orthodox,FALSE,Muscovy,Russia,small,small,FALSE,FALSE,FALSE
+Mush,Kurdistan,Muslim,Muslim,FALSE,Aq Qoyunlu,Hormuz,small,small,FALSE,FALSE,FALSE
+Mutapa,Africa,,,FALSE,Mutapa,Mutapa,small,small,FALSE,TRUE,FALSE
+München,Bavaria & Swabia,Catholic,Catholic,FALSE,Bavaria,Bavaria,small,small,FALSE,FALSE,FALSE
+Münster,Westphalia,Catholic,Diverse Faiths,TRUE,Münster,Cologne,small,small,FALSE,FALSE,FALSE
+Najd,India & Arabia,,,FALSE,Najd,Najd,small,small,FALSE,FALSE,FALSE
+Namur,Flanders & Wallonia,Catholic,Catholic,FALSE,Burgundy,Spain,small,small,FALSE,FALSE,FALSE
+Nantes,Britanny & Normandy,Catholic,Catholic,FALSE,Brittany,France,large,large,TRUE,FALSE,FALSE
+Napoli,Naples,Catholic,Counter-Reformed Catholic,FALSE,Naples,Spain,large,large,TRUE,FALSE,FALSE
+Natal,Africa,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+Naugardukas,Red Ruthenia,Orthodox,Catholic,FALSE,Lithuania,,small,none,FALSE,FALSE,FALSE
+Navarra,Aragon,Catholic,Catholic,FALSE,Navarra,Spain,small,small,TRUE,FALSE,FALSE
+Naxos,Aegean Archipelago,Orthodox,Orthodox,FALSE,Naxos,Aceh,small,small,TRUE,FALSE,TRUE
+Neumark,Brandenburg,Catholic,Protestant,TRUE,,Brandenburg-Prussia,none,small,FALSE,FALSE,FALSE
+Neva,Karelia,Orthodox,Orthodox,FALSE,Novgorod,Sweden,small,small,TRUE,FALSE,FALSE
+New England,Americas,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+New Granada,Americas,,,FALSE,,Spain,small,small,TRUE,TRUE,FALSE
+Nizhny Novgorod,Perm,Orthodox,Orthodox,FALSE,Muscovy,Russia,small,small,FALSE,FALSE,FALSE
+Nogai,Northern/Central Asia,,,FALSE,Nogai,Kazakhs,large,large,FALSE,FALSE,FALSE
+Normandie,Britanny & Normandy,Catholic,Catholic,FALSE,England,France,small,small,TRUE,FALSE,FALSE
+Northumberland,Northumbria,Catholic,Protestant,FALSE,England,England,small,small,TRUE,FALSE,FALSE
+Novgorod,Novgorod,Orthodox,Orthodox,FALSE,Novgorod,Russia,large,large,FALSE,FALSE,FALSE
+Nyland,Finland,Catholic,Protestant,FALSE,Sweden,Sweden,small,small,TRUE,FALSE,FALSE
+Nürnberg,Saxony,Catholic,Protestant,TRUE,Nürnberg,Nürnberg,small,small,FALSE,FALSE,FALSE
+Odoyev,Moscow & Ryazan,Orthodox,Orthodox,FALSE,Odoyev,Russia,small,small,FALSE,FALSE,FALSE
+Oirat,Northern/Central Asia,,,FALSE,Oirat,Mongolia,large,large,FALSE,FALSE,FALSE
+Okhotsk,Northern/Central Asia,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+Olomouc,Bohemia,Diverse Faiths,Diverse Faiths,TRUE,Bohemia,Bohemia,small,small,FALSE,FALSE,FALSE
+Olonets,Karelia,Orthodox,Orthodox,FALSE,Novgorod,Russia,small,small,FALSE,FALSE,FALSE
+Oran,Algiers,Muslim,Muslim,FALSE,Tlemcen,Spain,small,small,TRUE,FALSE,FALSE
+Orléans,Loire,Catholic,Protestant,FALSE,France,France,large,large,FALSE,FALSE,FALSE
+Osterode,Prussia,Catholic,Protestant,FALSE,Teutonic Order,Brandenburg-Prussia,small,small,FALSE,FALSE,FALSE
+Oxford,East Anglia,Catholic,Protestant,FALSE,England,England,small,small,FALSE,FALSE,FALSE
+Pale,Ireland,Catholic,Catholic,FALSE,England,England,small,small,TRUE,FALSE,FALSE
+Palermo,Sicily,Catholic,Catholic,FALSE,Aragon,Spain,small,small,TRUE,FALSE,FALSE
+Papua,Far East,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+Paris,Seine,Catholic,Counter-Reformed Catholic,FALSE,France,France,large,large,FALSE,FALSE,FALSE
+Parma,Lombardy,Catholic,Counter-Reformed Catholic,FALSE,Milan,Parma,small,small,FALSE,FALSE,FALSE
+Perm,Perm,Orthodox,Orthodox,FALSE,Perm,Russia,small,small,FALSE,FALSE,FALSE
+Pernambuco,Americas,,,FALSE,,Portugal,small,small,TRUE,FALSE,FALSE
+Perth,Scotland,Catholic,Protestant,FALSE,Scotland,Pomerania,small,small,FALSE,FALSE,FALSE
+Pest,Hungarian Plain,Catholic,Protestant,FALSE,Hungary,Ottomans,large,small,FALSE,TRUE,FALSE
+Pfalz,Rhineland,Catholic,Protestant,TRUE,The Palatinate,The Palatinate,small,small,FALSE,FALSE,FALSE
+Philippines,Far East,,,FALSE,,Spain,small,small,TRUE,FALSE,FALSE
+Picardie,Seine,Catholic,Counter-Reformed Catholic,FALSE,Burgundy,France,small,small,TRUE,FALSE,FALSE
+Piemonte,Lombardy,Catholic,Counter-Reformed Catholic,FALSE,Savoie,Savoie,small,large,FALSE,FALSE,FALSE
+Pisa,Central Italy,Catholic,Counter-Reformed Catholic,FALSE,Florence,Tuscany,small,small,TRUE,FALSE,FALSE
+Podole,Western Ukraine,Orthodox,Orthodox,FALSE,Poland,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Poitou,Aquitaine,Catholic,Protestant,FALSE,France,France,small,small,FALSE,FALSE,FALSE
+Polockas,White Ruthenia,Orthodox,Orthodox,FALSE,Lithuania,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Poltava,Eastern Ukraine,Orthodox,Orthodox,FALSE,Lithuania,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Porto,Portugal,Catholic,Catholic,FALSE,Portugal,Portugal,small,small,TRUE,FALSE,FALSE
+Potsdam,Brandenburg,Catholic,Protestant,TRUE,Brandenburg,Brandenburg-Prussia,small,small,FALSE,FALSE,FALSE
+Poznań,Wielkopolska,Catholic,Catholic,FALSE,Poland,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Pozsony,Royal Hungary,Catholic,Protestant,FALSE,Hungary,Austria,small,small,FALSE,TRUE,FALSE
+Praha,Bohemia,Diverse Faiths,Diverse Faiths,TRUE,Bohemia,Bohemia,large,large,FALSE,FALSE,FALSE
+Provence,Languedoc,Catholic,Diverse Faiths,FALSE,Provence,France,large,large,TRUE,FALSE,FALSE
+Pskov,Novgorod,Orthodox,Orthodox,FALSE,Pskov,Russia,small,small,FALSE,FALSE,FALSE
+Qafsah,North Sahara,Muslim,Muslim,FALSE,Djerid,Tunis,small,small,FALSE,FALSE,FALSE
+Qahirah,Egypt,Muslim,Muslim,FALSE,Mamluks,Ottomans,large,large,FALSE,FALSE,FALSE
+Quito,Americas,,,FALSE,Inca,Spain,small,small,TRUE,FALSE,FALSE
+Qusantinah,Algiers,Muslim,Muslim,FALSE,,Algiers,none,small,TRUE,FALSE,FALSE
+Ragusa,Dalmatia,Catholic,Catholic,FALSE,Ragusa,Ragusa,small,small,TRUE,FALSE,FALSE
+Regensberg,Bavaria & Swabia,Catholic,Catholic,FALSE,Bavaria,Bavaria,small,small,FALSE,FALSE,FALSE
+Rennes,Britanny & Normandy,Catholic,Catholic,FALSE,Brittany,France,small,small,TRUE,FALSE,FALSE
+Reval,Estonia & Livonia,Catholic,Protestant,FALSE,Livonian Order,Sweden,small,small,TRUE,FALSE,FALSE
+Rhodes,Aegean Archipelago,Orthodox,Orthodox,FALSE,Knights,Ottomans,small,small,TRUE,FALSE,TRUE
+Riga,Estonia & Livonia,Catholic,Protestant,FALSE,Riga,Polish–Lithuanian Commonwealth,small,small,TRUE,FALSE,FALSE
+Rijeka,Dalmatia,Catholic,Catholic,FALSE,Croatia,Austria,small,small,TRUE,FALSE,FALSE
+Rio de Janeiro,Americas,,,FALSE,,Portugal,small,small,TRUE,FALSE,FALSE
+Roma,Central Italy,Catholic,Counter-Reformed Catholic,FALSE,Papal States,Papal States,large,large,FALSE,FALSE,FALSE
+Rudohori,Bohemia,Diverse Faiths,Diverse Faiths,TRUE,Bohemia,Bohemia,small,small,FALSE,TRUE,FALSE
+Ryazan,Moscow & Ryazan,Orthodox,Orthodox,FALSE,Ryazan,Russia,small,small,FALSE,FALSE,FALSE
+Rzhev,Moscow & Ryazan,Orthodox,Orthodox,FALSE,Muscovy,,small,none,FALSE,FALSE,FALSE
+Saintonge,Aquitaine,Catholic,Protestant,FALSE,France,France,small,small,TRUE,FALSE,FALSE
+Salamanca,Leon,Catholic,Counter-Reformed Catholic,FALSE,Castile,Spain,large,large,FALSE,FALSE,FALSE
+Salerno,Naples,Catholic,Counter-Reformed Catholic,FALSE,Naples,Spain,small,small,TRUE,FALSE,FALSE
+Salzburg,Bavaria & Swabia,Catholic,Catholic,FALSE,Salzburg,Salzburg,small,small,FALSE,FALSE,FALSE
+Samarkand,India & Arabia,,,FALSE,Transoxiana,Bukhara,large,large,FALSE,FALSE,FALSE
+Sandomierz,Mazovia & Malopolska,Catholic,Catholic,FALSE,Poland,,small,none,FALSE,FALSE,FALSE
+Sarai,Astrakhan,Diverse Faiths,Muslim,FALSE,Great Horde,Russia,small,small,FALSE,FALSE,FALSE
+Saratov,Saratov,Muslim,Muslim,FALSE,Great Horde,Russia,small,small,FALSE,FALSE,FALSE
+Sardenya,Corsica & Sardinia,Catholic,Catholic,FALSE,Aragon,Spain,small,small,TRUE,FALSE,TRUE
+Savoie,Burgundy,Catholic,Counter-Reformed Catholic,FALSE,Savoie,Savoie,large,large,FALSE,FALSE,FALSE
+Selanik,Macedonia & Thrace,Orthodox,Muslim,FALSE,Ottomans,Ottomans,small,small,TRUE,FALSE,FALSE
+Sevilla,Andalucia,Diverse Faiths,Counter-Reformed Catholic,FALSE,Castile,Spain,small,small,TRUE,FALSE,FALSE
+Shirvan,Caucasus,Muslim,Muslim,FALSE,Shirvan,Persia,small,small,FALSE,FALSE,FALSE
+Shrewsbury,Wales & Wessex,Catholic,Protestant,FALSE,England,England,small,small,FALSE,FALSE,FALSE
+Siam,Far East,,,FALSE,Ayutthaya,Ayutthaya,large,large,TRUE,FALSE,FALSE
+Siena,Central Italy,Catholic,Counter-Reformed Catholic,FALSE,Siena,Tuscany,small,small,TRUE,FALSE,FALSE
+Sieradz,Wielkopolska,Catholic,Catholic,FALSE,Poland,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Silesia,Wielkopolska,Catholic,Catholic,FALSE,Silesia,Bohemia,small,small,FALSE,FALSE,FALSE
+Silistre,Wallachia,Orthodox,Orthodox,FALSE,Ottomans,Ottomans,small,small,TRUE,FALSE,FALSE
+Sivas,Rum,Diverse Faiths,Diverse Faiths,FALSE,Ottomans,,small,none,FALSE,FALSE,FALSE
+Slesvig,Jutland,Catholic,Protestant,FALSE,Holstein,Denmark,small,small,TRUE,FALSE,FALSE
+Smederevo,Serbia & Albania,Orthodox,Diverse Faiths,FALSE,Serbia,,small,none,FALSE,FALSE,FALSE
+Smolenskas,White Ruthenia,Orthodox,Orthodox,FALSE,Lithuania,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Sofya,Wallachia,Orthodox,Orthodox,FALSE,Ottomans,Ottomans,small,small,FALSE,FALSE,FALSE
+Songhai,Africa,,,FALSE,Songhai,Jenne,large,small,FALSE,TRUE,FALSE
+Sopron,Royal Hungary,Catholic,Protestant,FALSE,Hungary,Austria,small,small,FALSE,FALSE,FALSE
+Sousse,Tunisia,Muslim,Muslim,FALSE,Tunis,Tunis,small,small,TRUE,FALSE,FALSE
+South Sumatra,Far East,,,FALSE,,Banten,small,small,TRUE,FALSE,FALSE
+Southern Australia,Far East,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+St. Gallen,Switzerland,Catholic,Protestant,FALSE,Switzerland,Switzerland,small,small,FALSE,FALSE,FALSE
+Steiermark,Austria,Catholic,Counter-Reformed Catholic,FALSE,Austria,Austria,small,small,FALSE,FALSE,FALSE
+Stettin,Pomerania,Catholic,Protestant,FALSE,Pomerania,Stettin,small,small,TRUE,FALSE,FALSE
+Stockholm,Svealand,Catholic,Protestant,FALSE,Sweden,Sweden,small,large,TRUE,FALSE,FALSE
+Stralsund,Pomerania,Catholic,Protestant,FALSE,Pomerania,Wolgast,small,small,TRUE,FALSE,FALSE
+Suceava,Moldavia,Orthodox,Orthodox,FALSE,Moldavia,Moldavia,small,small,FALSE,FALSE,FALSE
+Sundgau,Rhineland,Catholic,Protestant,TRUE,Austria,Austria,small,small,FALSE,FALSE,FALSE
+Sus,Southern Morocco,Muslim,Muslim,FALSE,Morocco,Morocco,small,small,FALSE,FALSE,FALSE
+Suzdal,Central Russia,Orthodox,Orthodox,FALSE,Muscovy,Russia,small,small,FALSE,FALSE,FALSE
+Szabolcs,Hungarian Plain,Catholic,Protestant,FALSE,Hungary,Ottomans,small,small,FALSE,FALSE,FALSE
+Szepes,Royal Hungary,Catholic,Protestant,FALSE,Hungary,Austria,small,small,FALSE,FALSE,FALSE
+Tabriz,Armenia,Diverse Faiths,Diverse Faiths,FALSE,Qara Qoyunlu,Persia,large,large,FALSE,FALSE,FALSE
+Tafilalt,Southern Morocco,Muslim,Muslim,FALSE,Morocco,Morocco,small,small,FALSE,TRUE,FALSE
+Tambov,Saratov,Muslim,Muslim,FALSE,Great Horde,Russia,small,small,FALSE,FALSE,FALSE
+Tangiers,Northern Morocco,Muslim,Muslim,FALSE,Morocco,Portugal,small,small,TRUE,FALSE,FALSE
+Tarabulus,Syria,Muslim,Muslim,TRUE,Mamluks,Ottomans,small,small,TRUE,FALSE,FALSE
+Tblisi,Armenia,Diverse Faiths,Diverse Faiths,FALSE,Georgia,Persia,small,small,FALSE,FALSE,FALSE
+Teke,Aydin,Muslim,Muslim,FALSE,Hormuz,Ottomans,small,small,TRUE,FALSE,FALSE
+Terek,Caucasus,Muslim,Muslim,FALSE,Great Horde,Gazikumukh,small,small,FALSE,FALSE,FALSE
+Tikrit,Iraq,Muslim,Muslim,FALSE,Qara Qoyunlu,Ottomans,small,small,FALSE,FALSE,FALSE
+Timbuktu,Africa,,,FALSE,Timbuktu,Timbuktu,small,small,FALSE,TRUE,FALSE
+Timor,Far East,,,FALSE,,Netherlands,small,small,TRUE,FALSE,FALSE
+Tirol,Tirol,Catholic,Counter-Reformed Catholic,FALSE,Austria,Austria,small,small,FALSE,TRUE,FALSE
+Tlemcen,Algiers,Muslim,Muslim,FALSE,Tlemcen,Spain,large,small,TRUE,FALSE,FALSE
+Torda,Transylvania,Diverse Faiths,Protestant,FALSE,Hungary,Transylvania,small,small,FALSE,FALSE,FALSE
+Toulouse,Languedoc,Catholic,Diverse Faiths,FALSE,France,France,small,small,FALSE,FALSE,FALSE
+Trebizond,Rum,Diverse Faiths,Diverse Faiths,FALSE,Trebizond,Ottomans,small,small,TRUE,FALSE,FALSE
+Treviso,Venetia,Catholic,Catholic,FALSE,Venice,Venice,small,small,TRUE,FALSE,FALSE
+Trier,Westphalia,Catholic,Diverse Faiths,TRUE,Trier,Trier,small,small,FALSE,FALSE,FALSE
+Tripoli,Tripolitania,Muslim,Muslim,FALSE,Tunis,Tripoli,small,small,TRUE,FALSE,FALSE
+Trondheim,Trøndelag,Catholic,Protestant,FALSE,Norway,Denmark,small,small,TRUE,FALSE,FALSE
+Tunis,Tunisia,Muslim,Muslim,FALSE,Tunis,Tunis,large,small,TRUE,FALSE,FALSE
+Tuymen,Northern/Central Asia,,,FALSE,Uzbek,Russia,large,large,FALSE,FALSE,FALSE
+Tver,Moscow & Ryazan,Orthodox,Orthodox,FALSE,Tver,Russia,small,small,FALSE,FALSE,FALSE
+Tîrgoviste,Wallachia,Orthodox,Orthodox,FALSE,Wallachia,Wallachia,small,small,FALSE,FALSE,FALSE
+Ulaidh,Ireland,Catholic,Catholic,FALSE,Tyrone,England,small,small,TRUE,FALSE,FALSE
+Ulm,Bavaria & Swabia,Catholic,Catholic,FALSE,Ulm,Ulm,small,small,FALSE,FALSE,FALSE
+Upper Egypt,Africa,,,FALSE,Mamluks,Ottomans,large,large,TRUE,FALSE,FALSE
+Ural,Northern/Central Asia,,,FALSE,,Russia,small,small,FALSE,FALSE,FALSE
+Urfa,Kurdistan,Muslim,Muslim,FALSE,Aq Qoyunlu,Ottomans,small,small,FALSE,FALSE,FALSE
+Valencia,Aragon,Catholic,Catholic,FALSE,Aragon,Spain,large,large,TRUE,FALSE,FALSE
+Venezia,Venetia,Catholic,Catholic,FALSE,Venice,Venice,large,large,TRUE,FALSE,TRUE
+Verona,Venetia,Catholic,Catholic,FALSE,Venice,Venice,small,small,TRUE,FALSE,FALSE
+Vestjylland,Jutland,Catholic,Protestant,FALSE,Denmark,Denmark,small,small,TRUE,FALSE,FALSE
+Viatka,Perm,Orthodox,Orthodox,FALSE,Muscovy,Russia,small,small,FALSE,FALSE,FALSE
+Virginia,Americas,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+Vladimir,Central Russia,Orthodox,Orthodox,FALSE,Muscovy,Russia,small,small,FALSE,FALSE,FALSE
+Vogelkop,Far East,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+Volga,Northern/Central Asia,,,FALSE,Kazan,Russia,large,large,FALSE,FALSE,FALSE
+Volnius,Lithuania,Catholic,Catholic,FALSE,Lithuania,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Vologda,Vologda,Orthodox,Orthodox,FALSE,Muscovy,Russia,small,small,FALSE,FALSE,FALSE
+Voluine,Red Ruthenia,Orthodox,Catholic,FALSE,Lithuania,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Wales,Wales & Wessex,Catholic,Protestant,FALSE,England,England,small,small,TRUE,FALSE,FALSE
+Warszawa,Mazovia & Malopolska,Catholic,Catholic,FALSE,Mazovia,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE
+Wessex,Wales & Wessex,Catholic,Protestant,FALSE,England,England,small,large,TRUE,FALSE,FALSE
+West Siberia,Northern/Central Asia,,,FALSE,,Russia,small,small,FALSE,FALSE,FALSE
+Western Australia,Far East,,,FALSE,,,small,small,TRUE,FALSE,FALSE
+Wien,Austria,Catholic,Counter-Reformed Catholic,FALSE,Austria,Austria,large,large,FALSE,FALSE,FALSE
+Wittenberg,Saxony,Catholic,Protestant,TRUE,Saxony,Saxony,small,small,FALSE,FALSE,FALSE
+Xi'an,Far East,,,FALSE,Ming,Ming,large,large,FALSE,FALSE,FALSE
+Yanya,Greece,Orthodox,Orthodox,FALSE,Ottomans,Ottomans,small,small,TRUE,FALSE,FALSE
+Yarkand,Northern/Central Asia,,,FALSE,,,none,large,FALSE,FALSE,FALSE
+Yaroslavl,Central Russia,Orthodox,Orthodox,FALSE,,Russia,small,small,FALSE,FALSE,FALSE
+Yedi Shkul,Crimea,Muslim,Diverse Faiths,FALSE,Crimea,,small,none,FALSE,FALSE,FALSE
+Yemen,India & Arabia,,,FALSE,Yemen,Ottomans,small,small,TRUE,TRUE,FALSE
+Yerevan,Armenia,Diverse Faiths,Diverse Faiths,FALSE,Qara Qoyunlu,Persia,small,small,FALSE,FALSE,FALSE
+York,Northumbria,Catholic,Protestant,FALSE,England,England,small,small,FALSE,FALSE,FALSE
+Zagreb,Croatia & Bosnia,Diverse Faiths,Diverse Faiths,FALSE,Croatia,Austria,large,small,FALSE,FALSE,FALSE
+Zaporoze,Crimea,Muslim,Diverse Faiths,FALSE,,Zaporozhie,none,small,FALSE,FALSE,FALSE
+Zara,Dalmatia,Catholic,Catholic,FALSE,Venice,Venice,small,small,TRUE,FALSE,FALSE
+Zaragosa,Aragon,Catholic,Catholic,FALSE,Aragon,Spain,small,small,FALSE,FALSE,FALSE
+Zeeland,Netherlands,Catholic,Protestant,FALSE,Holland,Netherlands,small,small,TRUE,FALSE,FALSE
+Åbo,Finland,Catholic,Protestant,FALSE,Denmark,Sweden,small,small,TRUE,FALSE,FALSE
+Österbotten,Ostrobothnia,Catholic,Protestant,FALSE,Sweden,Sweden,small,small,FALSE,FALSE,FALSE
+Östergötland,Gotaland & Skane,Catholic,Protestant,FALSE,Sweden,Sweden,small,small,TRUE,FALSE,FALSE
+Österreich,Austria,Catholic,Counter-Reformed Catholic,FALSE,Austria,Austria,small,small,FALSE,FALSE,FALSE
+Østjylland,Jutland,Catholic,Protestant,FALSE,Denmark,Denmark,small,small,TRUE,FALSE,FALSE
+Žemaitija,Lithuania,Catholic,Catholic,FALSE,Lithuania,Polish–Lithuanian Commonwealth,small,small,FALSE,FALSE,FALSE

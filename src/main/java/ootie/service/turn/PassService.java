@@ -15,7 +15,7 @@ public class PassService {
         if (nextPlayer != null) {
             TurnStartService.startTurn(nextPlayer, game);
         } else {
-            //TODO: Peace and rebels
+            // TODO: Peace and rebels
         }
     }
 

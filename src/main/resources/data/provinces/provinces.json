@@ -5,8 +5,12 @@
     "y": 1550,
     "capital": true,
     "realm1444": "Timbuktu",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Timbuktu",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "benin",
@@ -14,8 +18,12 @@
     "y": 1731,
     "capital": true,
     "realm1444": "Benin",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Benin",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "songhai",
@@ -23,8 +31,12 @@
     "y": 1607,
     "capital": true,
     "realm1444": "Songhai",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Jenne",
+    "isLarge1444": true,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "ethiopia",
@@ -32,8 +44,12 @@
     "y": 1679,
     "capital": true,
     "realm1444": "Ethiopia",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Ethiopia",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "adal",
@@ -41,18 +57,26 @@
     "y": 1670,
     "capital": true,
     "realm1444": "Adal",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Warsangali",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "goldcoast",
     "x": 585,
     "y": 1724,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "mali",
@@ -60,8 +84,12 @@
     "y": 1668,
     "capital": true,
     "realm1444": "Mali",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Fulo",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "mutapa",
@@ -69,8 +97,12 @@
     "y": 2000,
     "capital": true,
     "realm1444": "Mutapa",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Mutapa",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "kilwa",
@@ -78,8 +110,12 @@
     "y": 1917,
     "capital": true,
     "realm1444": "Kilwa",
-    "realm1618": "Portugal",
-    "large": false
+    "realm1618": "Kilwa",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "katsina",
@@ -87,8 +123,12 @@
     "y": 1664,
     "capital": true,
     "realm1444": "Katsina",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Kanem Bornu",
+    "isLarge1444": false,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kongo",
@@ -96,8 +136,12 @@
     "y": 1851,
     "capital": true,
     "realm1444": "Kongo",
-    "realm1618": "Portugal",
-    "large": true
+    "realm1618": "Kongo",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ajuuraan",
@@ -105,8 +149,12 @@
     "y": 1771,
     "capital": true,
     "realm1444": "Ajuuraan",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Papal States",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "upperegypt",
@@ -114,18 +162,26 @@
     "y": 1541,
     "capital": false,
     "realm1444": "Mamluks",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": true
+    "realm1618": "Ottomans",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "angola",
     "x": 774,
     "y": 1982,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "madagascar",
@@ -133,8 +189,12 @@
     "y": 1999,
     "capital": true,
     "realm1444": "Madagascar",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Madagascar",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "centralafrica",
@@ -142,68 +202,96 @@
     "y": 1821,
     "capital": true,
     "realm1444": "Central Africa",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Central Africa",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "natal",
     "x": 929,
     "y": 2118,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "capeofgoodhope",
     "x": 837,
     "y": 2156,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "pernambuco",
     "x": 1117,
     "y": 855,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bahia",
     "x": 1120,
     "y": 962,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "riodejaneiro",
     "x": 1077,
     "y": 1074,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "amazonas",
     "x": 916,
     "y": 885,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 3,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "mexico",
@@ -211,8 +299,12 @@
     "y": 657,
     "capital": true,
     "realm1444": "Aztec",
-    "realm1618": "Spain I (Castile)",
-    "large": true
+    "realm1618": "Spain",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "centralamerica",
@@ -220,108 +312,152 @@
     "y": 684,
     "capital": true,
     "realm1444": "Central America",
-    "realm1618": "Spain I (Castile)",
-    "large": true
+    "realm1618": "Spain",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "newgranada",
     "x": 837,
     "y": 753,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "guyana",
     "x": 946,
     "y": 773,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
     "realm1618": "Netherlands",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "mississippi",
     "x": 633,
     "y": 528,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "virginia",
     "x": 772,
     "y": 456,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "florida",
     "x": 729,
     "y": 563,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "antilles",
     "x": 811,
     "y": 638,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "hudsonbay",
     "x": 669,
     "y": 276,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 3,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "canada",
     "x": 786,
     "y": 331,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "greatlakes",
     "x": 685,
     "y": 404,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "newengland",
     "x": 867,
     "y": 416,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "cuzco",
@@ -329,8 +465,12 @@
     "y": 961,
     "capital": true,
     "realm1444": "Inca",
-    "realm1618": "Spain I (Castile)",
-    "large": true
+    "realm1618": "Spain",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "charcas",
@@ -338,48 +478,68 @@
     "y": 1027,
     "capital": false,
     "realm1444": "Inca",
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "minasgerais",
     "x": 1006,
     "y": 967,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 3,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "laplata",
     "x": 937,
     "y": 1159,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "greatplains",
     "x": 566,
     "y": 413,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "california",
     "x": 484,
     "y": 536,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "chile",
@@ -387,8 +547,12 @@
     "y": 1171,
     "capital": false,
     "realm1444": "Inca",
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "quito",
@@ -396,8 +560,12 @@
     "y": 862,
     "capital": false,
     "realm1444": "Inca",
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "hejaz",
@@ -405,8 +573,12 @@
     "y": 2659,
     "capital": true,
     "realm1444": "Hejaz",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Hejaz",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "yemen",
@@ -414,8 +586,12 @@
     "y": 2762,
     "capital": true,
     "realm1444": "Yemen",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "coromandel",
@@ -423,8 +599,12 @@
     "y": 2831,
     "capital": false,
     "realm1444": "Vijayanagar",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Vijayanagar",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bengal",
@@ -432,8 +612,12 @@
     "y": 2637,
     "capital": true,
     "realm1444": "Bengal",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Mughals",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "gujarat",
@@ -441,8 +625,12 @@
     "y": 2630,
     "capital": true,
     "realm1444": "Gujarat",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Mughals",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "doab",
@@ -450,8 +638,12 @@
     "y": 2571,
     "capital": false,
     "realm1444": "Delhi",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Mughals",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "delhi",
@@ -459,8 +651,12 @@
     "y": 2505,
     "capital": true,
     "realm1444": "Delhi",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Mughals",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "deccan",
@@ -468,8 +664,12 @@
     "y": 2707,
     "capital": true,
     "realm1444": "Vijayanagar",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Bijapur",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "samarkand",
@@ -477,8 +677,12 @@
     "y": 2384,
     "capital": true,
     "realm1444": "Transoxiana",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Bukhara",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "isfahan",
@@ -486,8 +690,12 @@
     "y": 2449,
     "capital": true,
     "realm1444": "Ajam",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Persia",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "goa",
@@ -496,7 +704,11 @@
     "capital": true,
     "realm1444": "Bijapur",
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "fars",
@@ -504,8 +716,12 @@
     "y": 2568,
     "capital": true,
     "realm1444": "Fars",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Persia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "balkh",
@@ -513,8 +729,12 @@
     "y": 2479,
     "capital": false,
     "realm1444": "Timurids",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Bukhara",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "herat",
@@ -522,8 +742,12 @@
     "y": 2488,
     "capital": true,
     "realm1444": "Timurids",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Persia",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "baluchistan",
@@ -531,8 +755,12 @@
     "y": 2587,
     "capital": true,
     "realm1444": "Baluchistan",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Baluchistan",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "basra",
@@ -540,8 +768,12 @@
     "y": 2504,
     "capital": true,
     "realm1444": "Mushasha",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Basra",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "najd",
@@ -549,8 +781,12 @@
     "y": 2614,
     "capital": true,
     "realm1444": "Najd",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Najd",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "khiva",
@@ -558,8 +794,12 @@
     "y": 2372,
     "capital": false,
     "realm1444": "Transoxiana",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Khiva",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "hormuz",
@@ -568,7 +808,11 @@
     "capital": true,
     "realm1444": "Hormuz",
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "canton",
@@ -576,8 +820,12 @@
     "y": 3229,
     "capital": false,
     "realm1444": "Ming",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Ming",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "xian",
@@ -585,8 +833,12 @@
     "y": 3086,
     "capital": false,
     "realm1444": "Ming",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Ming",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kyushu",
@@ -594,8 +846,12 @@
     "y": 3131,
     "capital": false,
     "realm1444": "Japan",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Japan",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "hangzhou",
@@ -603,8 +859,12 @@
     "y": 3175,
     "capital": false,
     "realm1444": "Ming",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Ming",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "malacca",
@@ -613,7 +873,11 @@
     "capital": true,
     "realm1444": "Malacca",
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "siam",
@@ -622,7 +886,11 @@
     "capital": true,
     "realm1444": "Ayutthaya",
     "realm1618": "Ayutthaya",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "burma",
@@ -630,28 +898,40 @@
     "y": 3286,
     "capital": true,
     "realm1444": "Ava",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Taungu",
+    "isLarge1444": false,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "southsumatra",
     "x": 574,
     "y": 3603,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Banten",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "moluccas",
     "x": 832,
     "y": 3544,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
     "realm1618": "Netherlands",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "java",
@@ -659,18 +939,26 @@
     "y": 3628,
     "capital": true,
     "realm1444": "Majapahit",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Demak",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "papua",
     "x": 1057,
     "y": 3603,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 3,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "chengdu",
@@ -678,18 +966,26 @@
     "y": 3172,
     "capital": false,
     "realm1444": "Ming",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Ming",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "philippines",
     "x": 816,
     "y": 3348,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "brunei",
@@ -697,8 +993,12 @@
     "y": 3482,
     "capital": true,
     "realm1444": "Brunei",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Brunei",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "beijing",
@@ -706,8 +1006,12 @@
     "y": 3024,
     "capital": true,
     "realm1444": "Ming",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Ming",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "honshu",
@@ -715,8 +1019,12 @@
     "y": 3059,
     "capital": true,
     "realm1444": "Japan",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Japan",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "korea",
@@ -724,8 +1032,12 @@
     "y": 3065,
     "capital": true,
     "realm1444": "Korea",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Korea",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "aceh",
@@ -733,68 +1045,96 @@
     "y": 3514,
     "capital": true,
     "realm1444": "Pasai",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Aceh",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "timor",
     "x": 823,
     "y": 3657,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
     "realm1618": "Netherlands",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "vogelkop",
     "x": 940,
     "y": 3559,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "easternaustralia",
     "x": 1136,
     "y": 3857,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "southernaustralia",
     "x": 1049,
     "y": 3948,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "westernaustralia",
     "x": 786,
     "y": 3905,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 2,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "westsiberia",
     "x": 6074,
     "y": 270,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tyumen",
@@ -803,7 +1143,11 @@
     "capital": true,
     "realm1444": "Uzbek",
     "realm1618": "Russia",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "volga",
@@ -812,7 +1156,11 @@
     "capital": false,
     "realm1444": "Kazan",
     "realm1618": "Russia",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "nogai",
@@ -820,38 +1168,54 @@
     "y": 567,
     "capital": true,
     "realm1444": "Nogai",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Kazakhs",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ural",
     "x": 5869,
     "y": 278,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "eastsiberia",
     "x": 6302,
     "y": 375,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "okhotsk",
     "x": 6505,
     "y": 396,
     "capital": false,
-    "realm1444": "Territory",
+    "realm1444": "",
     "territoryNumber": 1,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "oirat",
@@ -859,8 +1223,12 @@
     "y": 512,
     "capital": true,
     "realm1444": "Oirat",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Mongolia",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "mongolia",
@@ -868,8 +1236,12 @@
     "y": 578,
     "capital": true,
     "realm1444": "Mongolia",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Mongolia",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "manchu",
@@ -877,8 +1249,12 @@
     "y": 589,
     "capital": true,
     "realm1444": "Manchu",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Manchu",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "furdan",
@@ -886,8 +1262,12 @@
     "y": 594,
     "capital": false,
     "realm1444": "Manchu",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Manchu",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "chagatai",
@@ -895,17 +1275,25 @@
     "y": 596,
     "capital": true,
     "realm1444": "Chagatai",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "",
+    "isLarge1444": true,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "yarkand",
     "x": 6054,
     "y": 596,
     "capital": false,
-    "realm1444": "Chagatai",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1444": "",
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kazakhstan",
@@ -913,8 +1301,12 @@
     "y": 563,
     "capital": false,
     "realm1444": "Uzbek",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Kazakhs",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "amsterdam",
@@ -923,7 +1315,11 @@
     "capital": true,
     "realm1444": "Holland",
     "realm1618": "Netherlands",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "antwerpen",
@@ -931,8 +1327,12 @@
     "y": 1772,
     "capital": true,
     "realm1444": "Brabant",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "brugge",
@@ -940,8 +1340,12 @@
     "y": 1760,
     "capital": true,
     "realm1444": "Flanders",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "london",
@@ -950,7 +1354,11 @@
     "capital": true,
     "realm1444": "England",
     "realm1618": "England",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "genova",
@@ -958,8 +1366,12 @@
     "y": 2700,
     "capital": true,
     "realm1444": "Genoa",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Trier",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "firenze",
@@ -967,8 +1379,12 @@
     "y": 2815,
     "capital": true,
     "realm1444": "Florence",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Tuscany",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "montpellier",
@@ -977,7 +1393,11 @@
     "capital": false,
     "realm1444": "France",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "valencia",
@@ -985,8 +1405,12 @@
     "y": 3169,
     "capital": true,
     "realm1444": "Aragon",
-    "realm1618": "Spain II (Aragon)",
-    "large": true
+    "realm1618": "Spain",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "normandie",
@@ -995,7 +1419,11 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "champagne",
@@ -1004,16 +1432,24 @@
     "capital": false,
     "realm1444": "France",
     "realm1618": "France",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
-    "province": "savoie",
+    "province": "Savoie",
     "x": 3129,
     "y": 2507,
     "capital": true,
     "realm1444": "Savoy",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Savoy",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "lorraine",
@@ -1021,17 +1457,25 @@
     "y": 2120,
     "capital": true,
     "realm1444": "Lorraine",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Lorraine",
+    "isLarge1444": true,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "geneve",
     "x": 3190,
     "y": 2379,
     "capital": false,
-    "realm1444": "Switzerland",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1444": "Savoy",
+    "realm1618": "Switzerland",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "venezia",
@@ -1040,7 +1484,11 @@
     "capital": true,
     "realm1444": "Venice",
     "realm1618": "Venice",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "milano",
@@ -1048,8 +1496,12 @@
     "y": 2510,
     "capital": true,
     "realm1444": "Milan",
-    "realm1618": "Spain II (Aragon)",
-    "large": true
+    "realm1618": "Spain",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "brescia",
@@ -1057,8 +1509,12 @@
     "y": 2532,
     "capital": false,
     "realm1444": "Venice",
-    "realm1618": "Venice",
-    "large": false
+    "realm1618": "Brabant",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "rijeka",
@@ -1067,7 +1523,11 @@
     "capital": false,
     "realm1444": "Croatia",
     "realm1618": "Austria",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "essex",
@@ -1076,7 +1536,11 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "England",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "york",
@@ -1085,7 +1549,11 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "England",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "praha",
@@ -1093,8 +1561,12 @@
     "y": 1956,
     "capital": true,
     "realm1444": "Bohemia",
-    "realm1618": "Austria",
-    "large": true
+    "realm1618": "Bohemia",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "berlin",
@@ -1103,7 +1575,11 @@
     "capital": true,
     "realm1444": "Brandenburg",
     "realm1618": "Brandenburg-Prussia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "magdeburg",
@@ -1111,8 +1587,12 @@
     "y": 1665,
     "capital": true,
     "realm1444": "Magdeburg",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Magdeburg",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "frankfurt",
@@ -1120,8 +1600,12 @@
     "y": 1876,
     "capital": true,
     "realm1444": "Frankfurt",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Frankfurt",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tunis",
@@ -1129,8 +1613,12 @@
     "y": 3611,
     "capital": true,
     "realm1444": "Tunis",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Tunis",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "gharb",
@@ -1138,8 +1626,12 @@
     "y": 3795,
     "capital": false,
     "realm1444": "Morocco",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Morocco",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tlemcen",
@@ -1147,8 +1639,12 @@
     "y": 3709,
     "capital": true,
     "realm1444": "Tlemcen",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bourgogne",
@@ -1157,16 +1653,24 @@
     "capital": true,
     "realm1444": "Burgundy",
     "realm1618": "France",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "wien",
     "x": 4091,
     "y": 2247,
     "capital": true,
-    "realm1444": "austria",
+    "realm1444": "Austria",
     "realm1618": "Austria",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "pozsony",
@@ -1175,7 +1679,11 @@
     "capital": false,
     "realm1444": "Hungary",
     "realm1618": "Austria",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "regensburg",
@@ -1183,8 +1691,12 @@
     "y": 2044,
     "capital": false,
     "realm1444": "Bavaria",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Bavaria",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ulm",
@@ -1192,8 +1704,12 @@
     "y": 2090,
     "capital": true,
     "realm1444": "Ulm",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Ulm",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "silesia",
@@ -1201,8 +1717,12 @@
     "y": 1865,
     "capital": true,
     "realm1444": "Silesia",
-    "realm1618": "Austria",
-    "large": false
+    "realm1618": "Bohemia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "lothian",
@@ -1210,8 +1730,12 @@
     "y": 1085,
     "capital": true,
     "realm1444": "Scotland",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Scotland",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "aberdeen",
@@ -1219,8 +1743,12 @@
     "y": 899,
     "capital": false,
     "realm1444": "Scotland",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Scotland",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bergenhus",
@@ -1229,7 +1757,11 @@
     "capital": false,
     "realm1444": "Norway",
     "realm1618": "Denmark",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "trondheim",
@@ -1238,16 +1770,24 @@
     "capital": false,
     "realm1444": "Norway",
     "realm1618": "Denmark",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "lubeck",
     "x": 3648,
     "y": 1423,
     "capital": true,
-    "realm1444": "Lubeck",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1444": "Lübeck",
+    "realm1618": "Lübeck",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kobenhavn",
@@ -1256,7 +1796,11 @@
     "capital": true,
     "realm1444": "Denmark",
     "realm1618": "Denmark",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "lund",
@@ -1265,7 +1809,11 @@
     "capital": false,
     "realm1444": "Denmark",
     "realm1618": "Denmark",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "hamburg",
@@ -1273,8 +1821,12 @@
     "y": 1488,
     "capital": true,
     "realm1444": "Hamburg",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Hamburg",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "sevilla",
@@ -1282,8 +1834,12 @@
     "y": 3404,
     "capital": false,
     "realm1444": "Castile",
-    "realm1618": "Spain I (Castile)",
-    "large": true
+    "realm1618": "Spain",
+    "isLarge1444": true,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "lisboa",
@@ -1292,7 +1848,11 @@
     "capital": true,
     "realm1444": "Portugal",
     "realm1618": "Portugal",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "porto",
@@ -1301,7 +1861,11 @@
     "capital": false,
     "realm1444": "Portugal",
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ceuta",
@@ -1310,7 +1874,11 @@
     "capital": false,
     "realm1444": "Portugal",
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "barcelona",
@@ -1318,8 +1886,12 @@
     "y": 2987,
     "capital": false,
     "realm1444": "Aragon",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "mesina",
@@ -1327,8 +1899,12 @@
     "y": 3503,
     "capital": false,
     "realm1444": "Aragon",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "napoli",
@@ -1336,8 +1912,12 @@
     "y": 3166,
     "capital": true,
     "realm1444": "Naples",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "wessex",
@@ -1346,7 +1926,11 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "England",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "rennes",
@@ -1355,7 +1939,11 @@
     "capital": false,
     "realm1444": "Brittany",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ragusa",
@@ -1363,8 +1951,12 @@
     "y": 2899,
     "capital": true,
     "realm1444": "Ragusa",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Ragusa",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "caux",
@@ -1373,16 +1965,24 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "liege",
     "x": 3103,
     "y": 1840,
     "capital": true,
-    "realm1444": "Liege",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1444": "Liège",
+    "realm1618": "Liège",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "siena",
@@ -1390,8 +1990,12 @@
     "y": 2949,
     "capital": true,
     "realm1444": "Siena",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Tuscany",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "pest",
@@ -1399,17 +2003,25 @@
     "y": 2302,
     "capital": true,
     "realm1444": "Hungary",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "tirol",
     "x": 3602,
     "y": 2323,
     "capital": false,
-    "realm1444": "austria",
+    "realm1444": "Austria",
     "realm1618": "Austria",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "rudohori",
@@ -1417,17 +2029,25 @@
     "y": 1917,
     "capital": false,
     "realm1444": "Bohemia",
-    "realm1618": "Austria",
-    "large": false
+    "realm1618": "Bohemia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "sundgau",
     "x": 3232,
     "y": 2202,
     "capital": false,
-    "realm1444": "austria",
+    "realm1444": "Austria",
     "realm1618": "Austria",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tafilalt",
@@ -1435,8 +2055,12 @@
     "y": 3979,
     "capital": false,
     "realm1444": "Morocco",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Morocco",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "marrakech",
@@ -1444,8 +2068,12 @@
     "y": 3930,
     "capital": false,
     "realm1444": "Morocco",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Morocco",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": true,
+    "isIslandProvince": false
   },
   {
     "province": "munchen",
@@ -1453,8 +2081,12 @@
     "y": 2195,
     "capital": true,
     "realm1444": "Bavaria",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Bavaria",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kulm",
@@ -1462,8 +2094,12 @@
     "y": 1560,
     "capital": false,
     "realm1444": "Teutonic Order",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "sieradz",
@@ -1471,8 +2107,12 @@
     "y": 1871,
     "capital": false,
     "realm1444": "Poland",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "danzig",
@@ -1480,8 +2120,12 @@
     "y": 1393,
     "capital": false,
     "realm1444": "Teutonic Order",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "stockholm",
@@ -1490,25 +2134,37 @@
     "capital": true,
     "realm1444": "Sweden",
     "realm1618": "Sweden",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "karnten",
     "x": 3844,
     "y": 2353,
     "capital": false,
-    "realm1444": "austria",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1444": "Austria",
+    "realm1618": "Austria",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "lienz",
     "x": 3738,
     "y": 2359,
     "capital": false,
-    "realm1444": "austria",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1444": "Austria",
+    "realm1618": "Austria",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "namur",
@@ -1516,8 +2172,12 @@
     "y": 1923,
     "capital": false,
     "realm1444": "Burgundy",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bern",
@@ -1525,8 +2185,12 @@
     "y": 2343,
     "capital": true,
     "realm1444": "Switzerland",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Switzerland",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bordeaux",
@@ -1535,7 +2199,11 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "France",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bourbon",
@@ -1544,7 +2212,11 @@
     "capital": false,
     "realm1444": "France",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "navarra",
@@ -1552,8 +2224,12 @@
     "y": 2777,
     "capital": true,
     "realm1444": "Navarra",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "nantes",
@@ -1562,7 +2238,11 @@
     "capital": true,
     "realm1444": "Brittany",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bergslagen",
@@ -1571,7 +2251,11 @@
     "capital": false,
     "realm1444": "Sweden",
     "realm1618": "Sweden",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "stettin",
@@ -1579,8 +2263,12 @@
     "y": 1458,
     "capital": true,
     "realm1444": "Pomerania",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Stettin",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "dresden",
@@ -1588,8 +2276,12 @@
     "y": 1813,
     "capital": true,
     "realm1444": "Saxony",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Saxony",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "braunschweig",
@@ -1597,8 +2289,12 @@
     "y": 1735,
     "capital": true,
     "realm1444": "Brunswick",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Brunswick",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "salamanca",
@@ -1606,8 +2302,12 @@
     "y": 3020,
     "capital": false,
     "realm1444": "Castile",
-    "realm1618": "Spain I (Castile)",
-    "large": true
+    "realm1618": "Spain",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "galicia",
@@ -1615,8 +2315,12 @@
     "y": 2653,
     "capital": false,
     "realm1444": "Castile",
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "badajoz",
@@ -1624,8 +2328,12 @@
     "y": 3257,
     "capital": false,
     "realm1444": "Castile",
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "perth",
@@ -1633,8 +2341,12 @@
     "y": 968,
     "capital": false,
     "realm1444": "Scotland",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Pomerania",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "pale",
@@ -1643,7 +2355,11 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "England",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "laighin",
@@ -1651,8 +2367,12 @@
     "y": 1506,
     "capital": true,
     "realm1444": "Leinster",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Leinster",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tripoli",
@@ -1660,8 +2380,12 @@
     "y": 3964,
     "capital": false,
     "realm1444": "Tunis",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Tripoli",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "slesvig",
@@ -1670,7 +2394,11 @@
     "capital": false,
     "realm1444": "Holstein",
     "realm1618": "Denmark",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "holstein",
@@ -1678,8 +2406,12 @@
     "y": 1360,
     "capital": true,
     "realm1444": "Holstein",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Holstein",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bremen",
@@ -1687,8 +2419,12 @@
     "y": 1519,
     "capital": true,
     "realm1444": "Bremen",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Bremen",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "poitou",
@@ -1697,7 +2433,11 @@
     "capital": false,
     "realm1444": "France",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "limousin",
@@ -1706,7 +2446,11 @@
     "capital": false,
     "realm1444": "France",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "akershus",
@@ -1715,7 +2459,11 @@
     "capital": true,
     "realm1444": "Norway",
     "realm1618": "Denmark",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "roma",
@@ -1724,7 +2472,11 @@
     "capital": true,
     "realm1444": "Papal States",
     "realm1618": "Papal States",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "lyon",
@@ -1733,7 +2485,11 @@
     "capital": false,
     "realm1444": "France",
     "realm1618": "France",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "avignon",
@@ -1742,7 +2498,11 @@
     "capital": false,
     "realm1444": "Papal States",
     "realm1618": "Papal States",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "nurnberg",
@@ -1750,8 +2510,12 @@
     "y": 2010,
     "capital": true,
     "realm1444": "Nuremberg",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Nuremberg",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "mainz",
@@ -1759,8 +2523,12 @@
     "y": 1993,
     "capital": true,
     "realm1444": "Mainz",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Mainz",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "paris",
@@ -1769,7 +2537,11 @@
     "capital": true,
     "realm1444": "France",
     "realm1618": "France",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ferrara",
@@ -1778,7 +2550,11 @@
     "capital": true,
     "realm1444": "Ferrara",
     "realm1618": "Papal States",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bosnia",
@@ -1786,8 +2562,12 @@
     "y": 2623,
     "capital": true,
     "realm1444": "Bosnia",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "salzburg",
@@ -1795,8 +2575,12 @@
     "y": 2243,
     "capital": true,
     "realm1444": "Salzburg",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Salzburg",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "saintonge",
@@ -1805,7 +2589,11 @@
     "capital": false,
     "realm1444": "France",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "poznan",
@@ -1813,8 +2601,12 @@
     "y": 1697,
     "capital": false,
     "realm1444": "Poland",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "sus",
@@ -1822,8 +2614,12 @@
     "y": 4003,
     "capital": false,
     "realm1444": "Morocco",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Morocco",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "madeira",
@@ -1832,7 +2628,11 @@
     "capital": false,
     "realm1444": "Portugal",
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "toulouse",
@@ -1841,7 +2641,11 @@
     "capital": false,
     "realm1444": "France",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "armagnac",
@@ -1850,16 +2654,24 @@
     "capital": false,
     "realm1444": "France",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "pfalz",
     "x": 3279,
     "y": 2046,
     "capital": true,
-    "realm1444": "Palatinate",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1444": "The Palatinate",
+    "realm1618": "The Palatinate",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "provence",
@@ -1868,7 +2680,11 @@
     "capital": true,
     "realm1444": "Provence",
     "realm1618": "France",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "piemonte",
@@ -1876,8 +2692,12 @@
     "y": 2622,
     "capital": false,
     "realm1444": "Savoy",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Savoy",
+    "isLarge1444": false,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "berry",
@@ -1886,7 +2706,11 @@
     "capital": false,
     "realm1444": "France",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "orleans",
@@ -1895,7 +2719,11 @@
     "capital": false,
     "realm1444": "France",
     "realm1618": "France",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bari",
@@ -1903,8 +2731,12 @@
     "y": 3100,
     "capital": false,
     "realm1444": "Naples",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "lancashire",
@@ -1913,7 +2745,11 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "England",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "northumberland",
@@ -1922,7 +2758,11 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "England",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "shrewsbury",
@@ -1931,7 +2771,11 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "England",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ulaidh",
@@ -1940,7 +2784,11 @@
     "capital": true,
     "realm1444": "Tyrone",
     "realm1618": "England",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "madrid",
@@ -1948,8 +2796,12 @@
     "y": 3070,
     "capital": true,
     "realm1444": "Castile",
-    "realm1618": "Spain I (Castile)",
-    "large": true
+    "realm1618": "Spain",
+    "isLarge1444": true,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "cordoba",
@@ -1957,8 +2809,12 @@
     "y": 3342,
     "capital": false,
     "realm1444": "Castile",
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "burgos",
@@ -1966,8 +2822,12 @@
     "y": 2864,
     "capital": false,
     "realm1444": "Castile",
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "zara",
@@ -1976,7 +2836,11 @@
     "capital": false,
     "realm1444": "Venice",
     "realm1618": "Venice",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "zagreb",
@@ -1985,7 +2849,11 @@
     "capital": true,
     "realm1444": "Croatia",
     "realm1618": "Austria",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "beira",
@@ -1994,7 +2862,11 @@
     "capital": false,
     "realm1444": "Portugal",
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ayrshire",
@@ -2002,8 +2874,12 @@
     "y": 1145,
     "capital": false,
     "realm1444": "Scotland",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Scotland",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "mhumhain",
@@ -2012,7 +2888,11 @@
     "capital": true,
     "realm1444": "Desmond",
     "realm1618": "England",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "wales",
@@ -2021,7 +2901,11 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "England",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "oxford",
@@ -2030,7 +2914,11 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "England",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "maine",
@@ -2039,7 +2927,11 @@
     "capital": false,
     "realm1444": "England",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "artois",
@@ -2047,8 +2939,12 @@
     "y": 1895,
     "capital": false,
     "realm1444": "Burgundy",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "picardie",
@@ -2057,16 +2953,24 @@
     "capital": false,
     "realm1444": "Burgundy",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "anjou",
     "x": 2480,
     "y": 2302,
     "capital": false,
-    "realm1444": "France",
+    "realm1444": "Provence",
     "realm1618": "France",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "canarias",
@@ -2074,8 +2978,12 @@
     "y": 4001,
     "capital": false,
     "realm1444": "Castile",
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "fez",
@@ -2083,8 +2991,12 @@
     "y": 3762,
     "capital": true,
     "realm1444": "Morocco",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Morocco",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tangiers",
@@ -2093,7 +3005,11 @@
     "capital": false,
     "realm1444": "Morocco",
     "realm1618": "Portugal",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "qafsah",
@@ -2101,8 +3017,12 @@
     "y": 3941,
     "capital": true,
     "realm1444": "Djerid",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Tunis",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "oran",
@@ -2110,8 +3030,12 @@
     "y": 3625,
     "capital": false,
     "realm1444": "Tlemcen",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "mitidja",
@@ -2119,17 +3043,25 @@
     "y": 3573,
     "capital": false,
     "realm1444": "Tunis",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Algiers",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "qusantinah",
     "x": 3216,
     "y": 3592,
     "capital": false,
-    "realm1444": "Tlemcen",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1444": "",
+    "realm1618": "Algiers",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kabylia",
@@ -2137,8 +3069,12 @@
     "y": 3594,
     "capital": false,
     "realm1444": "Tunis",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bizerte",
@@ -2146,8 +3082,12 @@
     "y": 3578,
     "capital": false,
     "realm1444": "Tunis",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Tunis",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "sousse",
@@ -2155,8 +3095,12 @@
     "y": 3757,
     "capital": false,
     "realm1444": "Tunis",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Tunis",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "murcia",
@@ -2164,8 +3108,12 @@
     "y": 3397,
     "capital": false,
     "realm1444": "Castile",
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "zaragoza",
@@ -2173,8 +3121,12 @@
     "y": 2958,
     "capital": false,
     "realm1444": "Aragon",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "baleares",
@@ -2182,8 +3134,12 @@
     "y": 3218,
     "capital": false,
     "realm1444": "Aragon",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "malta",
@@ -2191,8 +3147,12 @@
     "y": 3701,
     "capital": false,
     "realm1444": "Aragon",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Knights",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "palermo",
@@ -2200,8 +3160,12 @@
     "y": 3492,
     "capital": false,
     "realm1444": "Aragon",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "salerno",
@@ -2209,8 +3173,12 @@
     "y": 3268,
     "capital": false,
     "realm1444": "Naples",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "pisa",
@@ -2218,8 +3186,12 @@
     "y": 2875,
     "capital": false,
     "realm1444": "Florence",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Tuscany",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ancona",
@@ -2228,7 +3200,11 @@
     "capital": false,
     "realm1444": "Papal States",
     "realm1618": "Papal States",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "cremona",
@@ -2236,8 +3212,12 @@
     "y": 2581,
     "capital": false,
     "realm1444": "Milan",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "mantova",
@@ -2245,8 +3225,12 @@
     "y": 2661,
     "capital": true,
     "realm1444": "Mantua",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Mantua",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "parma",
@@ -2254,8 +3238,12 @@
     "y": 2677,
     "capital": false,
     "realm1444": "Milan",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Parma",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "st-gallen",
@@ -2263,8 +3251,12 @@
     "y": 2323,
     "capital": false,
     "realm1444": "Switzerland",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Switzerland",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "franche-comte",
@@ -2272,8 +3264,12 @@
     "y": 2280,
     "capital": false,
     "realm1444": "Burgundy",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "zeeland",
@@ -2282,7 +3278,11 @@
     "capital": false,
     "realm1444": "Holland",
     "realm1618": "Netherlands",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "gelre",
@@ -2291,7 +3291,11 @@
     "capital": true,
     "realm1444": "Gelre",
     "realm1618": "Netherlands",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "breda",
@@ -2300,7 +3304,11 @@
     "capital": false,
     "realm1444": "Brabant",
     "realm1618": "Netherlands",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "friesland",
@@ -2309,7 +3317,11 @@
     "capital": true,
     "realm1444": "Friesland",
     "realm1618": "Netherlands",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "gent",
@@ -2317,8 +3329,12 @@
     "y": 1774,
     "capital": false,
     "realm1444": "Flanders",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "luxembourg",
@@ -2326,8 +3342,12 @@
     "y": 1972,
     "capital": false,
     "realm1444": "Burgundy",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "hannover",
@@ -2335,8 +3355,12 @@
     "y": 1640,
     "capital": false,
     "realm1444": "Brunswick",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Brunswick",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kleve",
@@ -2345,7 +3369,11 @@
     "capital": true,
     "realm1444": "Cleves",
     "realm1618": "Brandenburg-Prussia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "koln",
@@ -2353,8 +3381,12 @@
     "y": 1827,
     "capital": true,
     "realm1444": "Cologne",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Cologne",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "trier",
@@ -2362,17 +3394,25 @@
     "y": 1952,
     "capital": true,
     "realm1444": "Trier",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Trier",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "munster",
     "x": 3319,
     "y": 1681,
     "capital": true,
-    "realm1444": "Munster",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1444": "Münster",
+    "realm1618": "Cologne",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "borgarsysla",
@@ -2381,7 +3421,11 @@
     "capital": false,
     "realm1444": "Norway",
     "realm1618": "Denmark",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "vestjylland",
@@ -2390,7 +3434,11 @@
     "capital": false,
     "realm1444": "Denmark",
     "realm1618": "Denmark",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ostjylland",
@@ -2399,7 +3447,11 @@
     "capital": false,
     "realm1444": "Denmark",
     "realm1618": "Denmark",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ostergotland",
@@ -2408,7 +3460,11 @@
     "capital": false,
     "realm1444": "Sweden",
     "realm1618": "Sweden",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "gotland",
@@ -2417,7 +3473,11 @@
     "capital": false,
     "realm1444": "Denmark",
     "realm1618": "Denmark",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "halsingland",
@@ -2426,7 +3486,11 @@
     "capital": false,
     "realm1444": "Sweden",
     "realm1618": "Sweden",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "wittenberg",
@@ -2434,8 +3498,12 @@
     "y": 1736,
     "capital": false,
     "realm1444": "Saxony",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Saxony",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "leipzig",
@@ -2443,8 +3511,12 @@
     "y": 1812,
     "capital": false,
     "realm1444": "Saxony",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Saxony",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "augsburg",
@@ -2452,8 +3524,12 @@
     "y": 2194,
     "capital": true,
     "realm1444": "Augsburg",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Augsburg",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "landshut",
@@ -2461,26 +3537,38 @@
     "y": 2136,
     "capital": false,
     "realm1444": "Bavaria",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Bavaria",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "steiermark",
     "x": 3947,
     "y": 2329,
     "capital": false,
-    "realm1444": "austria",
+    "realm1444": "Austria",
     "realm1618": "Austria",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "osterreich",
     "x": 4066,
     "y": 2120,
     "capital": false,
-    "realm1444": "austria",
+    "realm1444": "Austria",
     "realm1618": "Austria",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "verona",
@@ -2489,7 +3577,11 @@
     "capital": false,
     "realm1444": "Venice",
     "realm1618": "Venice",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "treviso",
@@ -2498,16 +3590,24 @@
     "capital": false,
     "realm1444": "Venice",
     "realm1618": "Venice",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "krain",
     "x": 3900,
     "y": 2541,
     "capital": false,
-    "realm1444": "austria",
+    "realm1444": "Austria",
     "realm1618": "Austria",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "potsdam",
@@ -2516,7 +3616,11 @@
     "capital": false,
     "realm1444": "Brandenburg",
     "realm1618": "Brandenburg-Prussia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "altmark",
@@ -2525,25 +3629,37 @@
     "capital": false,
     "realm1444": "Brandenburg",
     "realm1618": "Brandenburg-Prussia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "neumark",
     "x": 4093,
     "y": 1554,
     "capital": false,
-    "realm1444": null,
+    "realm1444": "",
     "realm1618": "Brandenburg-Prussia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "koslin",
     "x": 4173,
     "y": 1385,
     "capital": false,
-    "realm1444": null,
-    "realm1618": "Unknown",
-    "large": false
+    "realm1444": "",
+    "realm1618": "Stettin",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "stralsund",
@@ -2551,8 +3667,12 @@
     "y": 1382,
     "capital": false,
     "realm1444": "Pomerania",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Wolgast",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "mecklenburg",
@@ -2560,8 +3680,12 @@
     "y": 1396,
     "capital": true,
     "realm1444": "Mecklenburg",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Mecklenburg",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "hum",
@@ -2569,8 +3693,12 @@
     "y": 2735,
     "capital": false,
     "realm1444": "Bosnia",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kalisz",
@@ -2578,8 +3706,12 @@
     "y": 1720,
     "capital": false,
     "realm1444": "Poland",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "granada",
@@ -2587,8 +3719,12 @@
     "y": 3422,
     "capital": true,
     "realm1444": "Granada",
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "gibraltar",
@@ -2596,8 +3732,12 @@
     "y": 3523,
     "capital": false,
     "realm1444": "Granada",
-    "realm1618": "Spain I (Castile)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "sopron",
@@ -2606,7 +3746,11 @@
     "capital": false,
     "realm1444": "Hungary",
     "realm1618": "Austria",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "olomouc",
@@ -2614,8 +3758,12 @@
     "y": 1994,
     "capital": false,
     "realm1444": "Bohemia",
-    "realm1618": "Austria",
-    "large": false
+    "realm1618": "Bohemia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "budejovice",
@@ -2623,8 +3771,12 @@
     "y": 2079,
     "capital": false,
     "realm1444": "Bohemia",
-    "realm1618": "Austria",
-    "large": false
+    "realm1618": "Bohemia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "corsica",
@@ -2632,8 +3784,12 @@
     "y": 2933,
     "capital": false,
     "realm1444": "Genoa",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Trier",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "sardenya",
@@ -2641,8 +3797,12 @@
     "y": 3311,
     "capital": false,
     "realm1444": "Aragon",
-    "realm1618": "Spain II (Aragon)",
-    "large": false
+    "realm1618": "Spain",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "iskandariyya",
@@ -2650,8 +3810,12 @@
     "y": 3868,
     "capital": false,
     "realm1444": "Mamluks",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "qahirah",
@@ -2659,8 +3823,12 @@
     "y": 3979,
     "capital": true,
     "realm1444": "Mamluks",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": true
+    "realm1618": "Ottomans",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "dumyat",
@@ -2668,8 +3836,12 @@
     "y": 3882,
     "capital": false,
     "realm1444": "Mamluks",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "krakow",
@@ -2677,8 +3849,12 @@
     "y": 1977,
     "capital": true,
     "realm1444": "Poland",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": true
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "warszawa",
@@ -2686,8 +3862,12 @@
     "y": 1706,
     "capital": true,
     "realm1444": "Mazovia",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "lwow",
@@ -2695,8 +3875,12 @@
     "y": 2101,
     "capital": false,
     "realm1444": "Poland",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "constantinople",
@@ -2704,8 +3888,12 @@
     "y": 2980,
     "capital": true,
     "realm1444": "Byzantium",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": true
+    "realm1618": "Ottomans",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "hudavendigar",
@@ -2713,8 +3901,12 @@
     "y": 3124,
     "capital": false,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": true
+    "realm1618": "Kilwa",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "basarabia",
@@ -2722,8 +3914,12 @@
     "y": 2523,
     "capital": false,
     "realm1444": "Moldavia",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "trebizond",
@@ -2731,8 +3927,12 @@
     "y": 3015,
     "capital": true,
     "realm1444": "Trebizond",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kazan",
@@ -2741,7 +3941,11 @@
     "capital": true,
     "realm1444": "Kazan",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "nizhny_novgorod",
@@ -2750,7 +3954,11 @@
     "capital": false,
     "realm1444": "Muscovy",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "perm",
@@ -2759,7 +3967,11 @@
     "capital": true,
     "realm1444": "Perm",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "viatka",
@@ -2768,7 +3980,11 @@
     "capital": false,
     "realm1444": "Muscovy",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tblisi",
@@ -2776,8 +3992,12 @@
     "y": 2900,
     "capital": true,
     "realm1444": "Georgia",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Persia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "caffa",
@@ -2785,8 +4005,12 @@
     "y": 2553,
     "capital": false,
     "realm1444": "Genoa",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "athina",
@@ -2794,8 +4018,12 @@
     "y": 3380,
     "capital": true,
     "realm1444": "Athens",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "creta",
@@ -2804,7 +4032,11 @@
     "capital": false,
     "realm1444": "Venice",
     "realm1618": "Venice",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "novgorod",
@@ -2813,7 +4045,11 @@
     "capital": true,
     "realm1444": "Novgorod",
     "realm1618": "Russia",
-    "large": true
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "neva",
@@ -2822,7 +4058,11 @@
     "capital": false,
     "realm1444": "Novgorod",
     "realm1618": "Sweden",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ladoga",
@@ -2831,7 +4071,11 @@
     "capital": false,
     "realm1444": "Novgorod",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "arkhangelsk",
@@ -2840,7 +4084,11 @@
     "capital": false,
     "realm1444": "Novgorod",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "al-quds",
@@ -2848,8 +4096,12 @@
     "y": 3932,
     "capital": false,
     "realm1444": "Mamluks",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "moskva",
@@ -2858,7 +4110,11 @@
     "capital": true,
     "realm1444": "Muscovy",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tver",
@@ -2867,7 +4123,11 @@
     "capital": true,
     "realm1444": "Tver",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "suzdal",
@@ -2876,7 +4136,11 @@
     "capital": false,
     "realm1444": "Muscovy",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "murom",
@@ -2885,7 +4149,11 @@
     "capital": false,
     "realm1444": "Muscovy",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kijevas",
@@ -2893,8 +4161,12 @@
     "y": 1989,
     "capital": false,
     "realm1444": "Lithuania",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "smolenskas",
@@ -2902,8 +4174,12 @@
     "y": 1513,
     "capital": false,
     "realm1444": "Lithuania",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "vilnius",
@@ -2911,8 +4187,12 @@
     "y": 1525,
     "capital": true,
     "realm1444": "Lithuania",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "odoyev",
@@ -2921,7 +4201,11 @@
     "capital": true,
     "realm1444": "Odoyev",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "riga",
@@ -2929,8 +4213,12 @@
     "y": 1135,
     "capital": true,
     "realm1444": "Riga",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "reval",
@@ -2939,7 +4227,11 @@
     "capital": false,
     "realm1444": "Livonian Order",
     "realm1618": "Sweden",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "hunyad",
@@ -2947,8 +4239,12 @@
     "y": 2491,
     "capital": false,
     "realm1444": "Hungary",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Transylvania",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "vladimir",
@@ -2957,7 +4253,11 @@
     "capital": false,
     "realm1444": "Muscovy",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "polockas",
@@ -2965,8 +4265,12 @@
     "y": 1332,
     "capital": false,
     "realm1444": "Lithuania",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "astrakhan",
@@ -2975,16 +4279,24 @@
     "capital": false,
     "realm1444": "Great Horde",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tambov",
     "x": 6176,
     "y": 1722,
     "capital": false,
-    "realm1444": "Ryazan",
+    "realm1444": "Great Horde",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bangazi",
@@ -2992,8 +4304,12 @@
     "y": 3830,
     "capital": false,
     "realm1444": "Mamluks",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "voluine",
@@ -3001,8 +4317,12 @@
     "y": 1832,
     "capital": false,
     "realm1444": "Lithuania",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "podole",
@@ -3010,8 +4330,12 @@
     "y": 2134,
     "capital": false,
     "realm1444": "Poland",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "halab",
@@ -3019,8 +4343,12 @@
     "y": 3438,
     "capital": false,
     "realm1444": "Mamluks",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": true
+    "realm1618": "Ottomans",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "karaman",
@@ -3028,8 +4356,12 @@
     "y": 3462,
     "capital": true,
     "realm1444": "Karaman",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "dimashq",
@@ -3037,8 +4369,12 @@
     "y": 3688,
     "capital": false,
     "realm1444": "Mamluks",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tarabulus",
@@ -3046,8 +4382,12 @@
     "y": 3550,
     "capital": false,
     "realm1444": "Mamluks",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "saratov",
@@ -3056,7 +4396,11 @@
     "capital": true,
     "realm1444": "Great Horde",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "konigsberg",
@@ -3065,16 +4409,24 @@
     "capital": false,
     "realm1444": "Teutonic Order",
     "realm1618": "Brandenburg-Prussia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "osterode",
     "x": 4452,
     "y": 1439,
     "capital": false,
-    "realm1444": null,
+    "realm1444": "Teutonic Order",
     "realm1618": "Brandenburg-Prussia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "azov",
@@ -3082,8 +4434,12 @@
     "y": 2354,
     "capital": false,
     "realm1444": "Crimea",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "izmir",
@@ -3091,8 +4447,12 @@
     "y": 3330,
     "capital": false,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tabriz",
@@ -3100,8 +4460,12 @@
     "y": 3270,
     "capital": true,
     "realm1444": "Qara Qoyunlu",
-    "realm1618": "Unknown",
-    "large": true
+    "realm1618": "Persia",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "baghdad",
@@ -3109,8 +4473,12 @@
     "y": 3680,
     "capital": false,
     "realm1444": "Qara Qoyunlu",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "circassia",
@@ -3118,8 +4486,12 @@
     "y": 2677,
     "capital": true,
     "realm1444": "Circassia",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Circassia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "morea",
@@ -3127,8 +4499,12 @@
     "y": 3540,
     "capital": false,
     "realm1444": "Byzantium",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "naxos",
@@ -3136,8 +4512,12 @@
     "y": 3421,
     "capital": true,
     "realm1444": "Naxos",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Aceh",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "edisanas",
@@ -3145,8 +4525,12 @@
     "y": 2403,
     "capital": false,
     "realm1444": "Lithuania",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Zaporozhie",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "selanik",
@@ -3154,8 +4538,12 @@
     "y": 3100,
     "capital": false,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "beograd",
@@ -3163,8 +4551,12 @@
     "y": 2674,
     "capital": false,
     "realm1444": "Hungary",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "naugardukas",
@@ -3172,8 +4564,12 @@
     "y": 1643,
     "capital": false,
     "realm1444": "Lithuania",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "minskas",
@@ -3181,8 +4577,12 @@
     "y": 1562,
     "capital": false,
     "realm1444": "Lithuania",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "mush",
@@ -3190,8 +4590,12 @@
     "y": 3208,
     "capital": true,
     "realm1444": "Aq Qoyunlu",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Hormuz",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "urfa",
@@ -3199,8 +4603,12 @@
     "y": 3352,
     "capital": false,
     "realm1444": "Aq Qoyunlu",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "mosul",
@@ -3208,8 +4616,12 @@
     "y": 3375,
     "capital": false,
     "realm1444": "Qara Qoyunlu",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "jaffa",
@@ -3217,8 +4629,12 @@
     "y": 3806,
     "capital": false,
     "realm1444": "Mamluks",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "gazzah",
@@ -3226,8 +4642,12 @@
     "y": 3908,
     "capital": false,
     "realm1444": "Mamluks",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "fayyum",
@@ -3235,8 +4655,12 @@
     "y": 4009,
     "capital": false,
     "realm1444": "Mamluks",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "cyprus",
@@ -3244,8 +4668,12 @@
     "y": 3611,
     "capital": true,
     "realm1444": "Cyprus",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Cyprus",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "yanya",
@@ -3253,8 +4681,12 @@
     "y": 3279,
     "capital": false,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kirkuk",
@@ -3262,8 +4694,12 @@
     "y": 3493,
     "capital": false,
     "realm1444": "Qara Qoyunlu",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tikrit",
@@ -3271,8 +4707,12 @@
     "y": 3553,
     "capital": false,
     "realm1444": "Qara Qoyunlu",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "yerevan",
@@ -3280,8 +4720,12 @@
     "y": 3081,
     "capital": false,
     "realm1444": "Qara Qoyunlu",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Persia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "rhodes",
@@ -3289,8 +4733,12 @@
     "y": 3536,
     "capital": true,
     "realm1444": "Knights",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": true
   },
   {
     "province": "edirne",
@@ -3298,8 +4746,12 @@
     "y": 2995,
     "capital": true,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": true
+    "realm1618": "Ottomans",
+    "isLarge1444": true,
+    "isLarge1618": true,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ankara",
@@ -3307,17 +4759,25 @@
     "y": 3155,
     "capital": false,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kastamonu",
     "x": 5661,
     "y": 2941,
     "capital": true,
-    "realm1444": "Isfendiyar",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1444": "Candar",
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "konya",
@@ -3325,17 +4785,25 @@
     "y": 3300,
     "capital": false,
     "realm1444": "Karaman",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "adana",
     "x": 5761,
     "y": 3421,
     "capital": true,
-    "realm1444": "Ramazanids",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1444": "Ramazan",
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "abo",
@@ -3344,7 +4812,11 @@
     "capital": false,
     "realm1444": "Sweden",
     "realm1618": "Sweden",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "nyland",
@@ -3353,7 +4825,11 @@
     "capital": false,
     "realm1444": "Sweden",
     "realm1618": "Sweden",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "osterbotten",
@@ -3362,7 +4838,11 @@
     "capital": false,
     "realm1444": "Sweden",
     "realm1618": "Sweden",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kargopol",
@@ -3370,8 +4850,12 @@
     "y": 369,
     "capital": false,
     "realm1444": "Novgorod",
-    "realm1618": "Russia",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "olonets",
@@ -3380,7 +4864,11 @@
     "capital": false,
     "realm1444": "Novgorod",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "pskov",
@@ -3389,7 +4877,11 @@
     "capital": true,
     "realm1444": "Pskov",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "galich",
@@ -3397,8 +4889,12 @@
     "y": 1112,
     "capital": false,
     "realm1444": "Muscovy",
-    "realm1618": "Russia",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "sarai",
@@ -3407,7 +4903,11 @@
     "capital": false,
     "realm1444": "Great Horde",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "majar",
@@ -3415,17 +4915,25 @@
     "y": 2493,
     "capital": false,
     "realm1444": "Great Horde",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Nogai",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "terek",
     "x": 6540,
     "y": 2631,
     "capital": false,
-    "realm1444": "Circassia",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1444": "Great Horde",
+    "realm1618": "Gazikumukh",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "shirvan",
@@ -3433,8 +4941,12 @@
     "y": 2790,
     "capital": true,
     "realm1444": "Shirvan",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Persia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "guria",
@@ -3442,8 +4954,12 @@
     "y": 2894,
     "capital": false,
     "realm1444": "Imereti",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Imereti",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "imereti",
@@ -3451,17 +4967,25 @@
     "y": 2807,
     "capital": true,
     "realm1444": "Imereti",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Imereti",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kyzylyar",
     "x": 5889,
     "y": 2340,
     "capital": false,
-    "realm1444": "Nogai",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1444": "Crimea",
+    "realm1618": "Crimea",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "yedishkul",
@@ -3469,8 +4993,12 @@
     "y": 2392,
     "capital": false,
     "realm1444": "Crimea",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "crimea",
@@ -3478,8 +5006,12 @@
     "y": 2510,
     "capital": true,
     "realm1444": "Crimea",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Crimea",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "szabolcs",
@@ -3487,8 +5019,12 @@
     "y": 2279,
     "capital": false,
     "realm1444": "Hungary",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "torda",
@@ -3496,17 +5032,25 @@
     "y": 2411,
     "capital": false,
     "realm1444": "Hungary",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Transylvania",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "albania",
     "x": 4474,
     "y": 3070,
     "capital": true,
-    "realm1444": "Albania",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1444": "Frankfurt",
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kosovo",
@@ -3514,8 +5058,12 @@
     "y": 2927,
     "capital": false,
     "realm1444": "Serbia",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "smederevo",
@@ -3523,8 +5071,12 @@
     "y": 2704,
     "capital": true,
     "realm1444": "Serbia",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "sofya",
@@ -3532,8 +5084,12 @@
     "y": 2821,
     "capital": false,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "silistre",
@@ -3541,8 +5097,12 @@
     "y": 2749,
     "capital": false,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "tirgoviste",
@@ -3550,8 +5110,12 @@
     "y": 2648,
     "capital": true,
     "realm1444": "Wallachia",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Wallachia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "buzau",
@@ -3559,8 +5123,12 @@
     "y": 2576,
     "capital": false,
     "realm1444": "Wallachia",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Wallachia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "marienburg",
@@ -3568,8 +5136,12 @@
     "y": 1437,
     "capital": true,
     "realm1444": "Teutonic Order",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Brandenburg-Prussia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "bitlis",
@@ -3577,8 +5149,12 @@
     "y": 3251,
     "capital": true,
     "realm1444": "Bitlis",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "cernigovas",
@@ -3586,8 +5162,12 @@
     "y": 1837,
     "capital": false,
     "realm1444": "Lithuania",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "poltava",
@@ -3595,8 +5175,12 @@
     "y": 2066,
     "capital": false,
     "realm1444": "Lithuania",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "suceava",
@@ -3604,8 +5188,12 @@
     "y": 2351,
     "capital": true,
     "realm1444": "Moldavia",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Moldavia",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "rzhev",
@@ -3613,8 +5201,12 @@
     "y": 1228,
     "capital": false,
     "realm1444": "Muscovy",
-    "realm1618": "Russia",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "ryazan",
@@ -3623,7 +5215,11 @@
     "capital": true,
     "realm1444": "Ryazan",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "goldingen",
@@ -3631,8 +5227,12 @@
     "y": 1090,
     "capital": false,
     "realm1444": "Livonian Order",
-    "realm1618": "Unknown",
-    "large": false
+    "realm1618": "Kurland",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "livland",
@@ -3640,8 +5240,12 @@
     "y": 1031,
     "capital": true,
     "realm1444": "Livonian Order",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kaunas",
@@ -3649,8 +5253,12 @@
     "y": 1428,
     "capital": false,
     "realm1444": "Lithuania",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "zemaitija",
@@ -3658,8 +5266,12 @@
     "y": 1291,
     "capital": false,
     "realm1444": "Lithuania",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "lublin",
@@ -3667,8 +5279,12 @@
     "y": 1862,
     "capital": false,
     "realm1444": "Poland",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "Polish–Lithuanian Commonwealth",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "sandomierz",
@@ -3676,8 +5292,12 @@
     "y": 1930,
     "capital": false,
     "realm1444": "Poland",
-    "realm1618": "Polish-Lithuanian Commonwealth",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "szepes",
@@ -3686,7 +5306,11 @@
     "capital": false,
     "realm1444": "Hungary",
     "realm1618": "Austria",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kasimov",
@@ -3694,8 +5318,12 @@
     "y": 1521,
     "capital": false,
     "realm1444": "Muscovy",
-    "realm1618": "Russia",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "yaroslavl",
@@ -3704,7 +5332,11 @@
     "capital": true,
     "realm1444": "Yaroslavl",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "vologda",
@@ -3713,7 +5345,11 @@
     "capital": false,
     "realm1444": "Muscovy",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "beloozero",
@@ -3722,7 +5358,11 @@
     "capital": true,
     "realm1444": "Beloozero",
     "realm1618": "Russia",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "don",
@@ -3730,8 +5370,12 @@
     "y": 2151,
     "capital": false,
     "realm1444": "Great Horde",
-    "realm1618": "Russia",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "mentese",
@@ -3739,8 +5383,12 @@
     "y": 3448,
     "capital": false,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "teke",
@@ -3748,8 +5396,12 @@
     "y": 3422,
     "capital": false,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": true,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "kutahya",
@@ -3757,8 +5409,12 @@
     "y": 3238,
     "capital": false,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans I (Rumelia)",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "amasya",
@@ -3766,8 +5422,12 @@
     "y": 3043,
     "capital": false,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Hormuz",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "sivas",
@@ -3775,8 +5435,12 @@
     "y": 3144,
     "capital": false,
     "realm1444": "Ottomans",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "erzurum",
@@ -3784,16 +5448,24 @@
     "y": 3083,
     "capital": false,
     "realm1444": "Aq Qoyunlu",
-    "realm1618": "Ottomans II (Egypt)",
-    "large": false
+    "realm1618": "Ottomans",
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   },
   {
     "province": "zaporoze",
     "x": 5769,
     "y": 2274,
     "capital": true,
-    "realm1444": "Unknown",
+    "realm1444": "",
     "realm1618": "Zaporozhie",
-    "large": false
+    "isLarge1444": false,
+    "isLarge1618": false,
+    "hasPort": false,
+    "isGoldProvince": false,
+    "isIslandProvince": false
   }
 ]

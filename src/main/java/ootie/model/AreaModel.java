@@ -1,5 +1,6 @@
 package ootie.model;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
 import java.util.ArrayList;
 import java.util.List;
 import lombok.Data;
@@ -16,6 +17,11 @@ public class AreaModel implements ModelInterface, EmbeddableModel {
     private List<String> provinces = new ArrayList<>();
     private List<String> adjacentTradeNodes = new ArrayList<>();
     private String startingReligion1444;
+    private String startingReligion1618;
+
+    @JsonProperty("isElectoralArea")
+    private boolean electoralArea;
+
     private String type;
     private int[] religiousCenter;
     private int[] infantryPlacement;

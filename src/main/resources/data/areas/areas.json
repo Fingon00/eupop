@@ -19,7 +19,9 @@
             5063,
             3469
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "algiers",
@@ -47,7 +49,9 @@
             2766,
             3682
         ],
-        "startingReligion1444": "Muslim"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "andalucia",
@@ -80,7 +84,9 @@
             2051,
             3318
         ],
-        "startingReligion1444": "Diverse Faiths"
+        "startingReligion1444": "Diverse Faiths",
+        "startingReligion1618": "Counter-Reformed Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "aquitaine",
@@ -114,7 +120,9 @@
             2400,
             2606
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "aragon",
@@ -152,7 +160,9 @@
             2466,
             2846
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "astrakhan",
@@ -177,7 +187,9 @@
             6539,
             2318
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Diverse Faiths",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "austria",
@@ -208,7 +220,9 @@
             4000,
             2236
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "aydin",
@@ -237,7 +251,9 @@
             5286,
             3356
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "bavaria_&_swabia",
@@ -270,7 +286,9 @@
             3600,
             2077
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "bohemia",
@@ -298,7 +316,9 @@
             3956,
             1940
         ],
-        "startingReligion1444": "Diverse Faiths"
+        "startingReligion1444": "Diverse Faiths",
+        "startingReligion1618": "Diverse Faiths",
+        "isElectoralArea": true
     },
     {
         "id": "brandenburg",
@@ -326,7 +346,9 @@
             3876,
             1608
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": true
     },
     {
         "id": "brittany_&_normandy",
@@ -358,7 +380,9 @@
             2330,
             2054
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "burgundy",
@@ -393,7 +417,9 @@
             2970,
             2400
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "castile",
@@ -424,7 +450,9 @@
             1733,
             2766
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "caucasus",
@@ -449,7 +477,9 @@
             6629,
             2725
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "central_italy",
@@ -479,7 +509,9 @@
             3783,
             2800
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "central_russia",
@@ -508,7 +540,9 @@
             6057,
             1254
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "circassia",
@@ -537,7 +571,9 @@
             6211,
             2606
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "corsica_&_sardinia",
@@ -559,7 +595,9 @@
             3434,
             3211
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "crimea",
@@ -590,7 +628,9 @@
             5846,
             2168
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Diverse Faiths",
+        "isElectoralArea": false
     },
     {
         "id": "croatia_&_bosnia",
@@ -620,7 +660,9 @@
             4213,
             2571
         ],
-        "startingReligion1444": "Diverse Faiths"
+        "startingReligion1444": "Diverse Faiths",
+        "startingReligion1618": "Diverse Faiths",
+        "isElectoralArea": false
     },
     {
         "id": "cyprus",
@@ -640,7 +682,9 @@
             5558,
             3622
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "cyrenaica",
@@ -663,7 +707,9 @@
             4810,
             3839
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "dalmatia",
@@ -691,7 +737,9 @@
             4177,
             2815
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "east_anglia",
@@ -720,7 +768,9 @@
             2431,
             1519
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "eastern_ukraine",
@@ -745,7 +795,9 @@
             5704,
             1926
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "egypt",
@@ -770,7 +822,9 @@
             5357,
             3875
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "estonia_&_livonia",
@@ -799,7 +853,9 @@
             4744,
             993
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "finland",
@@ -822,7 +878,9 @@
             4783,
             671
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "flanders_&_wallonia",
@@ -855,7 +913,9 @@
             2870,
             1789
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "gotaland_&_skane",
@@ -880,7 +940,9 @@
             3989,
             968
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "greece",
@@ -908,7 +970,9 @@
             4690,
             3316
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "hungarian_plain",
@@ -932,7 +996,9 @@
             4471,
             2323
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "iraq",
@@ -955,7 +1021,9 @@
             6493,
             3588
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "ireland",
@@ -983,7 +1051,9 @@
             1590,
             1402
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "jutland",
@@ -1009,7 +1079,9 @@
             3405,
             1050
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "karaman",
@@ -1041,7 +1113,9 @@
             5673,
             3280
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "karelia",
@@ -1069,7 +1143,9 @@
             5448,
             500
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "kazan",
@@ -1091,7 +1167,9 @@
             6591,
             1421
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "kurdistan",
@@ -1122,7 +1200,9 @@
             6233,
             3263
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "languedoc",
@@ -1157,7 +1237,9 @@
             2631,
             2760
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Diverse Faiths",
+        "isElectoralArea": false
     },
     {
         "id": "leon",
@@ -1190,7 +1272,9 @@
             1733,
             2766
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "lithuania",
@@ -1216,7 +1300,9 @@
             4938,
             1397
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "loire",
@@ -1247,7 +1333,9 @@
             2732,
             2496
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "lombardy",
@@ -1284,7 +1372,9 @@
             3358,
             2605
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "lower_saxony",
@@ -1318,7 +1408,9 @@
             3482,
             1521
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "macaronesia",
@@ -1339,7 +1431,9 @@
             1309,
             3908
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "macedonia_&_thrace",
@@ -1367,7 +1461,9 @@
             4808,
             2960
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "mazovia_&_malopolska",
@@ -1396,7 +1492,9 @@
             4544,
             1845
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "moldavia",
@@ -1425,7 +1523,9 @@
             5350,
             2396
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "moscow_&_ryazan",
@@ -1453,7 +1553,9 @@
             5922,
             1484
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "naples",
@@ -1477,7 +1579,9 @@
             4109,
             3200
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "netherlands",
@@ -1509,7 +1613,9 @@
             3119,
             1448
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "norrland",
@@ -1534,7 +1640,9 @@
             4194,
             247
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "north_sahara",
@@ -1556,7 +1664,9 @@
             3227,
             3884
         ],
-        "startingReligion1444": "Muslim"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "northern_anatolia",
@@ -1584,7 +1694,9 @@
             5369,
             3057
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "northern_morocco",
@@ -1611,7 +1723,9 @@
             1935,
             3781
         ],
-        "startingReligion1444": "Muslim"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "northumbria",
@@ -1641,7 +1755,9 @@
             2176,
             1218
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "novgorod",
@@ -1667,7 +1783,9 @@
             5312,
             1000
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "ostlandet",
@@ -1695,7 +1813,9 @@
             3629,
             525
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "ostrobothnia",
@@ -1719,7 +1839,9 @@
             4985,
             250
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "palestine",
@@ -1743,7 +1865,9 @@
             5698,
             3866
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "perm",
@@ -1769,7 +1893,9 @@
             6411,
             1056
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "pomerania",
@@ -1798,7 +1924,9 @@
             4063,
             1373
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "pomorye",
@@ -1822,7 +1950,9 @@
             5461,
             324
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "portugal",
@@ -1850,7 +1980,9 @@
             1618,
             3209
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "prussia",
@@ -1880,7 +2012,9 @@
             4425,
             1431
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "red_ruthenia",
@@ -1911,7 +2045,9 @@
             4965,
             1962
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "rhineland",
@@ -1946,7 +2082,9 @@
             3212,
             2076
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": true
     },
     {
         "id": "royal_hungary",
@@ -1980,7 +2118,9 @@
             4559,
             2105
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "rum",
@@ -2012,7 +2152,9 @@
             5945,
             3068
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Diverse Faiths",
+        "startingReligion1618": "Diverse Faiths",
+        "isElectoralArea": false
     },
     {
         "id": "saratov",
@@ -2039,7 +2181,9 @@
             6376,
             1741
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "saxony",
@@ -2067,7 +2211,9 @@
             3769,
             1782
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": true
     },
     {
         "id": "scotland",
@@ -2096,7 +2242,9 @@
             1966,
             879
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "seine",
@@ -2128,7 +2276,9 @@
             2757,
             2043
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "serbia_&_albania",
@@ -2163,7 +2313,9 @@
             4513,
             2801
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Diverse Faiths",
+        "isElectoralArea": false
     },
     {
         "id": "sicily",
@@ -2185,7 +2337,9 @@
             3852,
             3511
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "sjaelland_&_fyn",
@@ -2205,7 +2359,9 @@
             3719,
             1201
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "southern_morocco",
@@ -2228,7 +2384,9 @@
             2035,
             3996
         ],
-        "startingReligion1444": "Muslim"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "svealand",
@@ -2256,7 +2414,9 @@
             4201,
             735
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "switzerland",
@@ -2288,7 +2448,9 @@
             3339,
             2366
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "syria",
@@ -2315,7 +2477,9 @@
             5907,
             3605
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": true
     },
     {
         "id": "tirol",
@@ -2347,7 +2511,9 @@
             3672,
             2333
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "transcaucasia",
@@ -2378,7 +2544,9 @@
             6547,
             3075
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Diverse Faiths",
+        "startingReligion1618": "Diverse Faiths",
+        "isElectoralArea": false
     },
     {
         "id": "transylvania",
@@ -2410,7 +2578,9 @@
             4791,
             2322
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Diverse Faiths",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "tripolitania",
@@ -2433,7 +2603,9 @@
             3766,
             3974
         ],
-        "startingReligion1444": "Muslim"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "trondelag",
@@ -2462,7 +2634,9 @@
             3780,
             158
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "tunisia",
@@ -2487,7 +2661,9 @@
             3434,
             3688
         ],
-        "startingReligion1444": "Muslim"
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Muslim",
+        "isElectoralArea": false
     },
     {
         "id": "venetia",
@@ -2521,7 +2697,9 @@
             3917,
             2467
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "vestlandet",
@@ -2547,7 +2725,9 @@
             3370,
             444
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "vologda",
@@ -2572,7 +2752,9 @@
             5852,
             841
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "wales_&_wessex",
@@ -2598,7 +2780,9 @@
             2193,
             1642
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "isElectoralArea": false
     },
     {
         "id": "wallachia_&_bulgaria",
@@ -2627,7 +2811,9 @@
             5023,
             2783
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "western_ukraine",
@@ -2652,7 +2838,9 @@
             5308,
             2126
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "westphalia",
@@ -2684,7 +2872,9 @@
             3261,
             1770
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Diverse Faiths",
+        "isElectoralArea": true
     },
     {
         "id": "white_ruthenia",
@@ -2712,7 +2902,9 @@
             5335,
             1487
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "isElectoralArea": false
     },
     {
         "id": "wielkopolska",
@@ -2741,7 +2933,9 @@
             4256,
             1810
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "isElectoralArea": false
     },
     {
         "id": "TIMBUKTU",
@@ -2758,7 +2952,9 @@
             571,
             1550
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "BENIN",
@@ -2775,7 +2971,9 @@
             686,
             1731
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "SONGHAI",
@@ -2793,7 +2991,9 @@
             671,
             1607
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "ETHIOPIA",
@@ -2811,7 +3011,9 @@
             1017,
             1679
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "ADAL",
@@ -2828,7 +3030,9 @@
             1100,
             1670
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "GOLDCOAST",
@@ -2845,7 +3049,9 @@
             585,
             1724
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "MALI",
@@ -2862,7 +3068,9 @@
             495,
             1668
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "MUTAPA",
@@ -2879,7 +3087,9 @@
             946,
             2000
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "KILWA",
@@ -2898,7 +3108,9 @@
             1030,
             1917
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "KATSINA",
@@ -2916,7 +3128,9 @@
             759,
             1664
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "KONGO",
@@ -2931,7 +3145,9 @@
             772,
             1851
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "AJUURAAN",
@@ -2948,7 +3164,9 @@
             1090,
             1771
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "UPPEREGYPT",
@@ -2963,7 +3181,9 @@
             954,
             1541
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "ANGOLA",
@@ -2978,7 +3198,9 @@
             774,
             1982
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "MADAGASCAR",
@@ -2995,7 +3217,9 @@
             1111,
             1999
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "CENTRALAFRICA",
@@ -3012,7 +3236,9 @@
             933,
             1821
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "NATAL",
@@ -3029,7 +3255,9 @@
             929,
             2118
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "CAPEOFGOODHOPE",
@@ -3046,7 +3274,9 @@
             837,
             2156
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "PERNAMBUCO",
@@ -3061,7 +3291,9 @@
             1117,
             855
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "BAHIA",
@@ -3076,7 +3308,9 @@
             1120,
             962
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "RIODEJANEIRO",
@@ -3091,7 +3325,9 @@
             1077,
             1074
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "AMAZONAS",
@@ -3109,7 +3345,9 @@
             916,
             885
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "MEXICO",
@@ -3124,7 +3362,9 @@
             582,
             657
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "CENTRALAMERICA",
@@ -3139,7 +3379,9 @@
             693,
             684
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "NEWGRANADA",
@@ -3154,7 +3396,9 @@
             837,
             753
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "GUYANA",
@@ -3169,7 +3413,9 @@
             946,
             773
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "MISSISSIPPI",
@@ -3186,7 +3432,9 @@
             633,
             528
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "VIRGINIA",
@@ -3204,7 +3452,9 @@
             772,
             456
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "FLORIDA",
@@ -3222,7 +3472,9 @@
             729,
             563
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "ANTILLES",
@@ -3239,7 +3491,9 @@
             811,
             638
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "HUDSONBAY",
@@ -3254,7 +3508,9 @@
             669,
             276
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "CANADA",
@@ -3271,7 +3527,9 @@
             786,
             331
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "GREATLAKES",
@@ -3288,7 +3546,9 @@
             685,
             404
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "NEWENGLAND",
@@ -3306,7 +3566,9 @@
             867,
             416
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "CUZCO",
@@ -3325,7 +3587,9 @@
             821,
             961
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "CHARCAS",
@@ -3342,7 +3606,9 @@
             894,
             1027
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "MINASGERAIS",
@@ -3359,7 +3625,9 @@
             1006,
             967
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "LAPLATA",
@@ -3374,7 +3642,9 @@
             937,
             1159
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "GREATPLAINS",
@@ -3389,7 +3659,9 @@
             566,
             413
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "CALIFORNIA",
@@ -3404,7 +3676,9 @@
             484,
             536
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "CHILE",
@@ -3419,7 +3693,9 @@
             830,
             1171
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "QUITO",
@@ -3436,7 +3712,9 @@
             761,
             862
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "HEJAZ",
@@ -3453,7 +3731,9 @@
             474,
             2659
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "YEMEN",
@@ -3468,7 +3748,9 @@
             522,
             2762
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "COROMANDEL",
@@ -3485,7 +3767,9 @@
             989,
             2831
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "BENGAL",
@@ -3502,7 +3786,9 @@
             1119,
             2637
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "GUJARAT",
@@ -3517,7 +3803,9 @@
             875,
             2630
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "DOAB",
@@ -3535,7 +3823,9 @@
             1035,
             2571
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "DELHI",
@@ -3552,7 +3842,9 @@
             951,
             2505
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "DECCAN",
@@ -3569,7 +3861,9 @@
             982,
             2707
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "SAMARKAND",
@@ -3587,7 +3881,9 @@
             767,
             2384
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "ISFAHAN",
@@ -3605,7 +3901,9 @@
             596,
             2449
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "GOA",
@@ -3623,7 +3921,9 @@
             914,
             2749
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "FARS",
@@ -3641,7 +3941,9 @@
             645,
             2568
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "BALKH",
@@ -3658,7 +3960,9 @@
             816,
             2479
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "HERAT",
@@ -3676,7 +3980,9 @@
             712,
             2488
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "BALUCHISTAN",
@@ -3694,7 +4000,9 @@
             769,
             2587
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "BASRA",
@@ -3711,7 +4019,9 @@
             525,
             2504
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "NAJD",
@@ -3728,7 +4038,9 @@
             534,
             2614
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "KHIVA",
@@ -3746,7 +4058,9 @@
             671,
             2372
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "HORMUZ",
@@ -3764,7 +4078,9 @@
             677,
             2666
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "CANTON",
@@ -3779,7 +4095,9 @@
             639,
             3229
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "XIAN",
@@ -3796,7 +4114,9 @@
             618,
             3086
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "KYUSHU",
@@ -3814,7 +4134,9 @@
             930,
             3131
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "HANGZHOU",
@@ -3829,7 +4151,9 @@
             745,
             3175
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "MALACCA",
@@ -3846,7 +4170,9 @@
             590,
             3493
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "SIAM",
@@ -3863,7 +4189,9 @@
             568,
             3358
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "BURMA",
@@ -3880,7 +4208,9 @@
             481,
             3286
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "SOUTHSUMATRA",
@@ -3897,7 +4227,9 @@
             574,
             3603
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "MOLUCCAS",
@@ -3912,7 +4244,9 @@
             832,
             3544
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "JAVA",
@@ -3927,7 +4261,9 @@
             675,
             3628
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "PAPUA",
@@ -3942,7 +4278,9 @@
             1057,
             3603
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "CHENGDU",
@@ -3959,7 +4297,9 @@
             533,
             3172
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "PHILIPPINES",
@@ -3974,7 +4314,9 @@
             816,
             3348
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "BRUNEI",
@@ -3989,7 +4331,9 @@
             707,
             3482
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "BEIJING",
@@ -4004,7 +4348,9 @@
             723,
             3024
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "HONSHU",
@@ -4021,7 +4367,9 @@
             1013,
             3059
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "KOREA",
@@ -4038,7 +4386,9 @@
             856,
             3065
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "ACEH",
@@ -4056,7 +4406,9 @@
             509,
             3514
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "TIMOR",
@@ -4071,7 +4423,9 @@
             823,
             3657
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "VOGELKOP",
@@ -4086,7 +4440,9 @@
             940,
             3559
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "EASTERNAUSTRALIA",
@@ -4103,7 +4459,9 @@
             1136,
             3857
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "SOUTHERNAUSTRALIA",
@@ -4120,7 +4478,9 @@
             1049,
             3948
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "WESTERNAUSTRALIA",
@@ -4135,7 +4495,9 @@
             786,
             3905
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "WESTSIBERIA",
@@ -4155,7 +4517,9 @@
             6074,
             270
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "TYUMEN",
@@ -4177,7 +4541,9 @@
             5965,
             408
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "VOLGA",
@@ -4198,7 +4564,9 @@
             5783,
             423
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "NOGAI",
@@ -4219,7 +4587,9 @@
             5797,
             567
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "URAL",
@@ -4239,7 +4609,9 @@
             5869,
             278
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "EASTSIBERIA",
@@ -4260,7 +4632,9 @@
             6302,
             375
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "OKHOTSK",
@@ -4279,7 +4653,9 @@
             6505,
             396
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "OIRAT",
@@ -4303,7 +4679,9 @@
             6149,
             512
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "MONGOLIA",
@@ -4324,7 +4702,9 @@
             6301,
             578
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "MANCHU",
@@ -4346,7 +4726,9 @@
             6408,
             589
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "FURDAN",
@@ -4365,7 +4747,9 @@
             6502,
             594
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "CHAGATAI",
@@ -4385,7 +4769,9 @@
             6054,
             596
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "YARKAND",
@@ -4405,7 +4791,9 @@
             6054,
             596
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     },
     {
         "id": "KAZAKHSTAN",
@@ -4426,6 +4814,8 @@
             5921,
             563
         ],
-        "startingReligion1444": "Catholic"
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "isElectoralArea": false
     }
 ]

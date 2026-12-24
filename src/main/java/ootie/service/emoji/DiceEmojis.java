@@ -78,7 +78,7 @@ public enum DiceEmojis implements OotieEmoji {
     public static String getArtilleryDieResult(int value) {
         return switch (value) {
             case 1, 2 -> "infantry";
-            case 3,4,6 -> "artillery";
+            case 3, 4, 6 -> "artillery";
             case 5 -> "infantry_hollow";
             default -> String.valueOf(value);
         };
@@ -87,7 +87,7 @@ public enum DiceEmojis implements OotieEmoji {
     public static String getCavalryDieResult(int value) {
         return switch (value) {
             case 1, 2 -> "infantry";
-            case 3,4,6 -> "cavalry";
+            case 3, 4, 6 -> "cavalry";
             case 5 -> "infantry_hollow";
             default -> String.valueOf(value);
         };

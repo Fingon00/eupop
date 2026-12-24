@@ -2,9 +2,6 @@ package ootie.service.action.administrative;
 
 import java.util.ArrayList;
 import java.util.List;
-
-import org.apache.commons.lang3.StringUtils;
-
 import net.dv8tion.jda.api.components.buttons.Button;
 import net.dv8tion.jda.api.events.interaction.component.ButtonInteractionEvent;
 import ootie.discord.buttons.Buttons;
@@ -17,6 +14,7 @@ import ootie.message.MessageHelper;
 import ootie.model.AreaModel;
 import ootie.model.RealmModel;
 import ootie.service.unrest.UnrestService;
+import org.apache.commons.lang3.StringUtils;
 
 public class ConvertAreaService {
 
@@ -26,7 +24,7 @@ public class ConvertAreaService {
         if (player.getIdeas().contains("ADM-Inquisition")) {
             bonus++;
         }
-        if (player.getDucats() + bonus< 3 || player.getAdminPower() + bonus < 2) {
+        if (player.getDucats() + bonus < 3 || player.getAdminPower() + bonus < 2) {
             MessageHelper.sendMessageToChannel(
                     player.getActionsChannel(),
                     "You do not have enough resources to do this action (need 2 admin power and 3 ducats).");
@@ -37,13 +35,14 @@ public class ConvertAreaService {
         for (String area : getAreasToConvert(player, game)) {
             buttons.add(Buttons.green("convertArea_" + area, StringUtils.upperCase(area)));
         }
-        player.setDucats(player.getDucats() - 3+bonus);
-        player.setAdminPower(player.getAdminPower() - 2 +bonus);
+        player.setDucats(player.getDucats() - 3 + bonus);
+        player.setAdminPower(player.getAdminPower() - 2 + bonus);
         MessageHelper.sendMessageToChannel(
                 player.getActionsChannel(),
-                player.getRepresentation() + " is converting an area using "+(2-bonus)+" administrative power ("
-                        + (player.getAdminPower() + (2-bonus)) + " -> " + player.getAdminPower() + ") and "+(3-bonus)+" ducats ("
-                        + (player.getDucats() + (3-bonus)) + " -> " + player.getDucats() + ").");
+                player.getRepresentation() + " is converting an area using " + (2 - bonus) + " administrative power ("
+                        + (player.getAdminPower() + (2 - bonus)) + " -> " + player.getAdminPower() + ") and "
+                        + (3 - bonus) + " ducats ("
+                        + (player.getDucats() + (3 - bonus)) + " -> " + player.getDucats() + ").");
         MessageHelper.sendMessageToChannel(
                 player.getActionsChannel(), "Use buttons to decide which area to convert.", buttons);
     }
