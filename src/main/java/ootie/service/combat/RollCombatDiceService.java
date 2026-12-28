@@ -134,8 +134,8 @@ public class RollCombatDiceService {
         hits = Math.min(
                 force.getInfantry(),
                 Collections.frequency(results, "infantry") + Collections.frequency(results, "infantry_hollow") * x);
-        hits = Math.min(force.getCavalry(), Collections.frequency(results, "cavalry"));
-        hits = Math.min(
+        hits += Math.min(force.getCavalry(), Collections.frequency(results, "cavalry"));
+        hits += Math.min(
                 force.getArtillery() + force.getHeavyShips() + force.getNonHeavyShips(),
                 Collections.frequency(results, "artillery"));
         hits += force.getHeavyShips();
@@ -166,9 +166,13 @@ public class RollCombatDiceService {
                 .map(roll -> DiceEmojis.getDieResult(diceType, roll))
                 .toList();
         String diceNoun = diceCount == 1 ? "die" : "dice";
+        String rep = "The NPR/Rebels";
+        if(player != null){
+            player.getRepresentation();
+        }
         MessageHelper.sendMessageToChannel(
                 event.getMessageChannel(),
-                player.getRepresentation() + " rolled " + diceCount + " " + diceType + " " + diceNoun + ":\n"
+                rep + " rolled " + diceCount + " " + diceType + " " + diceNoun + ":\n"
                         + String.join(" ", emojis));
         return results;
     }
