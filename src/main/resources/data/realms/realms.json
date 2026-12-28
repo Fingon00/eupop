@@ -1,5 +1,43 @@
 [
     {
+        "id": "England",
+        "capital": "london",
+        "provinces1444": [
+            "london",
+            "normandie",
+            "essex",
+            "york",
+            "wessex",
+            "caux",
+            "bordeaux",
+            "pale",
+            "lancashire",
+            "northumberland",
+            "shrewsbury",
+            "wales",
+            "oxford",
+            "maine"
+        ],
+        "provinces1618": [
+            "london",
+            "essex",
+            "york",
+            "wessex",
+            "pale",
+            "lancashire",
+            "northumberland",
+            "shrewsbury",
+            "ulaidh",
+            "mhumhain",
+            "wales",
+            "oxford"
+        ],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "taxIncome1444": 16,
+        "taxIncome1618": 15
+    },
+    {
         "id": "France",
         "capital": "paris",
         "provinces1444": [
@@ -41,71 +79,9 @@
             "anjou"
         ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": "Counter-Reformed",
+        "startingReligion1618": "Counter-Reformed Catholic",
         "taxIncome1444": 16,
         "taxIncome1618": 29
-    },
-    {
-        "id": "England",
-        "capital": "london",
-        "provinces1444": [
-            "london",
-            "normandie",
-            "essex",
-            "york",
-            "wessex",
-            "caux",
-            "bordeaux",
-            "pale",
-            "lancashire",
-            "northumberland",
-            "shrewsbury",
-            "wales",
-            "oxford",
-            "maine"
-        ],
-        "provinces1618": [
-            "london",
-            "essex",
-            "york",
-            "wessex",
-            "pale",
-            "lancashire",
-            "northumberland",
-            "shrewsbury",
-            "ulaidh",
-            "mhumhain",
-            "wales",
-            "oxford"
-        ],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": "Protestant",
-        "taxIncome1444": 16,
-        "taxIncome1618": 13
-    },
-    {
-        "id": "Ottomans",
-        "capital": "edirne",
-        "provinces1444": [
-            "hudavendigar",
-            "izmir",
-            "selanik",
-            "yanya",
-            "edirne",
-            "ankara",
-            "sofya",
-            "silistre",
-            "mentese",
-            "teke",
-            "kutahya",
-            "amasya",
-            "sivas"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Muslim",
-        "startingReligion1618": "Muslim",
-        "taxIncome1444": 15,
-        "taxIncome1618": 0
     },
     {
         "id": "Mamluks",
@@ -128,6 +104,95 @@
         "startingReligion1444": "Muslim",
         "startingReligion1618": null,
         "taxIncome1444": 15,
+        "taxIncome1618": 0
+    },
+    {
+        "id": "Ottomans",
+        "capital": "edirne",
+        "provinces1444": [
+            "hudavendigar",
+            "izmir",
+            "selanik",
+            "yanya",
+            "edirne",
+            "ankara",
+            "sofya",
+            "silistre",
+            "mentese",
+            "teke",
+            "kutahya",
+            "amasya",
+            "sivas"
+        ],
+        "provinces1618": [
+            "upperegypt",
+            "yemen",
+            "pest",
+            "bosnia",
+            "iskandariyya",
+            "qahirah",
+            "dumyat",
+            "constantinople",
+            "basarabia",
+            "trebizond",
+            "caffa",
+            "athina",
+            "al-quds",
+            "bangazi",
+            "halab",
+            "karaman",
+            "dimashq",
+            "tarabulus",
+            "azov",
+            "izmir",
+            "baghdad",
+            "morea",
+            "selanik",
+            "beograd",
+            "urfa",
+            "mosul",
+            "jaffa",
+            "gazzah",
+            "yanya",
+            "kirkuk",
+            "tikrit",
+            "rhodes",
+            "edirne",
+            "ankara",
+            "kastamonu",
+            "adana",
+            "szabolcs",
+            "albania",
+            "kosovo",
+            "sofya",
+            "silistre",
+            "mentese",
+            "teke",
+            "erzurum"
+        ],
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Muslim",
+        "taxIncome1444": 15,
+        "taxIncome1618": 49
+    },
+    {
+        "id": "Castile",
+        "capital": "madrid",
+        "provinces1444": [
+            "sevilla",
+            "salamanca",
+            "galicia",
+            "badajoz",
+            "madrid",
+            "cordoba",
+            "burgos",
+            "canarias",
+            "murcia"
+        ],
+        "provinces1618": [],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": null,
+        "taxIncome1444": 12,
         "taxIncome1618": 0
     },
     {
@@ -154,26 +219,6 @@
         "taxIncome1618": 0
     },
     {
-        "id": "Castile",
-        "capital": "madrid",
-        "provinces1444": [
-            "sevilla",
-            "salamanca",
-            "galicia",
-            "badajoz",
-            "madrid",
-            "cordoba",
-            "burgos",
-            "canarias",
-            "murcia"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 12,
-        "taxIncome1618": 0
-    },
-    {
         "id": "Ming",
         "capital": "beijing",
         "provinces1444": [
@@ -183,11 +228,90 @@
             "chengdu",
             "beijing"
         ],
+        "provinces1618": [
+            "canton",
+            "xian",
+            "hangzhou",
+            "chengdu",
+            "beijing"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "taxIncome1444": 10,
+        "taxIncome1618": 10
+    },
+    {
+        "id": "Muscovy",
+        "capital": "moskva",
+        "provinces1444": [
+            "nizhny_novgorod",
+            "viatka",
+            "moskva",
+            "suzdal",
+            "murom",
+            "vladimir",
+            "galich",
+            "rzhev",
+            "kasimov",
+            "vologda"
+        ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 10,
         "taxIncome1618": 0
+    },
+    {
+        "id": "Aragon",
+        "capital": "valencia",
+        "provinces1444": [
+            "valencia",
+            "barcelona",
+            "mesina",
+            "zaragoza",
+            "baleares",
+            "malta",
+            "palermo",
+            "sardenya"
+        ],
+        "provinces1618": [],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": null,
+        "taxIncome1444": 9,
+        "taxIncome1618": 0
+    },
+    {
+        "id": "Austria",
+        "capital": "wien",
+        "provinces1444": [
+            "wien",
+            "tirol",
+            "sundgau",
+            "karnten",
+            "lienz",
+            "steiermark",
+            "osterreich",
+            "krain"
+        ],
+        "provinces1618": [
+            "rijeka",
+            "wien",
+            "pozsony",
+            "tirol",
+            "sundgau",
+            "karnten",
+            "lienz",
+            "zagreb",
+            "steiermark",
+            "osterreich",
+            "krain",
+            "sopron",
+            "szepes"
+        ],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
+        "taxIncome1444": 9,
+        "taxIncome1618": 14
     },
     {
         "id": "Poland",
@@ -209,63 +333,90 @@
         "taxIncome1618": 0
     },
     {
-        "id": "Muscovy",
-        "capital": "moskva",
+        "id": "Hungary",
+        "capital": "pest",
         "provinces1444": [
-            "nizhny_novgorod",
-            "viatka",
-            "moskva",
-            "suzdal",
-            "murom",
-            "vladimir",
-            "galich",
-            "rzhev",
-            "kasimov",
-            "vologda"
+            "pozsony",
+            "pest",
+            "sopron",
+            "hunyad",
+            "beograd",
+            "szabolcs",
+            "torda",
+            "szepes"
         ],
         "provinces1618": [],
         "startingReligion1444": "Catholic",
         "startingReligion1618": null,
-        "taxIncome1444": 10,
+        "taxIncome1444": 8,
         "taxIncome1618": 0
     },
     {
-        "id": "austria",
-        "capital": "wien",
+        "id": "Venice",
+        "capital": "venezia",
         "provinces1444": [
-            "wien",
-            "tirol",
-            "sundgau",
-            "karnten",
-            "lienz",
-            "steiermark",
-            "osterreich",
-            "krain"
+            "venezia",
+            "brescia",
+            "zara",
+            "verona",
+            "treviso",
+            "creta"
+        ],
+        "provinces1618": [
+            "venezia",
+            "zara",
+            "verona",
+            "treviso",
+            "creta"
+        ],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
+        "taxIncome1444": 7,
+        "taxIncome1618": 6
+    },
+    {
+        "id": "Burgundy",
+        "capital": "bourgogne",
+        "provinces1444": [
+            "bourgogne",
+            "namur",
+            "artois",
+            "picardie",
+            "franche-comte",
+            "luxembourg"
         ],
         "provinces1618": [],
         "startingReligion1444": "Catholic",
         "startingReligion1618": null,
-        "taxIncome1444": 9,
+        "taxIncome1444": 7,
         "taxIncome1618": 0
     },
     {
-        "id": "Aragon",
-        "capital": "valencia",
+        "id": "Denmark",
+        "capital": "kobenhavn",
         "provinces1444": [
-            "valencia",
-            "barcelona",
-            "mesina",
-            "zaragoza",
-            "baleares",
-            "malta",
-            "palermo",
-            "sardenya"
+            "kobenhavn",
+            "lund",
+            "vestjylland",
+            "ostjylland",
+            "gotland"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "bergenhus",
+            "trondheim",
+            "kobenhavn",
+            "lund",
+            "slesvig",
+            "akershus",
+            "borgarsysla",
+            "vestjylland",
+            "ostjylland",
+            "gotland"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 9,
-        "taxIncome1618": 0
+        "startingReligion1618": "Protestant",
+        "taxIncome1444": 7,
+        "taxIncome1618": 12
     },
     {
         "id": "Sweden",
@@ -296,91 +447,56 @@
         "taxIncome1618": 10
     },
     {
-        "id": "Venice",
-        "capital": "venezia",
+        "id": "Novgorod",
+        "capital": "novgorod",
         "provinces1444": [
-            "venezia",
-            "brescia",
-            "zara",
-            "verona",
-            "treviso",
-            "creta"
-        ],
-        "provinces1618": [
-            "venezia",
-            "brescia",
-            "zara",
-            "verona",
-            "treviso",
-            "creta"
-        ],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": "Catholic",
-        "taxIncome1444": 7,
-        "taxIncome1618": 7
-    },
-    {
-        "id": "Burgundy",
-        "capital": "bourgogne",
-        "provinces1444": [
-            "bourgogne",
-            "franche-comte",
-            "luxembourg",
-            "namur",
-            "artois",
-            "picardie"
+            "novgorod",
+            "neva",
+            "ladoga",
+            "arkhangelsk",
+            "kargopol",
+            "olonets"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 7,
         "taxIncome1618": 0
     },
     {
-        "id": "Hungary",
-        "capital": "pest",
+        "id": "Great Horde",
+        "capital": "saratov",
         "provinces1444": [
-            "pozsony",
-            "pest",
-            "sopron",
-            "hunyad",
-            "szabolcs",
-            "torda",
-            "szepes",
-            "beograd"
+            "astrakhan",
+            "tambov",
+            "saratov",
+            "sarai",
+            "majar",
+            "terek",
+            "don"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Muslim",
         "startingReligion1618": null,
-        "taxIncome1444": 8,
+        "taxIncome1444": 7,
         "taxIncome1618": 0
     },
     {
-        "id": "Denmark",
-        "capital": "kobenhavn",
+        "id": "Qara Qoyunlu",
+        "capital": "tabriz",
         "provinces1444": [
-            "kobenhavn",
-            "lund",
-            "vestjylland",
-            "ostjylland",
-            "gotland"
+            "tabriz",
+            "baghdad",
+            "mosul",
+            "kirkuk",
+            "tikrit",
+            "yerevan"
         ],
-        "provinces1618": [
-            "bergenhus",
-            "trondheim",
-            "kobenhavn",
-            "lund",
-            "slesvig",
-            "akershus",
-            "borgarsysla",
-            "vestjylland",
-            "ostjylland",
-            "gotland"
-        ],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": "Catholic",
+        "provinces1618": [],
+        "startingReligion1444": "Diverse Faiths",
+        "startingReligion1618": null,
         "taxIncome1444": 7,
-        "taxIncome1618": 12
+        "taxIncome1618": 0
     },
     {
         "id": "Portugal",
@@ -394,8 +510,6 @@
         ],
         "provinces1618": [
             "goldcoast",
-            "kilwa",
-            "kongo",
             "angola",
             "pernambuco",
             "bahia",
@@ -413,24 +527,7 @@
         "startingReligion1444": "Catholic",
         "startingReligion1618": "Catholic",
         "taxIncome1444": 6,
-        "taxIncome1618": 18
-    },
-    {
-        "id": "Great Horde",
-        "capital": "saratov",
-        "provinces1444": [
-            "tambov",
-            "saratov",
-            "sarai",
-            "majar",
-            "don",
-            "astrakhan"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 6,
-        "taxIncome1618": 0
+        "taxIncome1618": 14
     },
     {
         "id": "Tunis",
@@ -443,11 +540,16 @@
             "bizerte",
             "sousse"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "tunis",
+            "qafsah",
+            "bizerte",
+            "sousse"
+        ],
         "startingReligion1444": "Muslim",
-        "startingReligion1618": null,
+        "startingReligion1618": "Muslim",
         "taxIncome1444": 6,
-        "taxIncome1618": 0
+        "taxIncome1618": 4
     },
     {
         "id": "Morocco",
@@ -460,45 +562,17 @@
             "fez",
             "tangiers"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "gharb",
+            "tafilalt",
+            "marrakech",
+            "sus",
+            "fez"
+        ],
         "startingReligion1444": "Muslim",
-        "startingReligion1618": null,
+        "startingReligion1618": "Muslim",
         "taxIncome1444": 6,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Novgorod",
-        "capital": "novgorod",
-        "provinces1444": [
-            "novgorod",
-            "neva",
-            "ladoga",
-            "arkhangelsk",
-            "kargopol",
-            "olonets"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 7,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Qara Qoyunlu",
-        "capital": "tabriz",
-        "provinces1444": [
-            "tabriz",
-            "baghdad",
-            "mosul",
-            "kirkuk",
-            "tikrit",
-            "yerevan"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 7,
-        "taxIncome1618": 0
+        "taxIncome1618": 5
     },
     {
         "id": "Inca",
@@ -510,9 +584,79 @@
             "quito"
         ],
         "provinces1618": [],
+        "startingReligion1444": "",
+        "startingReligion1618": null,
+        "taxIncome1444": 5,
+        "taxIncome1618": 0
+    },
+    {
+        "id": "Bohemia",
+        "capital": "praha",
+        "provinces1444": [
+            "praha",
+            "rudohori",
+            "olomouc",
+            "budejovice"
+        ],
+        "provinces1618": [
+            "praha",
+            "silesia",
+            "rudohori",
+            "olomouc",
+            "budejovice"
+        ],
+        "startingReligion1444": "Diverse Faiths",
+        "startingReligion1618": "Diverse Faiths",
+        "taxIncome1444": 5,
+        "taxIncome1618": 6
+    },
+    {
+        "id": "Teutonic Order",
+        "capital": "marienburg",
+        "provinces1444": [
+            "kulm",
+            "danzig",
+            "konigsberg",
+            "osterode",
+            "marienburg"
+        ],
+        "provinces1618": [],
         "startingReligion1444": "Catholic",
         "startingReligion1618": null,
         "taxIncome1444": 5,
+        "taxIncome1618": 0
+    },
+    {
+        "id": "Papal States",
+        "capital": "roma",
+        "provinces1444": [
+            "roma",
+            "avignon",
+            "ancona"
+        ],
+        "provinces1618": [
+            "ajuuraan",
+            "roma",
+            "avignon",
+            "ferrara",
+            "ancona"
+        ],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
+        "taxIncome1444": 4,
+        "taxIncome1618": 6
+    },
+    {
+        "id": "Delhi",
+        "capital": "delhi",
+        "provinces1444": [
+            "doab",
+            "delhi"
+        ],
+        "provinces1618": [],
+        "startingReligion1444": "",
+        "startingReligion1618": null,
+        "taxIncome1444": 4,
         "taxIncome1618": 0
     },
     {
@@ -523,19 +667,18 @@
             "kazakhstan"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 4,
         "taxIncome1618": 0
     },
     {
-        "id": "Teutonic Order",
-        "capital": "marienburg",
+        "id": "Genoa",
+        "capital": "genova",
         "provinces1444": [
-            "kulm",
-            "danzig",
-            "konigsberg",
-            "marienburg"
+            "genova",
+            "corsica",
+            "caffa"
         ],
         "provinces1618": [],
         "startingReligion1444": "Catholic",
@@ -544,17 +687,21 @@
         "taxIncome1618": 0
     },
     {
-        "id": "Delhi",
-        "capital": "delhi",
+        "id": "Savoy",
+        "capital": "Savoie",
         "provinces1444": [
-            "doab",
-            "delhi"
+            "Savoie",
+            "geneve",
+            "piemonte"
         ],
-        "provinces1618": [],
-        "startingReligion1444": null,
-        "startingReligion1618": null,
+        "provinces1618": [
+            "Savoie",
+            "piemonte"
+        ],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
         "taxIncome1444": 4,
-        "taxIncome1618": 0
+        "taxIncome1618": 4
     },
     {
         "id": "Milan",
@@ -571,35 +718,6 @@
         "taxIncome1618": 0
     },
     {
-        "id": "Bohemia",
-        "capital": "praha",
-        "provinces1444": [
-            "praha",
-            "rudohori",
-            "olomouc",
-            "budejovice"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Diverse Faiths",
-        "startingReligion1618": null,
-        "taxIncome1444": 5,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Brandenburg",
-        "capital": "berlin",
-        "provinces1444": [
-            "berlin",
-            "potsdam",
-            "altmark"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 3,
-        "taxIncome1618": 0
-    },
-    {
         "id": "Scotland",
         "capital": "lothian",
         "provinces1444": [
@@ -608,11 +726,15 @@
             "perth",
             "ayrshire"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "lothian",
+            "aberdeen",
+            "ayrshire"
+        ],
         "startingReligion1444": "Catholic",
         "startingReligion1618": "Protestant",
         "taxIncome1444": 4,
-        "taxIncome1618": 0
+        "taxIncome1618": 3
     },
     {
         "id": "Norway",
@@ -630,23 +752,36 @@
         "taxIncome1618": 0
     },
     {
-        "id": "Papal States",
-        "capital": "roma",
+        "id": "Naples",
+        "capital": "napoli",
         "provinces1444": [
-            "roma",
-            "avignon",
-            "ancona"
+            "napoli",
+            "bari",
+            "salerno"
+        ],
+        "provinces1618": [],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": null,
+        "taxIncome1444": 4,
+        "taxIncome1618": 0
+    },
+    {
+        "id": "Crimea",
+        "capital": "crimea",
+        "provinces1444": [
+            "azov",
+            "kyzylyar",
+            "yedishkul",
+            "crimea"
         ],
         "provinces1618": [
-            "roma",
-            "avignon",
-            "ferrara",
-            "ancona"
+            "kyzylyar",
+            "crimea"
         ],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": "Catholic",
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": "Diverse Faiths",
         "taxIncome1444": 4,
-        "taxIncome1618": 5
+        "taxIncome1618": 2
     },
     {
         "id": "Vijayanagar",
@@ -655,8 +790,23 @@
             "coromandel",
             "deccan"
         ],
+        "provinces1618": [
+            "coromandel"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": null,
+        "taxIncome1444": 3,
+        "taxIncome1618": 1
+    },
+    {
+        "id": "Transoxiana",
+        "capital": "samarkand",
+        "provinces1444": [
+            "samarkand",
+            "khiva"
+        ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 3,
         "taxIncome1618": 0
@@ -669,7 +819,7 @@
             "herat"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 3,
         "taxIncome1618": 0
@@ -681,76 +831,51 @@
             "kyushu",
             "honshu"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 3,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Nogai",
-        "capital": "nogai",
-        "provinces1444": [
-            "nogai",
-            "kyzylyar"
+        "provinces1618": [
+            "kyushu",
+            "honshu"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 3,
-        "taxIncome1618": 0
+        "taxIncome1618": 3
     },
     {
-        "id": "Chagatai",
-        "capital": "chagatai",
+        "id": "Kazan",
+        "capital": "kazan",
         "provinces1444": [
-            "chagatai",
-            "yarkand"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 3,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Genoa",
-        "capital": "genova",
-        "provinces1444": [
-            "genova",
-            "corsica",
-            "caffa"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 3,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Switzerland",
-        "capital": "bern",
-        "provinces1444": [
-            "geneve",
-            "bern",
-            "st-gallen"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 3,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Tlemcen",
-        "capital": "tlemcen",
-        "provinces1444": [
-            "tlemcen",
-            "oran",
-            "qusantinah"
+            "volga",
+            "kazan"
         ],
         "provinces1618": [],
         "startingReligion1444": "Muslim",
+        "startingReligion1618": null,
+        "taxIncome1444": 3,
+        "taxIncome1618": 0
+    },
+    {
+        "id": "Florence",
+        "capital": "firenze",
+        "provinces1444": [
+            "firenze",
+            "pisa"
+        ],
+        "provinces1618": [],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": null,
+        "taxIncome1444": 3,
+        "taxIncome1618": 0
+    },
+    {
+        "id": "Brandenburg",
+        "capital": "berlin",
+        "provinces1444": [
+            "berlin",
+            "potsdam",
+            "altmark"
+        ],
+        "provinces1618": [],
+        "startingReligion1444": "Catholic",
         "startingReligion1618": null,
         "taxIncome1444": 3,
         "taxIncome1618": 0
@@ -763,38 +888,15 @@
             "munchen",
             "landshut"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 3,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Naples",
-        "capital": "napoli",
-        "provinces1444": [
-            "napoli",
-            "bari",
-            "salerno"
+        "provinces1618": [
+            "regensburg",
+            "munchen",
+            "landshut"
         ],
-        "provinces1618": [],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Catholic",
         "taxIncome1444": 3,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Pomerania",
-        "capital": "stettin",
-        "provinces1444": [
-            "stettin",
-            "stralsund"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": null,
-        "startingReligion1618": null,
-        "taxIncome1444": 2,
-        "taxIncome1618": 0
+        "taxIncome1618": 3
     },
     {
         "id": "Saxony",
@@ -804,11 +906,15 @@
             "wittenberg",
             "leipzig"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "dresden",
+            "wittenberg",
+            "leipzig"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 3,
-        "taxIncome1618": 0
+        "taxIncome1618": 3
     },
     {
         "id": "Provence",
@@ -831,7 +937,7 @@
             "morea"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 3,
         "taxIncome1618": 0
@@ -851,33 +957,6 @@
         "taxIncome1618": 0
     },
     {
-        "id": "Crimea",
-        "capital": "crimea",
-        "provinces1444": [
-            "azov",
-            "yedishkul",
-            "crimea"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 3,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Serbia",
-        "capital": "smederevo",
-        "provinces1444": [
-            "kosovo",
-            "smederevo"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 2,
-        "taxIncome1618": 0
-    },
-    {
         "id": "Aq Qoyunlu",
         "capital": "mush",
         "provinces1444": [
@@ -886,7 +965,7 @@
             "erzurum"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Muslim",
         "startingReligion1618": null,
         "taxIncome1444": 3,
         "taxIncome1618": 0
@@ -898,7 +977,7 @@
             "songhai"
         ],
         "provinces1618": [],
-        "startingReligion1444": null,
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 2,
         "taxIncome1618": 0
@@ -909,11 +988,13 @@
         "provinces1444": [
             "ethiopia"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "ethiopia"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 2,
-        "taxIncome1618": 0
+        "taxIncome1618": 2
     },
     {
         "id": "Mali",
@@ -922,7 +1003,7 @@
             "mali"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 2,
         "taxIncome1618": 0
@@ -933,11 +1014,13 @@
         "provinces1444": [
             "kongo"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "kongo"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 2,
-        "taxIncome1618": 0
+        "taxIncome1618": 2
     },
     {
         "id": "Central Africa",
@@ -945,11 +1028,13 @@
         "provinces1444": [
             "centralafrica"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "centralafrica"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 2,
-        "taxIncome1618": 0
+        "taxIncome1618": 2
     },
     {
         "id": "Aztec",
@@ -958,7 +1043,7 @@
             "mexico"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 2,
         "taxIncome1618": 0
@@ -970,7 +1055,7 @@
             "centralamerica"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 2,
         "taxIncome1618": 0
@@ -982,7 +1067,19 @@
             "bengal"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
+        "startingReligion1618": null,
+        "taxIncome1444": 2,
+        "taxIncome1618": 0
+    },
+    {
+        "id": "Gujarat",
+        "capital": "gujarat",
+        "provinces1444": [
+            "gujarat"
+        ],
+        "provinces1618": [],
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 2,
         "taxIncome1618": 0
@@ -994,7 +1091,7 @@
             "isfahan"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 2,
         "taxIncome1618": 0
@@ -1008,10 +1105,24 @@
         "provinces1618": [
             "siam"
         ],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": "Catholic",
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 2,
         "taxIncome1618": 2
+    },
+    {
+        "id": "Nogai",
+        "capital": "nogai",
+        "provinces1444": [
+            "nogai"
+        ],
+        "provinces1618": [
+            "majar"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": null,
+        "taxIncome1444": 2,
+        "taxIncome1618": 1
     },
     {
         "id": "Oirat",
@@ -1020,7 +1131,7 @@
             "oirat"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 2,
         "taxIncome1618": 0
@@ -1031,11 +1142,14 @@
         "provinces1444": [
             "mongolia"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "oirat",
+            "mongolia"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 2,
-        "taxIncome1618": 0
+        "taxIncome1618": 4
     },
     {
         "id": "Manchu",
@@ -1044,8 +1158,23 @@
             "manchu",
             "furdan"
         ],
+        "provinces1618": [
+            "manchu",
+            "furdan"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
+        "taxIncome1444": 2,
+        "taxIncome1618": 2
+    },
+    {
+        "id": "Chagatai",
+        "capital": "chagatai",
+        "provinces1444": [
+            "chagatai"
+        ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 2,
         "taxIncome1618": 0
@@ -1070,11 +1199,13 @@
             "antwerpen",
             "breda"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "brescia"
+        ],
         "startingReligion1444": "Catholic",
         "startingReligion1618": null,
         "taxIncome1444": 2,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Flanders",
@@ -1090,30 +1221,35 @@
         "taxIncome1618": 0
     },
     {
-        "id": "Florence",
-        "capital": "firenze",
+        "id": "Lorraine",
+        "capital": "lorraine",
         "provinces1444": [
-            "firenze",
-            "pisa"
+            "lorraine"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "lorraine"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 2,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
-        "id": "Savoy",
-        "capital": "savoie",
+        "id": "Switzerland",
+        "capital": "bern",
         "provinces1444": [
-            "savoie",
-            "piemonte"
+            "bern",
+            "st-gallen"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "geneve",
+            "bern",
+            "st-gallen"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 2,
-        "taxIncome1618": 0
+        "taxIncome1618": 3
     },
     {
         "id": "Croatia",
@@ -1124,6 +1260,46 @@
         ],
         "provinces1618": [],
         "startingReligion1444": "Diverse Faiths",
+        "startingReligion1618": null,
+        "taxIncome1444": 2,
+        "taxIncome1618": 0
+    },
+    {
+        "id": "Frankfurt",
+        "capital": "frankfurt",
+        "provinces1444": [
+            "frankfurt",
+            "albania"
+        ],
+        "provinces1618": [
+            "frankfurt"
+        ],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Diverse Faiths",
+        "taxIncome1444": 1,
+        "taxIncome1618": 1
+    },
+    {
+        "id": "Albania",
+        "capital": "albania",
+        "provinces1444": [
+            "albania"
+        ],
+        "provinces1618": [],
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Diverse Faiths",
+        "taxIncome1444": 1,
+        "taxIncome1618": 0
+    },
+    {
+        "id": "Tlemcen",
+        "capital": "tlemcen",
+        "provinces1444": [
+            "tlemcen",
+            "oran"
+        ],
+        "provinces1618": [],
+        "startingReligion1444": "Muslim",
         "startingReligion1618": null,
         "taxIncome1444": 2,
         "taxIncome1618": 0
@@ -1142,17 +1318,35 @@
         "taxIncome1618": 0
     },
     {
+        "id": "Pomerania",
+        "capital": "stettin",
+        "provinces1444": [
+            "stettin",
+            "stralsund"
+        ],
+        "provinces1618": [
+            "perth"
+        ],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": null,
+        "taxIncome1444": 2,
+        "taxIncome1618": 1
+    },
+    {
         "id": "Brunswick",
         "capital": "braunschweig",
         "provinces1444": [
             "braunschweig",
             "hannover"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "braunschweig",
+            "hannover"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 2,
-        "taxIncome1618": 0
+        "taxIncome1618": 2
     },
     {
         "id": "Holstein",
@@ -1161,11 +1355,13 @@
             "slesvig",
             "holstein"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "holstein"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 2,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Bosnia",
@@ -1200,23 +1396,13 @@
             "basarabia",
             "suceava"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 2,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Ryazan",
-        "capital": "ryazan",
-        "provinces1444": [
-            "ryazan"
+        "provinces1618": [
+            "suceava"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "taxIncome1444": 2,
+        "taxIncome1618": 1
     },
     {
         "id": "Karaman",
@@ -1226,20 +1412,7 @@
             "konya"
         ],
         "provinces1618": [],
-        "startingReligion1444": null,
-        "startingReligion1618": null,
-        "taxIncome1444": 2,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Circassia",
-        "capital": "circassia",
-        "provinces1444": [
-            "circassia",
-            "terek"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Muslim",
         "startingReligion1618": null,
         "taxIncome1444": 2,
         "taxIncome1618": 0
@@ -1251,8 +1424,24 @@
             "guria",
             "imereti"
         ],
+        "provinces1618": [
+            "guria",
+            "imereti"
+        ],
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "taxIncome1444": 2,
+        "taxIncome1618": 2
+    },
+    {
+        "id": "Serbia",
+        "capital": "smederevo",
+        "provinces1444": [
+            "kosovo",
+            "smederevo"
+        ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 2,
         "taxIncome1618": 0
@@ -1264,11 +1453,14 @@
             "tirgoviste",
             "buzau"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "tirgoviste",
+            "buzau"
+        ],
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
         "taxIncome1444": 2,
-        "taxIncome1618": 0
+        "taxIncome1618": 2
     },
     {
         "id": "Timbuktu",
@@ -1279,8 +1471,8 @@
         "provinces1618": [
             "timbuktu"
         ],
-        "startingReligion1444": null,
-        "startingReligion1618": null,
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 1,
         "taxIncome1618": 1
     },
@@ -1293,8 +1485,8 @@
         "provinces1618": [
             "benin"
         ],
-        "startingReligion1444": null,
-        "startingReligion1618": null,
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 1,
         "taxIncome1618": 1
     },
@@ -1305,7 +1497,7 @@
             "adal"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -1316,11 +1508,13 @@
         "provinces1444": [
             "mutapa"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "mutapa"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Kilwa",
@@ -1328,11 +1522,14 @@
         "provinces1444": [
             "kilwa"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "kilwa",
+            "hudavendigar"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 3
     },
     {
         "id": "Katsina",
@@ -1341,7 +1538,7 @@
             "katsina"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -1353,7 +1550,7 @@
             "ajuuraan"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -1364,11 +1561,13 @@
         "provinces1444": [
             "madagascar"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "madagascar"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Hejaz",
@@ -1376,11 +1575,13 @@
         "provinces1444": [
             "hejaz"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "hejaz"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Yemen",
@@ -1389,34 +1590,9 @@
             "yemen"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 1,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Gujarat",
-        "capital": "gujarat",
-        "provinces1444": [
-            "gujarat"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 1,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Transoxiana",
-        "capital": "samarkand",
-        "provinces1444": [
-            "samarkand",
-            "khiva"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 3,
         "taxIncome1618": 0
     },
     {
@@ -1425,11 +1601,13 @@
         "provinces1444": [
             "goa"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "deccan"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 2
     },
     {
         "id": "Fars",
@@ -1438,7 +1616,7 @@
             "fars"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -1449,11 +1627,13 @@
         "provinces1444": [
             "baluchistan"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "baluchistan"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Mushasha",
@@ -1462,7 +1642,7 @@
             "basra"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -1473,11 +1653,13 @@
         "provinces1444": [
             "najd"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "najd"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Hormuz",
@@ -1485,11 +1667,14 @@
         "provinces1444": [
             "hormuz"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "mush",
+            "amasya"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "Muslim",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 2
     },
     {
         "id": "Malacca",
@@ -1498,7 +1683,7 @@
             "malacca"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -1510,7 +1695,7 @@
             "burma"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -1522,7 +1707,7 @@
             "java"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -1533,11 +1718,13 @@
         "provinces1444": [
             "brunei"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "brunei"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Korea",
@@ -1545,11 +1732,13 @@
         "provinces1444": [
             "korea"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "provinces1618": [
+            "korea"
+        ],
+        "startingReligion1444": "",
+        "startingReligion1618": "",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Pasai",
@@ -1558,22 +1747,26 @@
             "aceh"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
     },
     {
-        "id": "Lorraine",
-        "capital": "lorraine",
+        "id": "Trier",
+        "capital": "trier",
         "provinces1444": [
-            "lorraine"
+            "trier"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "genova",
+            "trier",
+            "corsica"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Diverse Faiths",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 4
     },
     {
         "id": "Magdeburg",
@@ -1581,23 +1774,13 @@
         "provinces1444": [
             "magdeburg"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 1,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Frankfurt",
-        "capital": "frankfurt",
-        "provinces1444": [
-            "frankfurt"
+        "provinces1618": [
+            "magdeburg"
         ],
-        "provinces1618": [],
-        "startingReligion1444": null,
-        "startingReligion1618": null,
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Ulm",
@@ -1605,11 +1788,13 @@
         "provinces1444": [
             "ulm"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "ulm"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Catholic",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Silesia",
@@ -1624,16 +1809,18 @@
         "taxIncome1618": 0
     },
     {
-        "id": "Lubeck",
+        "id": "Lübeck",
         "capital": "lubeck",
         "provinces1444": [
             "lubeck"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "lubeck"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Hamburg",
@@ -1641,11 +1828,13 @@
         "provinces1444": [
             "hamburg"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "hamburg"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Ragusa",
@@ -1653,23 +1842,27 @@
         "provinces1444": [
             "ragusa"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "ragusa"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Catholic",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
-        "id": "Liege",
+        "id": "Liège",
         "capital": "liege",
         "provinces1444": [
             "liege"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "liege"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Catholic",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Siena",
@@ -1701,11 +1894,13 @@
         "provinces1444": [
             "laighin"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "laighin"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Catholic",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Bremen",
@@ -1713,11 +1908,13 @@
         "provinces1444": [
             "bremen"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "bremen"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Nuremberg",
@@ -1725,11 +1922,13 @@
         "provinces1444": [
             "nurnberg"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "nurnberg"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Mainz",
@@ -1737,11 +1936,13 @@
         "provinces1444": [
             "mainz"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "mainz"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Ferrara",
@@ -1761,23 +1962,27 @@
         "provinces1444": [
             "salzburg"
         ],
-        "provinces1618": [],
-        "startingReligion1444": null,
-        "startingReligion1618": null,
+        "provinces1618": [
+            "salzburg"
+        ],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Catholic",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
-        "id": "Palatinate",
+        "id": "The Palatinate",
         "capital": "pfalz",
         "provinces1444": [
             "pfalz"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "pfalz"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Tyrone",
@@ -1816,16 +2021,32 @@
         "taxIncome1618": 0
     },
     {
+        "id": "Knights",
+        "capital": "rhodes",
+        "provinces1444": [
+            "rhodes"
+        ],
+        "provinces1618": [
+            "malta"
+        ],
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": null,
+        "taxIncome1444": 1,
+        "taxIncome1618": 1
+    },
+    {
         "id": "Mantua",
         "capital": "mantova",
         "provinces1444": [
             "mantova"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "mantova"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Counter-Reformed Catholic",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Gelre",
@@ -1869,26 +2090,17 @@
         "provinces1444": [
             "koln"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 1,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Trier",
-        "capital": "trier",
-        "provinces1444": [
-            "trier"
+        "provinces1618": [
+            "koln",
+            "munster"
         ],
-        "provinces1618": [],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Diverse Faiths",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 2
     },
     {
-        "id": "Munster",
+        "id": "Münster",
         "capital": "munster",
         "provinces1444": [
             "munster"
@@ -1905,17 +2117,33 @@
         "provinces1444": [
             "augsburg"
         ],
-        "provinces1618": [],
+        "provinces1618": [
+            "augsburg"
+        ],
         "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1618": "Catholic",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
         "id": "Mecklenburg",
         "capital": "mecklenburg",
         "provinces1444": [
             "mecklenburg"
+        ],
+        "provinces1618": [
+            "mecklenburg"
+        ],
+        "startingReligion1444": "Catholic",
+        "startingReligion1618": "Protestant",
+        "taxIncome1444": 1,
+        "taxIncome1618": 1
+    },
+    {
+        "id": "Mazovia",
+        "capital": "warszawa",
+        "provinces1444": [
+            "warszawa"
         ],
         "provinces1618": [],
         "startingReligion1444": "Catholic",
@@ -1930,22 +2158,9 @@
             "trebizond"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Diverse Faiths",
         "startingReligion1618": null,
         "taxIncome1444": 1,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Kazan",
-        "capital": "kazan",
-        "provinces1444": [
-            "kazan",
-            "volga"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Muslim",
-        "startingReligion1618": null,
-        "taxIncome1444": 3,
         "taxIncome1618": 0
     },
     {
@@ -1955,7 +2170,7 @@
             "perm"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -1967,7 +2182,7 @@
             "tblisi"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Diverse Faiths",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -1979,7 +2194,7 @@
             "athina"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -1991,7 +2206,7 @@
             "tver"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -2003,7 +2218,7 @@
             "odoyev"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -2021,13 +2236,27 @@
         "taxIncome1618": 0
     },
     {
+        "id": "Circassia",
+        "capital": "circassia",
+        "provinces1444": [
+            "circassia"
+        ],
+        "provinces1618": [
+            "circassia"
+        ],
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
+        "taxIncome1444": 1,
+        "taxIncome1618": 1
+    },
+    {
         "id": "Naxos",
         "capital": "naxos",
         "provinces1444": [
             "naxos"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -2038,44 +2267,34 @@
         "provinces1444": [
             "cyprus"
         ],
-        "provinces1618": [],
-        "startingReligion1444": null,
-        "startingReligion1618": null,
-        "taxIncome1444": 1,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Knights",
-        "capital": "rhodes",
-        "provinces1444": [
-            "rhodes"
+        "provinces1618": [
+            "cyprus"
         ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
+        "startingReligion1444": "Orthodox",
+        "startingReligion1618": "Orthodox",
         "taxIncome1444": 1,
-        "taxIncome1618": 0
+        "taxIncome1618": 1
     },
     {
-        "id": "Isfendiyar",
+        "id": "Candar",
         "capital": "kastamonu",
         "provinces1444": [
             "kastamonu"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Muslim",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
     },
     {
-        "id": "Ramazanids",
+        "id": "Ramazan",
         "capital": "adana",
         "provinces1444": [
             "adana"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Muslim",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -2087,7 +2306,7 @@
             "pskov"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -2099,19 +2318,7 @@
             "shirvan"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
-        "startingReligion1618": null,
-        "taxIncome1444": 1,
-        "taxIncome1618": 0
-    },
-    {
-        "id": "Albania",
-        "capital": "albania",
-        "provinces1444": [
-            "albania"
-        ],
-        "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Muslim",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -2123,7 +2330,19 @@
             "bitlis"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Muslim",
+        "startingReligion1618": null,
+        "taxIncome1444": 1,
+        "taxIncome1618": 0
+    },
+    {
+        "id": "Ryazan",
+        "capital": "ryazan",
+        "provinces1444": [
+            "ryazan"
+        ],
+        "provinces1618": [],
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -2135,7 +2354,7 @@
             "yaroslavl"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
@@ -2147,62 +2366,62 @@
             "beloozero"
         ],
         "provinces1618": [],
-        "startingReligion1444": "Catholic",
+        "startingReligion1444": "Orthodox",
         "startingReligion1618": null,
         "taxIncome1444": 1,
         "taxIncome1618": 0
     },
     {
-        "id": "Ottomans II (Egypt)",
-        "capital": "qahirah",
+        "id": "Jenne",
+        "capital": "songhai",
         "provinces1444": [],
         "provinces1618": [
-            "upperegypt",
-            "hejaz",
-            "yemen",
-            "basra",
-            "tunis",
-            "tripoli",
-            "qafsah",
-            "mitidja",
-            "qusantinah",
-            "bizerte",
-            "sousse",
-            "iskandariyya",
-            "qahirah",
-            "dumyat",
-            "trebizond",
-            "al-quds",
-            "bangazi",
-            "halab",
-            "karaman",
-            "dimashq",
-            "tarabulus",
-            "baghdad",
-            "mush",
-            "urfa",
-            "mosul",
-            "jaffa",
-            "gazzah",
-            "fayyum",
-            "cyprus",
-            "kirkuk",
-            "tikrit",
-            "konya",
-            "adana",
-            "bitlis",
-            "amasya",
-            "sivas",
-            "erzurum"
+            "songhai"
         ],
         "startingReligion1444": null,
-        "startingReligion1618": "Catholic",
+        "startingReligion1618": "",
         "taxIncome1444": 0,
-        "taxIncome1618": 40
+        "taxIncome1618": 1
     },
     {
-        "id": "Spain I (Castile)",
-        "capital": "madrid",
+        "id": "Warsangali",
+        "capital": "adal",
+        "provinces1444": [],
+        "provinces1618": [
+            "adal"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": "",
+        "taxIncome1444": 0,
+        "taxIncome1618": 1
+    },
+    {
+        "id": "Fulo",
+        "capital": "mali",
+        "provinces1444": [],
+        "provinces1618": [
+            "mali"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": "",
+        "taxIncome1444": 0,
+        "taxIncome1618": 2
+    },
+    {
+        "id": "Kanem Bornu",
+        "capital": "katsina",
+        "provinces1444": [],
+        "provinces1618": [
+            "katsina"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": "",
+        "taxIncome1444": 0,
+        "taxIncome1618": 2
+    },
+    {
+        "id": "Spain",
+        "capital": "mexico",
         "provinces1444": [],
         "provinces1618": [
             "mexico",
@@ -2216,22 +2435,44 @@
             "chile",
             "quito",
             "philippines",
+            "antwerpen",
+            "brugge",
+            "valencia",
+            "milano",
+            "tlemcen",
             "sevilla",
+            "barcelona",
+            "mesina",
+            "napoli",
+            "namur",
+            "navarra",
             "salamanca",
             "galicia",
             "badajoz",
+            "bari",
             "madrid",
             "cordoba",
             "burgos",
+            "artois",
             "canarias",
+            "oran",
             "murcia",
+            "zaragoza",
+            "baleares",
+            "palermo",
+            "salerno",
+            "cremona",
+            "franche-comte",
+            "gent",
+            "luxembourg",
             "granada",
-            "gibraltar"
+            "gibraltar",
+            "sardenya"
         ],
         "startingReligion1444": null,
-        "startingReligion1618": "Catholic",
+        "startingReligion1618": "",
         "taxIncome1444": 0,
-        "taxIncome1618": 28
+        "taxIncome1618": 51
     },
     {
         "id": "Netherlands",
@@ -2248,9 +2489,128 @@
             "friesland"
         ],
         "startingReligion1444": null,
-        "startingReligion1618": "Catholic",
+        "startingReligion1618": "Protestant",
+        "taxIncome1444": 0,
+        "taxIncome1618": 9
+    },
+    {
+        "id": "Mughals",
+        "capital": "bengal",
+        "provinces1444": [],
+        "provinces1618": [
+            "bengal",
+            "gujarat",
+            "doab",
+            "delhi"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": "",
         "taxIncome1444": 0,
         "taxIncome1618": 8
+    },
+    {
+        "id": "Bukhara",
+        "capital": "samarkand",
+        "provinces1444": [],
+        "provinces1618": [
+            "samarkand",
+            "balkh"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": "",
+        "taxIncome1444": 0,
+        "taxIncome1618": 3
+    },
+    {
+        "id": "Persia",
+        "capital": "isfahan",
+        "provinces1444": [],
+        "provinces1618": [
+            "isfahan",
+            "fars",
+            "herat",
+            "tblisi",
+            "tabriz",
+            "yerevan",
+            "shirvan"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": "",
+        "taxIncome1444": 0,
+        "taxIncome1618": 10
+    },
+    {
+        "id": "Basra",
+        "capital": "basra",
+        "provinces1444": [],
+        "provinces1618": [
+            "basra"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": "",
+        "taxIncome1444": 0,
+        "taxIncome1618": 1
+    },
+    {
+        "id": "Khiva",
+        "capital": null,
+        "provinces1444": [],
+        "provinces1618": [
+            "khiva"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": null,
+        "taxIncome1444": 0,
+        "taxIncome1618": 1
+    },
+    {
+        "id": "Taungu",
+        "capital": "burma",
+        "provinces1444": [],
+        "provinces1618": [
+            "burma"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": "",
+        "taxIncome1444": 0,
+        "taxIncome1618": 2
+    },
+    {
+        "id": "Banten",
+        "capital": null,
+        "provinces1444": [],
+        "provinces1618": [
+            "southsumatra"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": null,
+        "taxIncome1444": 0,
+        "taxIncome1618": 1
+    },
+    {
+        "id": "Demak",
+        "capital": "java",
+        "provinces1444": [],
+        "provinces1618": [
+            "java"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": "",
+        "taxIncome1444": 0,
+        "taxIncome1618": 1
+    },
+    {
+        "id": "Aceh",
+        "capital": "aceh",
+        "provinces1444": [],
+        "provinces1618": [
+            "aceh",
+            "naxos"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": "",
+        "taxIncome1444": 0,
+        "taxIncome1618": 2
     },
     {
         "id": "Russia",
@@ -2277,83 +2637,45 @@
             "astrakhan",
             "tambov",
             "saratov",
-            "kargopol",
             "olonets",
             "pskov",
-            "galich",
             "sarai",
-            "rzhev",
             "ryazan",
-            "kasimov",
             "yaroslavl",
             "vologda",
-            "beloozero",
-            "don"
+            "beloozero"
         ],
         "startingReligion1444": null,
-        "startingReligion1618": "Catholic",
+        "startingReligion1618": "Orthodox",
         "taxIncome1444": 0,
-        "taxIncome1618": 34
+        "taxIncome1618": 31
     },
     {
-        "id": "Spain II (Aragon)",
-        "capital": "valencia",
+        "id": "Kazakhs",
+        "capital": "nogai",
         "provinces1444": [],
         "provinces1618": [
-            "antwerpen",
-            "brugge",
-            "valencia",
-            "milano",
-            "tlemcen",
-            "barcelona",
-            "mesina",
-            "napoli",
-            "namur",
-            "navarra",
-            "bari",
-            "artois",
-            "oran",
-            "zaragoza",
-            "baleares",
-            "palermo",
-            "salerno",
-            "cremona",
-            "franche-comte",
-            "gent",
-            "luxembourg",
-            "sardenya"
+            "nogai",
+            "kazakhstan"
         ],
         "startingReligion1444": null,
-        "startingReligion1618": "Catholic",
+        "startingReligion1618": "",
         "taxIncome1444": 0,
-        "taxIncome1618": 23
+        "taxIncome1618": 4
     },
     {
-        "id": "Austria",
-        "capital": "wien",
+        "id": "Tuscany",
+        "capital": "firenze",
         "provinces1444": [],
         "provinces1618": [
-            "rijeka",
-            "praha",
-            "wien",
-            "pozsony",
-            "silesia",
-            "tirol",
-            "rudohori",
-            "sundgau",
-            "zagreb",
-            "steiermark",
-            "osterreich",
-            "krain",
-            "sopron",
-            "olomouc",
-            "budejovice",
-            "szepes"
+            "firenze",
+            "siena",
+            "pisa"
         ],
         "startingReligion1444": null,
-        "startingReligion1618": "Catholic",
+        "startingReligion1618": "Counter-Reformed Catholic",
         "taxIncome1444": 0,
-        "taxIncome1618": 17
+        "taxIncome1618": 4
     },
     {
         "id": "Brandenburg-Prussia",
@@ -2366,54 +2688,17 @@
             "altmark",
             "neumark",
             "konigsberg",
-            "osterode"
+            "osterode",
+            "marienburg"
         ],
         "startingReligion1444": null,
-        "startingReligion1618": "Catholic",
+        "startingReligion1618": "Protestant",
         "taxIncome1444": 0,
-        "taxIncome1618": 7
+        "taxIncome1618": 8
     },
     {
-        "id": "Ottomans I (Rumelia)",
-        "capital": "constantinople",
-        "provinces1444": [],
-        "provinces1618": [
-            "pest",
-            "bosnia",
-            "constantinople",
-            "hudavendigar",
-            "basarabia",
-            "caffa",
-            "athina",
-            "azov",
-            "izmir",
-            "morea",
-            "naxos",
-            "selanik",
-            "beograd",
-            "yanya",
-            "rhodes",
-            "edirne",
-            "ankara",
-            "kastamonu",
-            "szabolcs",
-            "albania",
-            "kosovo",
-            "smederevo",
-            "sofya",
-            "silistre",
-            "mentese",
-            "teke",
-            "kutahya"
-        ],
-        "startingReligion1444": null,
-        "startingReligion1618": "Catholic",
-        "taxIncome1444": 0,
-        "taxIncome1618": 31
-    },
-    {
-        "id": "Polish-Lithuanian Commonwealth",
-        "capital": "warszawa",
+        "id": "Polish–Lithuanian Commonwealth",
+        "capital": "krakow",
         "provinces1444": [],
         "provinces1618": [
             "kulm",
@@ -2431,19 +2716,128 @@
             "polockas",
             "voluine",
             "podole",
-            "naugardukas",
             "minskas",
             "cernigovas",
             "poltava",
             "livland",
-            "kaunas",
             "zemaitija",
-            "lublin",
-            "sandomierz"
+            "lublin"
         ],
         "startingReligion1444": null,
         "startingReligion1618": "Catholic",
         "taxIncome1444": 0,
-        "taxIncome1618": 25
+        "taxIncome1618": 22
+    },
+    {
+        "id": "Stettin",
+        "capital": "stettin",
+        "provinces1444": [],
+        "provinces1618": [
+            "stettin",
+            "koslin"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": "Protestant",
+        "taxIncome1444": 0,
+        "taxIncome1618": 2
+    },
+    {
+        "id": "Tripoli",
+        "capital": null,
+        "provinces1444": [],
+        "provinces1618": [
+            "tripoli"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": null,
+        "taxIncome1444": 0,
+        "taxIncome1618": 1
+    },
+    {
+        "id": "Algiers",
+        "capital": null,
+        "provinces1444": [],
+        "provinces1618": [
+            "mitidja",
+            "qusantinah"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": null,
+        "taxIncome1444": 0,
+        "taxIncome1618": 2
+    },
+    {
+        "id": "Parma",
+        "capital": null,
+        "provinces1444": [],
+        "provinces1618": [
+            "parma"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": null,
+        "taxIncome1444": 0,
+        "taxIncome1618": 1
+    },
+    {
+        "id": "Wolgast",
+        "capital": null,
+        "provinces1444": [],
+        "provinces1618": [
+            "stralsund"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": null,
+        "taxIncome1444": 0,
+        "taxIncome1618": 1
+    },
+    {
+        "id": "Transylvania",
+        "capital": null,
+        "provinces1444": [],
+        "provinces1618": [
+            "hunyad",
+            "torda"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": null,
+        "taxIncome1444": 0,
+        "taxIncome1618": 2
+    },
+    {
+        "id": "Zaporozhie",
+        "capital": "zaporoze",
+        "provinces1444": [],
+        "provinces1618": [
+            "edisanas",
+            "zaporoze"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": "Diverse Faiths",
+        "taxIncome1444": 0,
+        "taxIncome1618": 2
+    },
+    {
+        "id": "Gazikumukh",
+        "capital": null,
+        "provinces1444": [],
+        "provinces1618": [
+            "terek"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": null,
+        "taxIncome1444": 0,
+        "taxIncome1618": 1
+    },
+    {
+        "id": "Kurland",
+        "capital": null,
+        "provinces1444": [],
+        "provinces1618": [
+            "goldingen"
+        ],
+        "startingReligion1444": null,
+        "startingReligion1618": null,
+        "taxIncome1444": 0,
+        "taxIncome1618": 1
     }
 ]
