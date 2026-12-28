@@ -167,13 +167,12 @@ public class RollCombatDiceService {
                 .toList();
         String diceNoun = diceCount == 1 ? "die" : "dice";
         String rep = "The NPR/Rebels";
-        if(player != null){
+        if (player != null) {
             player.getRepresentation();
         }
         MessageHelper.sendMessageToChannel(
                 event.getMessageChannel(),
-                rep + " rolled " + diceCount + " " + diceType + " " + diceNoun + ":\n"
-                        + String.join(" ", emojis));
+                rep + " rolled " + diceCount + " " + diceType + " " + diceNoun + ":\n" + String.join(" ", emojis));
         return results;
     }
 }
