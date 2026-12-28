@@ -75,8 +75,58 @@ public class Game extends GameProperties {
     }
 
     public String getMainDefender(String area) {
+        Player activePlayer = getActivePlayer();
+        if (activePlayer == null) {
+            return null;
+        }
 
-        return null; // TODO: Code to figure this out
+        for (Player player : getGamePlayers()) {
+            if (player == activePlayer
+                    || activePlayer.getAtWarWith().stream()
+                            .noneMatch(realm -> realm.equalsIgnoreCase(player.getRealm()))
+                    || !hasUnitsInArea(player, area)) {
+                continue;
+            }
+            return player.getRealm();
+        }
+        return null;
+    }
+
+    private boolean hasUnitsInArea(Player player, String area) {
+        if (Mapper.getAreas().containsKey(area)) {
+            if (player.getSingularInfantry().stream().anyMatch(infantry -> infantry.equalsIgnoreCase(area))) {
+                return true;
+            }
+            return armyHasUnitsAt(player.getArmy1(), area)
+                    || armyHasUnitsAt(player.getArmy2(), area)
+                    || armyHasUnitsAt(player.getArmy3(), area);
+        }
+
+        int[] lightShips = player.getLightShips().entrySet().stream()
+                .filter(entry -> entry.getKey().equalsIgnoreCase(area))
+                .map(Map.Entry::getValue)
+                .findFirst()
+                .orElse(null);
+        if (lightShips != null && lightShips.length > 0 && lightShips[0] > 0) {
+            return true;
+        }
+        Fleet fleet = player.getFleet();
+        return area.equalsIgnoreCase(fleet.getLocation())
+                && fleet.getGalleys() + fleet.getLightShips() + fleet.getHeavyShips() > 0;
+    }
+
+    private static boolean armyHasUnitsAt(Army army, String area) {
+        return area.equalsIgnoreCase(army.getLocation())
+                && army.getInfantry()
+                                + army.getAlliedInfantry()
+                                + army.getMercenaryInfantry()
+                                + army.getCavalry()
+                                + army.getAlliedCavalry()
+                                + army.getMercenaryCavalry()
+                                + army.getArtillery()
+                                + army.getAlliedArtillery()
+                                + army.getMercenaryArtillery()
+                        > 0;
     }
 
     public Game() {
