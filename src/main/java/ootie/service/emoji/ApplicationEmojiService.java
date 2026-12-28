@@ -280,11 +280,15 @@ public final class ApplicationEmojiService {
     }
 
     private static String fileName(File file) {
-        return file.getName()
+        String fileName = file.getName()
                 .replace(".png", "")
                 .replace(".jpg", "")
                 .replace(".gif", "")
                 .replace(".webp", "");
+        if (file.getParentFile() != null && "realms".equals(file.getParentFile().getName())) {
+            return RealmEmojis.fromImageName(fileName).name();
+        }
+        return fileName;
     }
 
     private static boolean isValidEmojiFile(File file) {

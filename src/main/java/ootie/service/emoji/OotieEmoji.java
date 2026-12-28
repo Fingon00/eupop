@@ -38,6 +38,7 @@ public interface OotieEmoji {
         Set<OotieEmoji> values = new HashSet<>();
         values.addAll(Arrays.asList(DiceEmojis.values()));
         values.addAll(Arrays.asList(MiscEmojis.values()));
+        values.addAll(Arrays.asList(RealmEmojis.values()));
         // And then everything else
 
         return values;
@@ -56,6 +57,7 @@ public interface OotieEmoji {
         return switch (category.toLowerCase()) {
             case "dice", "diceemojis" -> getEmojiFromName(DiceEmojis.class, name);
             case "misc", "miscemojis" -> getEmojiFromName(MiscEmojis.class, name);
+            case "realm", "realms", "realmemojis" -> getEmojiFromName(RealmEmojis.class, name);
             default -> null;
         };
     }

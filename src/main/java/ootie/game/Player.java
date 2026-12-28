@@ -23,6 +23,7 @@ import ootie.logging.LogOrigin;
 import ootie.message.MessageHelper;
 import ootie.model.AreaModel;
 import ootie.model.ProvinceModel;
+import ootie.service.emoji.RealmEmojis;
 import ootie.service.image.FileUploadService;
 import org.apache.commons.lang3.StringUtils;
 
@@ -426,14 +427,19 @@ public class Player extends PlayerProperties {
     }
 
     public String getRepresentation() {
-        if (isBot() && getRealm() != null) {
-            return getRealm() + "Bot";
+        String realm = getRealm();
+        String rep;
+        if (isBot() && realm != null) {
+            rep = realm + "Bot";
+        } else {
+            rep = getUserName();
+            if (realm != null) {
+                rep += " **" + realm + "**";
+            }
         }
-        String rep = getUserName();
-        if (getRealm() != null) {
-            rep += " **" + getRealm() + "**";
-        }
-        return rep;
+
+        RealmEmojis realmEmoji = RealmEmojis.findByRealmName(realm);
+        return realmEmoji == null ? rep : realmEmoji + " " + rep;
     }
 
     public String getPing() {
