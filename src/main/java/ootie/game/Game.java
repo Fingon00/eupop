@@ -10,9 +10,6 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-
-import org.apache.commons.lang3.StringUtils;
-
 import lombok.Getter;
 import lombok.Setter;
 import net.dv8tion.jda.api.entities.Guild;
@@ -25,6 +22,7 @@ import ootie.image.Mapper;
 import ootie.json.JsonMapperManager;
 import ootie.model.ActionCardModel;
 import ootie.model.ProvinceModel;
+import org.apache.commons.lang3.StringUtils;
 import tools.jackson.databind.json.JsonMapper;
 
 public class Game extends GameProperties {
@@ -76,9 +74,9 @@ public class Game extends GameProperties {
         return this;
     }
 
-    public String getMainDefender(String area){
+    public String getMainDefender(String area) {
 
-        return null; //TODO: Code to figure this out
+        return null; // TODO: Code to figure this out
     }
 
     public Game() {
