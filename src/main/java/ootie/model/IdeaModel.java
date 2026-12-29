@@ -23,6 +23,7 @@ public class IdeaModel implements ModelInterface, EmbeddableModel {
     private String instantEffect;
     private int age;
     private boolean governmentForm;
+    private boolean basicIdea;
     private ComponentSource source = ComponentSource.base;
 
     @Override

@@ -427,12 +427,19 @@ public class Player extends PlayerProperties {
     }
 
     public String getRepresentation() {
+        return getRepresentation(false);
+    }
+
+    public String getRepresentation(boolean ping) {
         String realm = getRealm();
         String rep;
         if (isBot() && realm != null) {
             rep = realm + "Bot";
         } else {
             rep = getUserName();
+            if (ping) {
+                rep = getPing();
+            }
             if (realm != null) {
                 rep += " **" + realm + "**";
             }

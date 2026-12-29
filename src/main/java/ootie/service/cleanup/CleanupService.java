@@ -2,20 +2,14 @@ package ootie.service.cleanup;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Locale;
-import java.util.concurrent.ThreadLocalRandom;
-
 import ootie.game.Army;
 import ootie.game.Game;
 import ootie.game.Player;
-import ootie.helpers.GameImageHelper;
 import ootie.image.Mapper;
 import ootie.message.MessageHelper;
-import ootie.model.MilestoneModel;
 import ootie.service.action.administrative.ColonizeService;
 import ootie.service.drawCardsPhase.DrawCardsPhaseService;
 import ootie.service.finalscoring.FinalScoringService;
-import ootie.service.image.FileUploadService;
 
 public class CleanupService {
 
@@ -55,22 +49,13 @@ public class CleanupService {
         // TODO: Force discard down to 5 ACs
 
         if (game.getEventDeckForCurrentAge().isEmpty()) {
-            endOfAgeRoutine(game);
+            EndofAgeRoutineService.endOfAgeRoutine(game);
         } else {
-            DrawCardsPhaseService.drawCardsPhase(game);
-        }
-    }
-
-    public static void endOfAgeRoutine(Game game) {
-        if (game.getEventDeck().isEmpty()) {
-            FinalScoringService.doFinalScoring(game);
-        } else {
-            game.setAge(game.getAge() + 1);
-            int eventsForAge = (game.getGamePlayers().size() + 1) * 4;
-            List<String> slice = game.getEventDeck()
-                    .subList(0, Math.min(eventsForAge, game.getEventDeck().size()));
-            game.getEventDeckForCurrentAge().addAll(slice);
-            slice.clear();
+            if (!hasAnyPlayerTriggeredEndgame(game)) {
+                DrawCardsPhaseService.drawCardsPhase(game);
+            } else {
+                FinalScoringService.doFinalScoring(game);
+            }
         }
     }
 
@@ -92,71 +77,6 @@ public class CleanupService {
             }
         }
         return false;
-    }
-
-    public static void refreshMilestones(Game game) {
-        int age = game.getAge();
-        String economicMilestone = getRandomMilestone(age, "economics", null);
-        String expansionMilestone = getRandomMilestone(age, "expansion", null);
-        String politicalMilestone = getRandomMilestone(age, "politics", null);
-        String warfareMilestone = getRandomMilestone(age, "warfare", null);
-
-        game.setEconomicMilestones(new ArrayList<>(List.of(economicMilestone)));
-        game.setExpansionMilestones(new ArrayList<>(List.of(expansionMilestone)));
-        game.setPoliticalMilestones(new ArrayList<>(List.of(politicalMilestone)));
-        game.setWarfareMilestones(new ArrayList<>(List.of(warfareMilestone)));
-        displayMilestones(game);
-    }
-
-    public static void refreshMilestoneForType(Game game, String type) {
-        if (type == null) {
-            throw new IllegalArgumentException("Milestone type cannot be null.");
-        }
-        String normalizedType = type.toLowerCase(Locale.ROOT);
-        switch (normalizedType) {
-            case "economic", "economics" ->
-                game.setEconomicMilestones(new ArrayList<>(
-                        List.of(getReplacementMilestone(game, "economics", game.getEconomicMilestones()))));
-            case "expansion" ->
-                game.setExpansionMilestones(new ArrayList<>(
-                        List.of(getReplacementMilestone(game, "expansion", game.getExpansionMilestones()))));
-            case "political", "politics" ->
-                game.setPoliticalMilestones(new ArrayList<>(
-                        List.of(getReplacementMilestone(game, "politics", game.getPoliticalMilestones()))));
-            case "warfare" ->
-                game.setWarfareMilestones(new ArrayList<>(
-                        List.of(getReplacementMilestone(game, "warfare", game.getWarfareMilestones()))));
-            default -> throw new IllegalArgumentException("Invalid milestone type: " + type);
-        }
-        displayMilestones(game);
-    }
-
-    private static String getReplacementMilestone(Game game, String type, List<String> currentMilestones) {
-        if (currentMilestones.size() != 1) {
-            throw new IllegalStateException("Expected exactly one current " + type + " milestone.");
-        }
-        return getRandomMilestone(game.getAge(), type, currentMilestones.getFirst());
-    }
-
-    static String getRandomMilestone(int age, String type, String excludedMilestone) {
-        List<String> candidates = Mapper.getMilestones().values().stream()
-                .filter(milestone -> milestone.getAge() == age)
-                .filter(milestone -> type.equalsIgnoreCase(milestone.getType()))
-                .map(MilestoneModel::getId)
-                .filter(milestone -> !milestone.equals(excludedMilestone))
-                .toList();
-        if (candidates.isEmpty()) {
-            throw new IllegalStateException("No " + type + " milestones available for age " + age + ".");
-        }
-        return candidates.get(ThreadLocalRandom.current().nextInt(candidates.size()));
-    }
-
-    private static void displayMilestones(Game game) {
-        MessageHelper.sendMessageWithFile(
-                game.getActionsChannel(),
-                FileUploadService.createFileUpload(GameImageHelper.getMilestonesImage(game), "milestones"),
-                "The milestones for Age " + game.getAge() + " have been updated.",
-                false);
     }
 
     public static void disbandAllyUnits(Player player) {

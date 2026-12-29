@@ -405,13 +405,13 @@ public class Game extends GameProperties {
     }
 
     public List<Player> getPlayersWhoResearchedIdea(String idea) {
-        List<Player> milestonePs = new ArrayList<>();
+        List<Player> ideaPs = new ArrayList<>();
         for (Player player : getGamePlayers()) {
             if (player.getIdeas().contains(idea)) {
-                milestonePs.add(player);
+                ideaPs.add(player);
             }
         }
-        return milestonePs;
+        return ideaPs;
     }
 
     public void convertArea(String area, String religion) {
