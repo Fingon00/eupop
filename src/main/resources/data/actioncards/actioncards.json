@@ -6,22 +6,34 @@
         "monarchPowerCost": 2,
         "ducatCost": 2,
         "uses": 3,
-        "text": "Enables these Actions:\n3 Increase Stability: Gain 1 [stability]. (*Adjust Action cost by current [stability].)\n1 Reforms: Draw 2 Action Cards, each of any type, and keep one of them.\n1 War Taxes: Gain 1 [military_power] and [ducats] equal to your Deployed [infantry]. Exhaust 2 uses."
+        "text": "Enables these Actions:\n3 Increase Stability: Gain 1 stability. (*Adjust Action cost by current stability.)\n1 Reforms: Draw 2 Action Cards, each of any type, and keep one of them.\n1 War Taxes: Gain 1 unrest and ducats equal to your Deployed manpower. Exhaust 2 uses."
     },
     {
         "id": "ADM-01-2",
         "name": "Central Authority",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Enables these Actions:\n3 Increase Stability: Gain 1 stability. (*Adjust Action cost by current stability.)\n1 Reforms: Draw 2 Action Cards, each of any type, and keep one of them.\n1 War Taxes: Gain 1 unrest and ducats equal to your Deployed manpower. Exhaust 2 uses.",
+        "monarchPowerCost": 2,
+        "ducatCost": 2,
+        "uses": 3
     },
     {
         "id": "ADM-01-3",
         "name": "Central Authority",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Enables these Actions:\n3 Increase Stability: Gain 1 stability. (*Adjust Action cost by current stability.)\n1 Reforms: Draw 2 Action Cards, each of any type, and keep one of them.\n1 War Taxes: Gain 1 unrest and ducats equal to your Deployed manpower. Exhaust 2 uses.",
+        "monarchPowerCost": 2,
+        "ducatCost": 2,
+        "uses": 3
     },
     {
         "id": "ADM-01-4",
         "name": "Central Authority",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Enables these Actions:\n3 Increase Stability: Gain 1 stability. (*Adjust Action cost by current stability.)\n1 Reforms: Draw 2 Action Cards, each of any type, and keep one of them.\n1 War Taxes: Gain 1 unrest and ducats equal to your Deployed manpower. Exhaust 2 uses.",
+        "monarchPowerCost": 2,
+        "ducatCost": 2,
+        "uses": 3
     },
     {
         "id": "ADM-02-1",
@@ -30,49 +42,69 @@
         "monarchPowerCost": 2,
         "ducatCost": 3,
         "uses": 4,
-        "text": "Use in Areas where you Own all Provinces:\n1 Develop Province: Turn a Small [town] into a Large [town]. Exhaust 2 uses.\nX Integrate Area: Place a [core] token. (Cost = # of active [core]. Min. 1 [ducats].)\n1 Missionaries: Change an Area's Religion to match your State Religion."
+        "text": "Use in Areas where you Own all Provinces:\n1 Develop Province: Turn a Small town into a Large town. Exhaust 2 uses.\nX Integrate Area: Place a core token. (Cost = # of active core tokens. Min. 1 diplomatic power.)\n1 Missionaries: Change an Area's Religion to match your State Religion."
     },
     {
         "id": "ADM-02-2",
         "name": "Development",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Use in Areas where you Own all Provinces:\n1 Develop Province: Turn a Small town into a Large town. Exhaust 2 uses.\nX Integrate Area: Place a core token. (Cost = # of active core tokens. Min. 1 diplomatic power.)\n1 Missionaries: Change an Area's Religion to match your State Religion.",
+        "monarchPowerCost": 2,
+        "ducatCost": 3,
+        "uses": 4
     },
     {
         "id": "ADM-02-3",
         "name": "Development",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Use in Areas where you Own all Provinces:\n1 Develop Province: Turn a Small town into a Large town. Exhaust 2 uses.\nX Integrate Area: Place a core token. (Cost = # of active core tokens. Min. 1 diplomatic power.)\n1 Missionaries: Change an Area's Religion to match your State Religion.",
+        "monarchPowerCost": 2,
+        "ducatCost": 3,
+        "uses": 4
     },
     {
         "id": "ADM-02-4",
         "name": "Development",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Use in Areas where you Own all Provinces:\n1 Develop Province: Turn a Small town into a Large town. Exhaust 2 uses.\nX Integrate Area: Place a core token. (Cost = # of active core tokens. Min. 1 diplomatic power.)\n1 Missionaries: Change an Area's Religion to match your State Religion.",
+        "monarchPowerCost": 2,
+        "ducatCost": 3,
+        "uses": 4
     },
     {
         "id": "ADM-03-1",
         "name": "Exceptional Year",
         "type": "administrative",
         "monarchPowerCost": 2,
-        "text": "You may remove [unrest] from one of your [town] or [rebel_town].\n\nGain 9 [ducats].\n\nRequires: Administrative Skill Total (Ruler + Advisor) of at least 3."
+        "text": "You may remove unrest from one of your towns or vassals.\n\nGain 9 ducats.\n\nRequires: Administrative Skill Total (Ruler + Advisor) of at least 3."
     },
     {
         "id": "ADM-03-2",
         "name": "Exceptional Year",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "You may remove unrest from one of your towns or vassals.\n\nGain 9 ducats.\n\nRequires: Administrative Skill Total (Ruler + Advisor) of at least 3.",
+        "monarchPowerCost": 2
     },
     {
         "id": "ADM-03-3",
         "name": "Exceptional Year",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "You may remove unrest from one of your towns or vassals.\n\nGain 9 ducats.\n\nRequires: Administrative Skill Total (Ruler + Advisor) of at least 3.",
+        "monarchPowerCost": 2
     },
     {
         "id": "ADM-03-4",
         "name": "Exceptional Year",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "You may remove unrest from one of your towns or vassals.\n\nGain 9 ducats.\n\nRequires: Administrative Skill Total (Ruler + Advisor) of at least 3.",
+        "monarchPowerCost": 2
     },
     {
         "id": "ADM-03-5",
         "name": "Exceptional Year",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "You may remove unrest from one of your towns or vassals.\n\nGain 9 ducats.\n\nRequires: Administrative Skill Total (Ruler + Advisor) of at least 3.",
+        "monarchPowerCost": 2
     },
     {
         "id": "ADM-04-1",
@@ -80,27 +112,39 @@
         "type": "administrative",
         "monarchPowerCost": 2,
         "ducatCost": 3,
-        "text": "Add an Expanded Trade token to a Trade Node of your choice, or\n\nDevelop one of your Small [town] into a Large [town].\n\n* Costs 1 [ducats] less if you have a Development card in play."
+        "text": "Add an Expanded Trade token to a Trade Node of your choice, or\n\nDevelop one of your Small town into a Large town.\n\n* Costs 1 administrative power less if you have a Development card in play."
     },
     {
         "id": "ADM-04-2",
         "name": "Commercial Growth",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Add an Expanded Trade token to a Trade Node of your choice, or\n\nDevelop one of your Small town into a Large town.\n\n* Costs 1 administrative power less if you have a Development card in play.",
+        "monarchPowerCost": 2,
+        "ducatCost": 3
     },
     {
         "id": "ADM-04-3",
         "name": "Commercial Growth",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Add an Expanded Trade token to a Trade Node of your choice, or\n\nDevelop one of your Small town into a Large town.\n\n* Costs 1 administrative power less if you have a Development card in play.",
+        "monarchPowerCost": 2,
+        "ducatCost": 3
     },
     {
         "id": "ADM-04-4",
         "name": "Commercial Growth",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Add an Expanded Trade token to a Trade Node of your choice, or\n\nDevelop one of your Small town into a Large town.\n\n* Costs 1 administrative power less if you have a Development card in play.",
+        "monarchPowerCost": 2,
+        "ducatCost": 3
     },
     {
         "id": "ADM-04-5",
         "name": "Commercial Growth",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Add an Expanded Trade token to a Trade Node of your choice, or\n\nDevelop one of your Small town into a Large town.\n\n* Costs 1 administrative power less if you have a Development card in play.",
+        "monarchPowerCost": 2,
+        "ducatCost": 3
     },
     {
         "id": "ADM-05-1",
@@ -108,39 +152,52 @@
         "type": "administrative",
         "monarchPowerCost": 1,
         "ducatCost": 2,
-        "text": "Gain a number of [colonist] equal to your Colonial [town] + 1 (but maximum 4), or\n\nAppoint an Advisor from the top 5 discards of any Action deck at no additional cost, and/or discard an Action Card to draw a new Action Card of any type."
+        "text": "Gain a number of colonists equal to your Colonial claims + 1 (but maximum 4), or\n\nAppoint an Advisor from the top 5 discards of any Action deck at no additional cost, and/or discard an Action Card to draw a new Action Card of any type."
     },
     {
         "id": "ADM-05-2",
         "name": "Harbor Refugees",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Gain a number of colonists equal to your Colonial claims + 1 (but maximum 4), or\n\nAppoint an Advisor from the top 5 discards of any Action deck at no additional cost, and/or discard an Action Card to draw a new Action Card of any type.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2
     },
     {
         "id": "ADM-05-3",
         "name": "Harbor Refugees",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Gain a number of colonists equal to your Colonial claims + 1 (but maximum 4), or\n\nAppoint an Advisor from the top 5 discards of any Action deck at no additional cost, and/or discard an Action Card to draw a new Action Card of any type.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2
     },
     {
         "id": "ADM-05-4",
         "name": "Harbor Refugees",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Gain a number of colonists equal to your Colonial claims + 1 (but maximum 4), or\n\nAppoint an Advisor from the top 5 discards of any Action deck at no additional cost, and/or discard an Action Card to draw a new Action Card of any type.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2
     },
     {
         "id": "ADM-06-1",
         "name": "Increase Stability",
         "type": "administrative",
         "monarchPowerCost": 3,
-        "text": "Gain 1 [stability], and remove [unrest] from one of your [town] or [rebel_town].\n\n* The [ducats] cost of this card is modified by your current [administrative_power]."
+        "text": "Gain 1 stability, and remove unrest from one of your towns or vassals.\n\n* The administrative power cost of this card is modified by your current stability."
     },
     {
         "id": "ADM-06-2",
         "name": "Increase Stability",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Gain 1 stability, and remove unrest from one of your towns or vassals.\n\n* The administrative power cost of this card is modified by your current stability.",
+        "monarchPowerCost": 3
     },
     {
         "id": "ADM-06-3",
         "name": "Increase Stability",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Gain 1 stability, and remove unrest from one of your towns or vassals.\n\n* The administrative power cost of this card is modified by your current stability.",
+        "monarchPowerCost": 3
     },
     {
         "id": "ADM-07-1",
@@ -148,86 +205,116 @@
         "type": "administrative",
         "monarchPowerCost": 1,
         "ducatCost": 2,
-        "text": "In an Area where you Own all Provinces, change the Religion to match your State Religion, or\n\nAdd 2 [cube] in any Area matching your State Religion, or\n\nIf your State Religion is Catholic/Counter-Reformed, gain 1 [cardinal]."
+        "text": "In an Area where you Own all Provinces, change the Religion to match your State Religion, or\n\nAdd 2 influence in any Area matching your State Religion, or\n\nIf your State Religion is Catholic/Counter-Reformed, gain 1 cardinal."
     },
     {
         "id": "ADM-07-2",
         "name": "Man of the Church",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "In an Area where you Own all Provinces, change the Religion to match your State Religion, or\n\nAdd 2 influence in any Area matching your State Religion, or\n\nIf your State Religion is Catholic/Counter-Reformed, gain 1 cardinal.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2
     },
     {
         "id": "ADM-07-3",
         "name": "Man of the Church",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "In an Area where you Own all Provinces, change the Religion to match your State Religion, or\n\nAdd 2 influence in any Area matching your State Religion, or\n\nIf your State Religion is Catholic/Counter-Reformed, gain 1 cardinal.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2
     },
     {
         "id": "ADM-07-4",
         "name": "Man of the Church",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "In an Area where you Own all Provinces, change the Religion to match your State Religion, or\n\nAdd 2 influence in any Area matching your State Religion, or\n\nIf your State Religion is Catholic/Counter-Reformed, gain 1 cardinal.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2
     },
     {
         "id": "ADM-07-5",
         "name": "Man of the Church",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "In an Area where you Own all Provinces, change the Religion to match your State Religion, or\n\nAdd 2 influence in any Area matching your State Religion, or\n\nIf your State Religion is Catholic/Counter-Reformed, gain 1 cardinal.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2
     },
     {
         "id": "ADM-08-1",
         "name": "Revolutionary Ideas",
         "type": "administrative",
         "monarchPowerCost": 2,
-        "text": "Research an Idea at the cost of just 2 [administrative_power] (of matching type).\n\nScore 1 [prestige] extra, if this Idea has not yet been Researched by any Opponent.\n\nRequires: [stability] of 0 or more."
+        "text": "Research an Idea at the cost of just 2 monarch power (of matching type).\n\nScore 1 prestige extra, if this Idea has not yet been Researched by any Opponent.\n\nRequires: stability of 0 or more."
     },
     {
         "id": "ADM-08-2",
         "name": "Revolutionary Ideas",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Research an Idea at the cost of just 2 monarch power (of matching type).\n\nScore 1 prestige extra, if this Idea has not yet been Researched by any Opponent.\n\nRequires: stability of 0 or more.",
+        "monarchPowerCost": 2
     },
     {
         "id": "ADM-08-3",
         "name": "Revolutionary Ideas",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Research an Idea at the cost of just 2 monarch power (of matching type).\n\nScore 1 prestige extra, if this Idea has not yet been Researched by any Opponent.\n\nRequires: stability of 0 or more.",
+        "monarchPowerCost": 2
     },
     {
         "id": "ADM-08-4",
         "name": "Revolutionary Ideas",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Research an Idea at the cost of just 2 monarch power (of matching type).\n\nScore 1 prestige extra, if this Idea has not yet been Researched by any Opponent.\n\nRequires: stability of 0 or more.",
+        "monarchPowerCost": 2
     },
     {
         "id": "ADM-08-5",
         "name": "Revolutionary Ideas",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Research an Idea at the cost of just 2 monarch power (of matching type).\n\nScore 1 prestige extra, if this Idea has not yet been Researched by any Opponent.\n\nRequires: stability of 0 or more.",
+        "monarchPowerCost": 2
     },
     {
         "id": "ADM-08-6",
         "name": "Revolutionary Ideas",
-        "type": "administrative"
+        "type": "administrative",
+        "text": "Research an Idea at the cost of just 2 monarch power (of matching type).\n\nScore 1 prestige extra, if this Idea has not yet been Researched by any Opponent.\n\nRequires: stability of 0 or more.",
+        "monarchPowerCost": 2
     },
     {
         "id": "DIP-01-1",
         "name": "Counterespionage",
         "type": "diplomatic",
         "monarchPowerCost": 2,
-        "text": "Cancel the effect of a [covert_action] that targets your Realm or affects any of your tokens, or\n\nExhaust two uses on an active Spy Network.\n\n* Costs 1 [diplomatic_power] less if you have a Spy Network card in play."
+        "text": "Reaction: Cancel the effect of a covert action that targets your Realm or affects any of your tokens, or\n\nExhaust two uses on an active Spy Network.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play."
     },
     {
         "id": "DIP-01-2",
         "name": "Counterespionage",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Reaction: Cancel the effect of a covert action that targets your Realm or affects any of your tokens, or\n\nExhaust two uses on an active Spy Network.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 2
     },
     {
         "id": "DIP-01-3",
         "name": "Counterespionage",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Reaction: Cancel the effect of a covert action that targets your Realm or affects any of your tokens, or\n\nExhaust two uses on an active Spy Network.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 2
     },
     {
         "id": "DIP-01-4",
         "name": "Counterespionage",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Reaction: Cancel the effect of a covert action that targets your Realm or affects any of your tokens, or\n\nExhaust two uses on an active Spy Network.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 2
     },
     {
         "id": "DIP-01-5",
         "name": "Counterespionage",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Reaction: Cancel the effect of a covert action that targets your Realm or affects any of your tokens, or\n\nExhaust two uses on an active Spy Network.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 2
     },
     {
         "id": "DIP-02-1",
@@ -236,22 +323,34 @@
         "monarchPowerCost": 1,
         "ducatCost": 2,
         "uses": 4,
-        "text": "Enables these Actions:\n1 Letter of Marque: Place a [pirate], and optionally remove another [pirate].\n1 Press Gangs: Build up to 2 Ships per Port. Get 1 [ducats] off per 4 [ducats] spent.\n1 Navigators: Perform an Explore Action at no additional cost."
+        "text": "Enables these Actions:\n1 Letter of Marque: Place a pirate, and optionally remove another pirate.\n1 Press Gangs: Build up to 2 Ships per Port. Get 1 ducats off per 4 ducats spent.\n1 Navigators: Perform an Explore Action at no additional cost."
     },
     {
         "id": "DIP-02-2",
         "name": "Naval Traditions",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Enables these Actions:\n1 Letter of Marque: Place a pirate, and optionally remove another pirate.\n1 Press Gangs: Build up to 2 Ships per Port. Get 1 ducats off per 4 ducats spent.\n1 Navigators: Perform an Explore Action at no additional cost.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "DIP-02-3",
         "name": "Naval Traditions",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Enables these Actions:\n1 Letter of Marque: Place a pirate, and optionally remove another pirate.\n1 Press Gangs: Build up to 2 Ships per Port. Get 1 ducats off per 4 ducats spent.\n1 Navigators: Perform an Explore Action at no additional cost.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "DIP-02-4",
         "name": "Naval Traditions",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Enables these Actions:\n1 Letter of Marque: Place a pirate, and optionally remove another pirate.\n1 Press Gangs: Build up to 2 Ships per Port. Get 1 ducats off per 4 ducats spent.\n1 Navigators: Perform an Explore Action at no additional cost.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "DIP-03-1",
@@ -259,59 +358,82 @@
         "type": "diplomatic",
         "monarchPowerCost": 4,
         "ducatCost": 2,
-        "text": "Remove any 2 [cube] from target NPR, and add 2 of your own [cube].\n\nThen, if you and target NPR are both at Peace, and you now have the most [cube] in their Areas, you gain an [alliance] with target.\n\n* Costs 1 [diplomatic_power] less if you have a Spy Network card in play."
+        "text": "Remove any 2 influence from target NPR, and add 2 of your own influence.\n\nThen, if you and target NPR are both at Peace, and you now have the most influence in their Areas, you gain an alliance with target.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play."
     },
     {
         "id": "DIP-03-2",
         "name": "New Alliance",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Remove any 2 influence from target NPR, and add 2 of your own influence.\n\nThen, if you and target NPR are both at Peace, and you now have the most influence in their Areas, you gain an alliance with target.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 4,
+        "ducatCost": 2
     },
     {
         "id": "DIP-03-3",
         "name": "New Alliance",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Remove any 2 influence from target NPR, and add 2 of your own influence.\n\nThen, if you and target NPR are both at Peace, and you now have the most influence in their Areas, you gain an alliance with target.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 4,
+        "ducatCost": 2
     },
     {
         "id": "DIP-03-4",
         "name": "New Alliance",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Remove any 2 influence from target NPR, and add 2 of your own influence.\n\nThen, if you and target NPR are both at Peace, and you now have the most influence in their Areas, you gain an alliance with target.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 4,
+        "ducatCost": 2
     },
     {
         "id": "DIP-03-5",
         "name": "New Alliance",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Remove any 2 influence from target NPR, and add 2 of your own influence.\n\nThen, if you and target NPR are both at Peace, and you now have the most influence in their Areas, you gain an alliance with target.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 4,
+        "ducatCost": 2
     },
     {
         "id": "DIP-03-6",
         "name": "New Alliance",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Remove any 2 influence from target NPR, and add 2 of your own influence.\n\nThen, if you and target NPR are both at Peace, and you now have the most influence in their Areas, you gain an alliance with target.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 4,
+        "ducatCost": 2
     },
     {
         "id": "DIP-04-1",
         "name": "Royal Marriage",
         "type": "diplomatic",
         "monarchPowerCost": 1,
-        "text": "Place a [royal_marriage] on the Capital of an NPR or one of your Vassals.\n\nThe [royal_marriage] counts as 1 [cube] which cannot be discarded.\n\nRequires: 1 [cube] in one of the target Realm's Areas."
+        "text": "Place a royal marriage on the Capital of an NPR or one of your Vassals.\n\nThe royal marriage counts as 1 influence which cannot be discarded.\n\nRequires: 1 influence in one of the target Realm's Areas."
     },
     {
         "id": "DIP-04-2",
         "name": "Royal Marriage",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Place a royal marriage on the Capital of an NPR or one of your Vassals.\n\nThe royal marriage counts as 1 influence which cannot be discarded.\n\nRequires: 1 influence in one of the target Realm's Areas.",
+        "monarchPowerCost": 1
     },
     {
         "id": "DIP-04-3",
         "name": "Royal Marriage",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Place a royal marriage on the Capital of an NPR or one of your Vassals.\n\nThe royal marriage counts as 1 influence which cannot be discarded.\n\nRequires: 1 influence in one of the target Realm's Areas.",
+        "monarchPowerCost": 1
     },
     {
         "id": "DIP-04-4",
         "name": "Royal Marriage",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Place a royal marriage on the Capital of an NPR or one of your Vassals.\n\nThe royal marriage counts as 1 influence which cannot be discarded.\n\nRequires: 1 influence in one of the target Realm's Areas.",
+        "monarchPowerCost": 1
     },
     {
         "id": "DIP-04-5",
         "name": "Royal Marriage",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Place a royal marriage on the Capital of an NPR or one of your Vassals.\n\nThe royal marriage counts as 1 influence which cannot be discarded.\n\nRequires: 1 influence in one of the target Realm's Areas.",
+        "monarchPowerCost": 1
     },
     {
         "id": "DIP-05-1",
@@ -320,87 +442,120 @@
         "monarchPowerCost": 1,
         "ducatCost": 2,
         "uses": 4,
-        "text": "Enables these Covert Actions:\n2 Support Rebels: Target Opponent must roll Rebel Dice for all [rebel_unit].\n2 Sow Discontent: Add 2 [unrest] to target Opponent's [town] or [rebel_town].\n2 Sabotage Reputation: Replace an Opponent [cube] for your own [cube].\n\n* Costs 1 [diplomatic_power] less if you have a Spy Network card in play."
+        "text": "Enables these Covert Actions:\n2 Support Rebels: Target Opponent must roll Rebel Dice for all unrest.\n2 Sow Discontent: Add 2 unrest to target Opponent's town or vassals.\n2 Sabotage Reputation: Replace an Opponent influence for your own influence."
     },
     {
         "id": "DIP-05-2",
         "name": "Spy Network",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Enables these Covert Actions:\n2 Support Rebels: Target Opponent must roll Rebel Dice for all unrest.\n2 Sow Discontent: Add 2 unrest to target Opponent's town or vassals.\n2 Sabotage Reputation: Replace an Opponent influence for your own influence.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "DIP-05-3",
         "name": "Spy Network",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Enables these Covert Actions:\n2 Support Rebels: Target Opponent must roll Rebel Dice for all unrest.\n2 Sow Discontent: Add 2 unrest to target Opponent's town or vassals.\n2 Sabotage Reputation: Replace an Opponent influence for your own influence.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "DIP-05-4",
         "name": "Spy Network",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Enables these Covert Actions:\n2 Support Rebels: Target Opponent must roll Rebel Dice for all unrest.\n2 Sow Discontent: Add 2 unrest to target Opponent's town or vassals.\n2 Sabotage Reputation: Replace an Opponent influence for your own influence.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "DIP-05-5",
         "name": "Spy Network",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Enables these Covert Actions:\n2 Support Rebels: Target Opponent must roll Rebel Dice for all unrest.\n2 Sow Discontent: Add 2 unrest to target Opponent's town or vassals.\n2 Sabotage Reputation: Replace an Opponent influence for your own influence.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "DIP-06-1",
         "name": "Study Technology",
         "type": "diplomatic",
         "monarchPowerCost": 3,
-        "text": "Target an Opponent adjacent to your Realm and Research one of their Ideas at the cost of just 1 [diplomatic_power] (of matching type). None of your Opponents gain any [prestige] for having the Idea before you.\n\n* Costs 1 [diplomatic_power] less if you have a Spy Network card in play."
+        "text": "Target an Opponent adjacent to your Realm and Research one of their Ideas at the cost of just 1 monarch power (of matching type). None of your Opponents gain any prestige for having the Idea before you.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play."
     },
     {
         "id": "DIP-06-2",
         "name": "Study Technology",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Target an Opponent adjacent to your Realm and Research one of their Ideas at the cost of just 1 monarch power (of matching type). None of your Opponents gain any prestige for having the Idea before you.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 3
     },
     {
         "id": "DIP-06-3",
         "name": "Study Technology",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Target an Opponent adjacent to your Realm and Research one of their Ideas at the cost of just 1 monarch power (of matching type). None of your Opponents gain any prestige for having the Idea before you.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 3
     },
     {
         "id": "DIP-06-4",
         "name": "Study Technology",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Target an Opponent adjacent to your Realm and Research one of their Ideas at the cost of just 1 monarch power (of matching type). None of your Opponents gain any prestige for having the Idea before you.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 3
     },
     {
         "id": "DIP-06-5",
         "name": "Study Technology",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Target an Opponent adjacent to your Realm and Research one of their Ideas at the cost of just 1 monarch power (of matching type). None of your Opponents gain any prestige for having the Idea before you.\n\n* Costs 1 diplomatic power less if you have a Spy Network card in play.",
+        "monarchPowerCost": 3
     },
     {
         "id": "DIP-07-1",
         "name": "Subjugate",
         "type": "diplomatic",
         "monarchPowerCost": 1,
-        "ducatCost": 2,
-        "text": "Discard [cube] from target NPR/Vassal equal to target's Base Tax plus any Opponent [cube] in target's Realm, to:\n• Vassalize your Ally (their Vassals may be included as targets), or\n• Annex your Vassal or 1 Tax Ally\n\nRequires: Both Realms are at Peace.\nWith [royal_marriage]: Your Base Tax > target's.\nW/o [royal_marriage]: Your Base Tax ≥ 2x target's."
+        "text": "Discard influence from target NPR/Vassal equal to target's Base Tax plus any Opponent influence in target's Realm, to:\n• Vassalize your Ally (their Vassals may be included as targets), or\n• Annex your Vassal or 1 Tax Ally\n\nRequires: Both Realms are at Peace.\nWith royal marriage: Your Base Tax > target's.\nW/o royal marriage: Your Base Tax ≥ 2x target's."
     },
     {
         "id": "DIP-07-2",
         "name": "Subjugate",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Discard influence from target NPR/Vassal equal to target's Base Tax plus any Opponent influence in target's Realm, to:\n• Vassalize your Ally (their Vassals may be included as targets), or\n• Annex your Vassal or 1 Tax Ally\n\nRequires: Both Realms are at Peace.\nWith royal marriage: Your Base Tax > target's.\nW/o royal marriage: Your Base Tax ≥ 2x target's.",
+        "monarchPowerCost": 1
     },
     {
         "id": "DIP-07-3",
         "name": "Subjugate",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Discard influence from target NPR/Vassal equal to target's Base Tax plus any Opponent influence in target's Realm, to:\n• Vassalize your Ally (their Vassals may be included as targets), or\n• Annex your Vassal or 1 Tax Ally\n\nRequires: Both Realms are at Peace.\nWith royal marriage: Your Base Tax > target's.\nW/o royal marriage: Your Base Tax ≥ 2x target's.",
+        "monarchPowerCost": 1
     },
     {
         "id": "DIP-07-4",
         "name": "Subjugate",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Discard influence from target NPR/Vassal equal to target's Base Tax plus any Opponent influence in target's Realm, to:\n• Vassalize your Ally (their Vassals may be included as targets), or\n• Annex your Vassal or 1 Tax Ally\n\nRequires: Both Realms are at Peace.\nWith royal marriage: Your Base Tax > target's.\nW/o royal marriage: Your Base Tax ≥ 2x target's.",
+        "monarchPowerCost": 1
     },
     {
         "id": "DIP-07-5",
         "name": "Subjugate",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Discard influence from target NPR/Vassal equal to target's Base Tax plus any Opponent influence in target's Realm, to:\n• Vassalize your Ally (their Vassals may be included as targets), or\n• Annex your Vassal or 1 Tax Ally\n\nRequires: Both Realms are at Peace.\nWith royal marriage: Your Base Tax > target's.\nW/o royal marriage: Your Base Tax ≥ 2x target's.",
+        "monarchPowerCost": 1
     },
     {
         "id": "DIP-07-6",
         "name": "Subjugate",
-        "type": "diplomatic"
+        "type": "diplomatic",
+        "text": "Discard influence from target NPR/Vassal equal to target's Base Tax plus any Opponent influence in target's Realm, to:\n• Vassalize your Ally (their Vassals may be included as targets), or\n• Annex your Vassal or 1 Tax Ally\n\nRequires: Both Realms are at Peace.\nWith royal marriage: Your Base Tax > target's.\nW/o royal marriage: Your Base Tax ≥ 2x target's.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-01-1",
@@ -412,46 +567,58 @@
     {
         "id": "MIL-01-2",
         "name": "Forced March",
-        "type": "military"
+        "type": "military",
+        "text": "Move an Army up to 4 spaces.\n\nMoving into a Hostile or Distant Area, or across a mountain border, each costs 1 extra space. Movement must end if a Battle is triggered.\n\nThe Army may not contain more Artillery Units than Cavalry Units.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-01-3",
         "name": "Forced March",
-        "type": "military"
+        "type": "military",
+        "text": "Move an Army up to 4 spaces.\n\nMoving into a Hostile or Distant Area, or across a mountain border, each costs 1 extra space. Movement must end if a Battle is triggered.\n\nThe Army may not contain more Artillery Units than Cavalry Units.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-01-4",
         "name": "Forced March",
-        "type": "military"
+        "type": "military",
+        "text": "Move an Army up to 4 spaces.\n\nMoving into a Hostile or Distant Area, or across a mountain border, each costs 1 extra space. Movement must end if a Battle is triggered.\n\nThe Army may not contain more Artillery Units than Cavalry Units.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-02-1",
         "name": "Inspired Leadership",
         "type": "military",
         "monarchPowerCost": 1,
-        "text": "Use in any Land Battle to gain:\n2 [infantry] and 1 [cavalry]\n\nYou may add 1 [military_power] to your General to re-roll up to 3 Battle Dice.\n\nRequires: Presence of a General."
+        "text": "Use in any Land Battle to gain:\n2 infantry dice and 1 cavalry die\n\nYou may add 1 ill-health token to your General to re-roll up to 3 Battle Dice.\n\nRequires: Presence of a General."
     },
     {
         "id": "MIL-02-2",
         "name": "Inspired Leadership",
-        "type": "military"
+        "type": "military",
+        "text": "Use in any Land Battle to gain:\n2 infantry dice and 1 cavalry die\n\nYou may add 1 ill-health token to your General to re-roll up to 3 Battle Dice.\n\nRequires: Presence of a General.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-03-1",
         "name": "Logistics Master",
         "type": "military",
         "monarchPowerCost": 1,
-        "text": "Activate 2 of your Armies on your Turn, and resolve Battles after completing all movement (ignore any mountain border limits for these moves), or\n\nTake a Recruit Action (at no extra [military_power] cost) where you may use up to 3 Units from Exhausted [manpower]."
+        "text": "Activate 2 of your Armies on your Turn, and resolve Battles after completing all movement (ignore any mountain border limits for these moves), or\n\nTake a Recruit Action (at no extra military power cost) where you may use up to 3 Units from Exhausted manpower."
     },
     {
         "id": "MIL-03-2",
         "name": "Logistics Master",
-        "type": "military"
+        "type": "military",
+        "text": "Activate 2 of your Armies on your Turn, and resolve Battles after completing all movement (ignore any mountain border limits for these moves), or\n\nTake a Recruit Action (at no extra military power cost) where you may use up to 3 Units from Exhausted manpower.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-03-3",
         "name": "Logistics Master",
-        "type": "military"
+        "type": "military",
+        "text": "Activate 2 of your Armies on your Turn, and resolve Battles after completing all movement (ignore any mountain border limits for these moves), or\n\nTake a Recruit Action (at no extra military power cost) where you may use up to 3 Units from Exhausted manpower.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-04-1",
@@ -464,12 +631,18 @@
     {
         "id": "MIL-04-2",
         "name": "Mercenaries",
-        "type": "military"
+        "type": "military",
+        "text": "Immediately place 3 Mercenary Infantry Units in a preexisting or newly formed Army, in one of your Areas.\n\nMay be played as a Reaction, or as a Minor Action on your Turn, but not in between Battle Rounds.",
+        "monarchPowerCost": 1,
+        "ducatCost": 7
     },
     {
         "id": "MIL-04-3",
         "name": "Mercenaries",
-        "type": "military"
+        "type": "military",
+        "text": "Immediately place 3 Mercenary Infantry Units in a preexisting or newly formed Army, in one of your Areas.\n\nMay be played as a Reaction, or as a Minor Action on your Turn, but not in between Battle Rounds.",
+        "monarchPowerCost": 1,
+        "ducatCost": 7
     },
     {
         "id": "MIL-05-1",
@@ -478,22 +651,34 @@
         "monarchPowerCost": 1,
         "ducatCost": 2,
         "uses": 4,
-        "text": "Lose 1 [stability]. Enables these Actions:\n1 Innovatory Tactics: Gain 4 Battle Dice of your choice in a Land Battle.\n2 Military Innovation: Research any Military Idea in play. Exhaust 2 uses.\n1 Increase Manpower: Refresh 6 [manpower], and permanently gain 1 [manpower]."
+        "text": "Lose 1 stability. Enables these Actions:\n1 Innovatory Tactics: Gain 4 Battle Dice of your choice in a Land Battle.\n2 Military Innovation: Research any Military Idea in play. Exhaust 2 uses.\n1 Increase Manpower: Refresh 6 manpower, and permanently gain 1 manpower."
     },
     {
         "id": "MIL-05-2",
         "name": "Military Reforms",
-        "type": "military"
+        "type": "military",
+        "text": "Lose 1 stability. Enables these Actions:\n1 Innovatory Tactics: Gain 4 Battle Dice of your choice in a Land Battle.\n2 Military Innovation: Research any Military Idea in play. Exhaust 2 uses.\n1 Increase Manpower: Refresh 6 manpower, and permanently gain 1 manpower.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "MIL-05-3",
         "name": "Military Reforms",
-        "type": "military"
+        "type": "military",
+        "text": "Lose 1 stability. Enables these Actions:\n1 Innovatory Tactics: Gain 4 Battle Dice of your choice in a Land Battle.\n2 Military Innovation: Research any Military Idea in play. Exhaust 2 uses.\n1 Increase Manpower: Refresh 6 manpower, and permanently gain 1 manpower.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "MIL-05-4",
         "name": "Military Reforms",
-        "type": "military"
+        "type": "military",
+        "text": "Lose 1 stability. Enables these Actions:\n1 Innovatory Tactics: Gain 4 Battle Dice of your choice in a Land Battle.\n2 Military Innovation: Research any Military Idea in play. Exhaust 2 uses.\n1 Increase Manpower: Refresh 6 manpower, and permanently gain 1 manpower.",
+        "monarchPowerCost": 1,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "MIL-06-1",
@@ -507,34 +692,50 @@
     {
         "id": "MIL-06-2",
         "name": "Military Traditions",
-        "type": "military"
+        "type": "military",
+        "text": "Enables these Actions:\n1 Superior Cavalry: Turn 2 of your Battle Dice results into Cavalry hits.\n1 Veterans: Your Enemy must remove 2 Battle Dice before a Battle roll.\n1 Military Education: Pick and assign any General from the discards. Exhaust 2 uses.",
+        "monarchPowerCost": 2,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "MIL-06-3",
         "name": "Military Traditions",
-        "type": "military"
+        "type": "military",
+        "text": "Enables these Actions:\n1 Superior Cavalry: Turn 2 of your Battle Dice results into Cavalry hits.\n1 Veterans: Your Enemy must remove 2 Battle Dice before a Battle roll.\n1 Military Education: Pick and assign any General from the discards. Exhaust 2 uses.",
+        "monarchPowerCost": 2,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "MIL-06-4",
         "name": "Military Traditions",
-        "type": "military"
+        "type": "military",
+        "text": "Enables these Actions:\n1 Superior Cavalry: Turn 2 of your Battle Dice results into Cavalry hits.\n1 Veterans: Your Enemy must remove 2 Battle Dice before a Battle roll.\n1 Military Education: Pick and assign any General from the discards. Exhaust 2 uses.",
+        "monarchPowerCost": 2,
+        "ducatCost": 2,
+        "uses": 4
     },
     {
         "id": "MIL-07-1",
         "name": "Naval Maneuver",
         "type": "military",
         "monarchPowerCost": 1,
-        "text": "Use in any Naval Battle to gain:\n2 [ship]\n\nor move a Ship/Fleet up to 3 spaces, avoiding any Naval Battles in Sea Zones you pass through."
+        "text": "Use in any Naval Battle to gain:\n2 artillery dice\n\nor move a Ship/Fleet up to 3 spaces, avoiding any Naval Battles in Sea Zones you pass through."
     },
     {
         "id": "MIL-07-2",
         "name": "Naval Maneuver",
-        "type": "military"
+        "type": "military",
+        "text": "Use in any Naval Battle to gain:\n2 artillery dice\n\nor move a Ship/Fleet up to 3 spaces, avoiding any Naval Battles in Sea Zones you pass through.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-07-3",
         "name": "Naval Maneuver",
-        "type": "military"
+        "type": "military",
+        "text": "Use in any Naval Battle to gain:\n2 artillery dice\n\nor move a Ship/Fleet up to 3 spaces, avoiding any Naval Battles in Sea Zones you pass through.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-08-1",
@@ -546,67 +747,85 @@
     {
         "id": "MIL-08-2",
         "name": "One Step Ahead",
-        "type": "military"
+        "type": "military",
+        "text": "Move an Army/Fleet out of an Area/Sea Zone where you are being attacked, and into an adjacent non-Hostile Area/Sea Zone or a Friendly Port, or\n\nMove an Army/Fleet to intercept an Enemy as it enters an adjacent Friendly or Neutral Area/Sea Zone.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-08-3",
         "name": "One Step Ahead",
-        "type": "military"
+        "type": "military",
+        "text": "Move an Army/Fleet out of an Area/Sea Zone where you are being attacked, and into an adjacent non-Hostile Area/Sea Zone or a Friendly Port, or\n\nMove an Army/Fleet to intercept an Enemy as it enters an adjacent Friendly or Neutral Area/Sea Zone.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-08-4",
         "name": "One Step Ahead",
-        "type": "military"
+        "type": "military",
+        "text": "Move an Army/Fleet out of an Area/Sea Zone where you are being attacked, and into an adjacent non-Hostile Area/Sea Zone or a Friendly Port, or\n\nMove an Army/Fleet to intercept an Enemy as it enters an adjacent Friendly or Neutral Area/Sea Zone.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-09-1",
         "name": "Siege Assault",
         "type": "military",
         "monarchPowerCost": 1,
-        "text": "Play on your Turn: Pick an Army in a Hostile Area to immediately Siege Provinces with a Tax Value up to its Siege Strength (at no extra [military_power] cost).\n\nRoll Artillery Dice equal to the Tax Value of all Sieged Provinces, and take a Casualty for each [artillery] result. Sieges fail if no Units remain."
+        "text": "Play on your Turn: Pick an Army in a Hostile Area to immediately Siege Provinces with a Tax Value up to its Siege Strength (at no extra military power cost).\n\nRoll Artillery Dice equal to the Tax Value of all Sieged Provinces, and take a Casualty for each artillery result. Sieges fail if no Units remain."
     },
     {
         "id": "MIL-09-2",
         "name": "Siege Assault",
-        "type": "military"
+        "type": "military",
+        "text": "Play on your Turn: Pick an Army in a Hostile Area to immediately Siege Provinces with a Tax Value up to its Siege Strength (at no extra military power cost).\n\nRoll Artillery Dice equal to the Tax Value of all Sieged Provinces, and take a Casualty for each artillery result. Sieges fail if no Units remain.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-09-3",
         "name": "Siege Assault",
-        "type": "military"
+        "type": "military",
+        "text": "Play on your Turn: Pick an Army in a Hostile Area to immediately Siege Provinces with a Tax Value up to its Siege Strength (at no extra military power cost).\n\nRoll Artillery Dice equal to the Tax Value of all Sieged Provinces, and take a Casualty for each artillery result. Sieges fail if no Units remain.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-10-1",
         "name": "Superior Tactics",
         "type": "military",
         "monarchPowerCost": 1,
-        "text": "Use in any Battle to gain:\n3 Battle Dice\n\nor take a Recruit Action (at no extra [military_power] cost) where you may use up to 3 Units from your Exhausted [manpower]."
+        "text": "Use in any Battle to gain:\n3 Battle Dice\n\nor take a Recruit Action (at no extra military power cost) where you may use up to 3 Units from your Exhausted manpower."
     },
     {
         "id": "MIL-10-2",
         "name": "Superior Tactics",
-        "type": "military"
+        "type": "military",
+        "text": "Use in any Battle to gain:\n3 Battle Dice\n\nor take a Recruit Action (at no extra military power cost) where you may use up to 3 Units from your Exhausted manpower.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-11-1",
         "name": "Tactical Retreat",
         "type": "military",
         "monarchPowerCost": 1,
-        "text": "Play during Step 6 of a Battle:\nRegain a Unit lost as a Casualty in this Battle Round and Retreat to an adjacent non-Hostile space (or Friendly Port) without suffering an additional Casualty, and/or\n\nRemove 1 [ill_health] sustained by your General/Admiral in this Battle."
+        "text": "Play during Step 6 of a Battle:\nRegain a Unit lost as a Casualty in this Battle Round and Retreat to an adjacent non-Hostile space (or Friendly Port) without suffering an additional Casualty, and/or\n\nRemove 1 ill health sustained by your General/Admiral in this Battle."
     },
     {
         "id": "MIL-11-2",
         "name": "Tactical Retreat",
-        "type": "military"
+        "type": "military",
+        "text": "Play during Step 6 of a Battle:\nRegain a Unit lost as a Casualty in this Battle Round and Retreat to an adjacent non-Hostile space (or Friendly Port) without suffering an additional Casualty, and/or\n\nRemove 1 ill health sustained by your General/Admiral in this Battle.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-11-3",
         "name": "Tactical Retreat",
-        "type": "military"
+        "type": "military",
+        "text": "Play during Step 6 of a Battle:\nRegain a Unit lost as a Casualty in this Battle Round and Retreat to an adjacent non-Hostile space (or Friendly Port) without suffering an additional Casualty, and/or\n\nRemove 1 ill health sustained by your General/Admiral in this Battle.",
+        "monarchPowerCost": 1
     },
     {
         "id": "MIL-11-4",
         "name": "Tactical Retreat",
-        "type": "military"
+        "type": "military",
+        "text": "Play during Step 6 of a Battle:\nRegain a Unit lost as a Casualty in this Battle Round and Retreat to an adjacent non-Hostile space (or Friendly Port) without suffering an additional Casualty, and/or\n\nRemove 1 ill health sustained by your General/Admiral in this Battle.",
+        "monarchPowerCost": 1
     }
 ]
