@@ -1,15 +1,28 @@
 package ootie.service.cleanup;
 
+import java.awt.image.BufferedImage;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
+
+import net.dv8tion.jda.api.components.buttons.Button;
+import net.dv8tion.jda.api.entities.channel.concrete.ThreadChannel;
+import net.dv8tion.jda.api.events.interaction.component.ButtonInteractionEvent;
+import ootie.ResourceHelper;
+import ootie.discord.buttons.Buttons;
+import ootie.discord.routing.ButtonHandler;
 import ootie.game.Army;
 import ootie.game.Game;
 import ootie.game.Player;
+import ootie.helpers.Helper;
+import ootie.image.ImageHelper;
 import ootie.image.Mapper;
 import ootie.message.MessageHelper;
+import ootie.model.ActionCardModel;
 import ootie.service.action.administrative.ColonizeService;
 import ootie.service.drawCardsPhase.DrawCardsPhaseService;
 import ootie.service.finalscoring.FinalScoringService;
+import ootie.service.image.FileUploadService;
 
 public class CleanupService {
 
@@ -46,8 +59,10 @@ public class CleanupService {
             }
         }
         game.setPassOrder(new ArrayList<>());
-        // TODO: Force discard down to 5 ACs
+        promptPlayersToDiscard(game);
+    }
 
+    public static void remainingCleanup(Game game) {
         if (game.getEventDeckForCurrentAge().isEmpty()) {
             EndofAgeRoutineService.endOfAgeRoutine(game);
         } else {
@@ -57,6 +72,104 @@ public class CleanupService {
                 FinalScoringService.doFinalScoring(game);
             }
         }
+    }
+
+    private static void promptPlayersToDiscard(Game game) {
+        boolean hasPlayerOverLimit = false;
+        for (Player player : game.getGamePlayers()) {
+            if (player.getActionCards().size() > 5) {
+                promptPlayerToDiscard(game, player);
+                hasPlayerOverLimit = true;
+            }
+        }
+        if (!hasPlayerOverLimit) {
+            remainingCleanup(game);
+        }
+    }
+
+    private static void promptPlayerToDiscard(Game game, Player player) {
+        List<Button> buttons = new ArrayList<>();
+        for (String actionCardId : player.getActionCards().stream().limit(24).toList()) {
+            ActionCardModel actionCard = Mapper.getActionCards().get(actionCardId);
+            if (actionCard == null) {
+                throw new IllegalStateException("Unknown action card in hand: " + actionCardId);
+            }
+            buttons.add(Buttons.red(
+                    player.getRealmCheckerPrefix() + "cleanupDiscardActionCard~" + actionCardId,
+                    actionCard.getNameRepresentation()));
+        }
+        ThreadChannel cardsInfoThread = player.getCardsInfoThread();
+        if (cardsInfoThread == null) {
+            throw new IllegalStateException("Could not find or create Cards Info thread for " + player.getRealm());
+        }
+        MessageHelper.sendMessageToChannel(
+                cardsInfoThread,
+                player.getRepresentation(true) + " must discard down to 5 Action Cards. Choose one to discard.",
+                buttons);
+        MessageHelper.sendMessageToChannel(
+                game.getActionsChannel(),
+                player.getRepresentation(false)
+                        + " must discard down to 5 Action Cards. They have been prompted to do so in their cards info.",
+                buttons);
+    }
+
+    @ButtonHandler("cleanupDiscardActionCard~")
+    public static void discardActionCard(Game game, Player player, ButtonInteractionEvent event, String buttonID) {
+        String actionCardId = buttonID.substring("cleanupDiscardActionCard~".length());
+        ActionCardModel actionCard = Mapper.getActionCards().get(actionCardId);
+        if (actionCard == null) {
+            throw new IllegalArgumentException("Unknown Action Card: " + actionCardId);
+        }
+        String imagePath = ResourceHelper.getInstance().getCharacterFile(actionCardId);
+        if (imagePath == null) {
+            throw new IllegalStateException("Could not find image for Action Card: " + actionCardId);
+        }
+        BufferedImage cardImage = ImageHelper.read(imagePath);
+        if (cardImage == null) {
+            throw new IllegalStateException("Could not load image for Action Card: " + actionCardId);
+        }
+        var imageUpload = FileUploadService.createFileUpload(cardImage, actionCardId);
+        if (imageUpload == null) {
+            throw new IllegalStateException("Could not create image upload for Action Card: " + actionCardId);
+        }
+
+        boolean stillOverLimit;
+        boolean allPlayersWithinLimit = false;
+        discardActionCard(game, player, actionCardId);
+        MessageHelper.sendMessageWithFile(
+                game.getActionsChannel(),
+                imageUpload.setDescription(actionCard.getName()),
+                player.getRepresentation(false) + " discarded " + actionCard.getNameRepresentation() + ".",
+                false,
+                false);
+        stillOverLimit = player.getActionCards().size() > 5;
+        allPlayersWithinLimit = !stillOverLimit
+                && game.getGamePlayers().stream()
+                        .noneMatch(gamePlayer -> gamePlayer.getActionCards().size() > 5);
+        Helper.deleteButtons(event);
+        if (stillOverLimit) {
+            promptPlayerToDiscard(game, player);
+        } else if (allPlayersWithinLimit) {
+            remainingCleanup(game);
+        }
+    }
+
+    static void discardActionCard(Game game, Player player, String actionCardId) {
+        ActionCardModel actionCard = Mapper.getActionCards().get(actionCardId);
+        if (actionCard == null) {
+            throw new IllegalArgumentException("Unknown Action Card: " + actionCardId);
+        }
+        List<String> discardPile =
+                switch (actionCard.getType().toLowerCase(Locale.ROOT)) {
+                    case "admin", "administrative" -> game.getAdministrativeActionCardDeckDiscard();
+                    case "diplo", "diplomatic" -> game.getDiplomaticActionCardDeckDiscard();
+                    case "military" -> game.getMilitaryActionCardDeckDiscard();
+                    default -> throw new IllegalStateException("Invalid Action Card type: " + actionCard.getType());
+                };
+        if (!player.getActionCards().remove(actionCardId)) {
+            throw new IllegalStateException("Action Card is not in " + player.getRealm() + "'s hand: " + actionCardId);
+        }
+        discardPile.add(actionCardId);
     }
 
     public static boolean hasAnyPlayerTriggeredEndgame(Game game) {

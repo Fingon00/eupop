@@ -1,6 +1,7 @@
 package ootie.service.cleanup;
 
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
@@ -20,6 +21,7 @@ import ootie.message.MessageHelper;
 import ootie.model.IdeaModel;
 import ootie.model.MilestoneModel;
 import ootie.model.Source.ComponentSource;
+import ootie.service.drawCardsPhase.DrawCardsPhaseService;
 import ootie.service.finalscoring.FinalScoringService;
 import ootie.service.image.FileUploadService;
 
@@ -252,7 +254,157 @@ public class EndofAgeRoutineService {
         }
     }
 
-    public static void royalMarriageReturn(Game game) {}
+    public static void royalMarriageReturn(Game game) {
+        List<Player> turnOrder = getPlayersInTurnOrder(game);
+        for (Player player : turnOrder) {
+            if (!player.getRoyalMarriages().isEmpty()) {
+                player.scorePrestige(1, "having at least one Royal Marriage at the end of the age");
+            }
+        }
+        offerNextRoyalMarriageReturnChoice(game, turnOrder, 0);
+    }
+
+    private static void offerNextRoyalMarriageReturnChoice(Game game, List<Player> turnOrder, int startIndex) {
+        Player player = getNextRoyalMarriageReturnPlayer(turnOrder, startIndex);
+        if (player != null) {
+            List<Button> buttons = new ArrayList<>();
+            String buttonPrefix = player.getRealmCheckerPrefix();
+            for (String realm : getRoyalMarriageRemovalOptions(game, player)) {
+                buttons.add(
+                        Buttons.red(buttonPrefix + "royalMarriageRemove~" + realm, "Remove marriage with " + realm));
+            }
+            buttons.add(Buttons.gray(buttonPrefix + "royalMarriagePay", "Pay 2 Diplomatic Power"));
+            MessageHelper.sendMessageToChannel(
+                    player.getActionsChannel(),
+                    player.getRepresentation(true)
+                            + " must remove one Royal Marriage (an NPR marriage if possible) or pay 2 Diplomatic Power.",
+                    buttons);
+            return;
+        }
+
+        DrawCardsPhaseService.drawCardsPhase(game);
+    }
+
+    static Player getNextRoyalMarriageReturnPlayer(List<Player> turnOrder, int startIndex) {
+        for (int i = startIndex; i < turnOrder.size(); i++) {
+            Player player = turnOrder.get(i);
+            if (!player.isBot() && !player.getRoyalMarriages().isEmpty()) {
+                return player;
+            }
+        }
+        return null;
+    }
+
+    static List<Player> getPlayersInTurnOrder(Game game) {
+        List<Player> players = new ArrayList<>();
+        for (String realm : game.getPlayerOrder()) {
+            Player player = game.getPlayerByRealmOrColor(realm);
+            if (player != null && !players.contains(player)) {
+                players.add(player);
+            }
+        }
+        for (Player player : game.getGamePlayers()) {
+            if (!players.contains(player)) {
+                players.add(player);
+            }
+        }
+
+        for (int i = 0; i < players.size(); i++) {
+            if (players.get(i).isFirstPlayer()) {
+                Collections.rotate(players, -i);
+                break;
+            }
+        }
+        return players;
+    }
+
+    static List<String> getRoyalMarriageRemovalOptions(Game game, Player player) {
+        List<String> nprMarriages = player.getRoyalMarriages().stream()
+                .filter(realm -> game.getPlayerByRealmOrColor(realm) == null)
+                .toList();
+        return nprMarriages.isEmpty() ? new ArrayList<>(player.getRoyalMarriages()) : nprMarriages;
+    }
+
+    @ButtonHandler("royalMarriageRemove~")
+    public static void removeRoyalMarriage(Game game, Player player, ButtonInteractionEvent event, String buttonID) {
+        String[] parts = buttonID.split("~", 2);
+        if (parts.length != 2) {
+            MessageHelper.sendEphemeralMessageToEventChannel(event, "That Royal Marriage choice is invalid.");
+            return;
+        }
+        String realm = getRoyalMarriageRemovalOptions(game, player).stream()
+                .filter(option -> option.equalsIgnoreCase(parts[1]))
+                .findFirst()
+                .orElse(null);
+        if (realm == null) {
+            MessageHelper.sendEphemeralMessageToEventChannel(event, "That marriage is no longer available to remove.");
+            return;
+        }
+
+        Player counterpart = removeRoyalMarriageAndReciprocate(game, player, realm);
+        Helper.deleteButtons(event);
+        String message = player.getRepresentation() + " removed their Royal Marriage with " + realm + ".";
+        if (counterpart != null) {
+            message += " " + counterpart.getRepresentation() + " also lost the reciprocal Royal Marriage with "
+                    + player.getRealm() + ".";
+        }
+        MessageHelper.sendMessageToChannel(event.getMessageChannel(), message);
+        continueRoyalMarriageReturn(game, player);
+    }
+
+    @ButtonHandler("royalMarriagePay")
+    public static void payRoyalMarriagePenalty(Game game, Player player, ButtonInteractionEvent event) {
+        if (player.getRoyalMarriages().isEmpty()) {
+            Helper.deleteButtons(event);
+            MessageHelper.sendEphemeralMessageToEventChannel(
+                    event, "You have no Royal Marriages left to resolve, so no payment is required.");
+            return;
+        }
+        int previousPower = player.getDiploPower();
+        player.setDiploPower(previousPower - 2);
+        Helper.deleteButtons(event);
+        MessageHelper.sendMessageToChannel(
+                event.getMessageChannel(),
+                player.getRepresentation() + " paid 2 Diplomatic Power (" + previousPower + " -> "
+                        + player.getDiploPower() + ") to keep their Royal Marriages.");
+        continueRoyalMarriageReturn(game, player);
+    }
+
+    private static void continueRoyalMarriageReturn(Game game, Player player) {
+        List<Player> turnOrder = getPlayersInTurnOrder(game);
+        int currentIndex = -1;
+        for (int i = 0; i < turnOrder.size(); i++) {
+            if (turnOrder.get(i) == player) {
+                currentIndex = i;
+                break;
+            }
+        }
+        if (currentIndex < 0) {
+            throw new IllegalStateException("Royal Marriage player is not in the game's turn order.");
+        }
+        offerNextRoyalMarriageReturnChoice(game, turnOrder, currentIndex + 1);
+    }
+
+    static Player removeRoyalMarriageAndReciprocate(Game game, Player player, String realm) {
+        if (!removeOneRoyalMarriage(player, realm)) {
+            throw new IllegalStateException("Royal Marriage is no longer held by " + player.getRealm() + ": " + realm);
+        }
+        Player counterpart = game.getPlayerByRealmOrColor(realm);
+        if (counterpart != null && removeOneRoyalMarriage(counterpart, player.getRealm())) {
+            return counterpart;
+        }
+        return null;
+    }
+
+    private static boolean removeOneRoyalMarriage(Player player, String realm) {
+        for (int i = 0; i < player.getRoyalMarriages().size(); i++) {
+            if (player.getRoyalMarriages().get(i).equalsIgnoreCase(realm)) {
+                player.getRoyalMarriages().remove(i);
+                return true;
+            }
+        }
+        return false;
+    }
 
     public static void prepareEventDeck(Game game) {
         int eventsForAge = (game.getGamePlayers().size() + 1) * 4;
