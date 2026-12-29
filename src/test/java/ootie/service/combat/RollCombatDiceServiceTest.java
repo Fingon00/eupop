@@ -2,12 +2,14 @@ package ootie.service.combat;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.LinkedHashMap;
 import java.util.Map;
 import ootie.game.Game;
 import ootie.game.Player;
 import ootie.image.Mapper;
+import ootie.service.emoji.ApplicationEmojiService;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
@@ -19,6 +21,7 @@ class RollCombatDiceServiceTest {
     @BeforeAll
     static void initializeMapper() {
         Mapper.init();
+        ApplicationEmojiService.spoofEmojis();
         landArea = Mapper.getAreas().keySet().stream().findFirst().orElseThrow();
     }
 
@@ -30,6 +33,16 @@ class RollCombatDiceServiceTest {
         target.getArmy1().setAlliedCavalry(1);
         target.getArmy1().setMercenaryInfantry(1);
         target.getArmy1().setInfantry(1);
+
+        RollCombatDiceService.AutoAssignment preview =
+                RollCombatDiceService.planAutoAssignment(game, target, landArea, 2);
+
+        assertEquals(2, preview.assignedHits());
+        assertEquals(0, preview.remainingHits());
+        assertTrue(preview.summary().contains("Allied cavalry"));
+        assertTrue(preview.summary().contains("Mercenary infantry"));
+        assertEquals(1, target.getArmy1().getAlliedCavalry());
+        assertEquals(1, target.getArmy1().getMercenaryInfantry());
 
         RollCombatDiceService.AutoAssignment assignment =
                 RollCombatDiceService.autoAssignHits(game, target, landArea, 2);

@@ -2,7 +2,6 @@ package ootie.service.combat;
 
 import java.util.ArrayList;
 import java.util.Collections;
-import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ThreadLocalRandom;
@@ -24,6 +23,7 @@ import ootie.image.Mapper;
 import ootie.message.MessageHelper;
 import ootie.model.CharacterModel;
 import ootie.service.emoji.DiceEmojis;
+import ootie.service.emoji.MiscEmojis;
 
 public class RollCombatDiceService {
 
@@ -76,12 +76,21 @@ public class RollCombatDiceService {
             return;
         }
 
+        AutoAssignment preview = planAutoAssignment(game, target, area, hits);
         List<Button> buttons = List.of(
-                Buttons.green(combatButtonId(target, "combatAuto_", area, hits), "Auto-assign " + hits + " hit(s)"),
-                Buttons.blue(combatButtonId(target, "combatManual_", area, hits), "Assign manually"));
+                Buttons.green(
+                        combatButtonId(target, "combatAuto_", area, hits),
+                        "Auto-assign " + hits + " hit(s)",
+                        MiscEmojis.battle_action.toString()),
+                Buttons.blue(
+                        combatButtonId(target, "combatManual_", area, hits),
+                        "Assign manually",
+                        MiscEmojis.skull.toString()));
         MessageHelper.sendMessageToChannel(
                 game.getActionsChannel(),
-                target.getRepresentation() + " must assign " + hits + " combat hit(s) in " + area + ".",
+                target.getRepresentation() + " must assign " + hits + " combat hit(s) in " + area
+                        + ".\n**Auto-assign preview:** " + preview.summary()
+                        + unassignedHits(preview.remainingHits()),
                 buttons);
     }
 
@@ -151,7 +160,8 @@ public class RollCombatDiceService {
         List<Button> buttons = getAvailableCasualties(game, player, area).stream()
                 .map(casualty -> Buttons.red(
                         combatButtonId(player, "combatAssign_", area, hits) + "_" + casualty.id(),
-                        casualty.label() + " (" + casualty.count() + ")"))
+                        casualty.label() + " (" + casualty.count() + ")",
+                        casualtyEmoji(casualty.id())))
                 .toList();
         if (buttons.isEmpty()) {
             MessageHelper.sendMessageToChannel(
@@ -162,27 +172,98 @@ public class RollCombatDiceService {
     }
 
     static AutoAssignment autoAssignHits(Game game, Player target, String area, int hits) {
+        AutoAssignment planned = planAutoAssignment(game, target, area, hits);
+        List<PlannedCasualty> applied = new ArrayList<>();
         int hitsRemaining = hits;
-        Map<String, Integer> losses = new LinkedHashMap<>();
-        while (hitsRemaining > 0) {
-            Casualty casualty = getAvailableCasualties(game, target, area).stream()
-                    .findFirst()
-                    .orElse(null);
-            if (casualty == null || !applyCasualty(game, target, area, casualty.id())) {
-                break;
+        for (PlannedCasualty casualty : planned.assignments()) {
+            for (int i = 0; i < casualty.count(); i++) {
+                if (!applyCasualty(game, target, area, casualty.id())) {
+                    return createAutoAssignment(hitsRemaining, applied);
+                }
+                addPlannedCasualty(applied, casualty.id(), casualty.label());
+                hitsRemaining--;
             }
-            losses.merge(casualty.label(), 1, Integer::sum);
-            hitsRemaining--;
+        }
+        return createAutoAssignment(hitsRemaining, applied);
+    }
+
+    static AutoAssignment planAutoAssignment(Game game, Player target, String area, int hits) {
+        List<Casualty> candidates = getAvailableCasualties(game, target, area);
+        int startingDamagedHeavyShips = 0;
+        int newlyDamagedHeavyShips = 0;
+        if (target != null && !Mapper.getAreas().containsKey(area)) {
+            Fleet fleet = target.getFleet();
+            startingDamagedHeavyShips =
+                    Math.min(Math.max(0, fleet.getDamagedHeavyShips()), Math.max(0, fleet.getHeavyShips()));
+            if (candidates.stream().noneMatch(casualty -> "hx".equals(casualty.id()))) {
+                candidates.add(new Casualty("hx", "Destroy a damaged heavy ship", 0));
+            }
         }
 
-        String summary = losses.isEmpty()
+        int hitsRemaining = hits;
+        List<PlannedCasualty> assignments = new ArrayList<>();
+        for (Casualty candidate : candidates) {
+            int available = candidate.count();
+            if ("hx".equals(candidate.id()) && target != null) {
+                available = Math.min(
+                        Math.max(0, target.getFleet().getHeavyShips()),
+                        startingDamagedHeavyShips + newlyDamagedHeavyShips);
+            }
+            int amount = Math.min(available, hitsRemaining);
+            if (amount > 0) {
+                addPlannedCasualty(assignments, candidate.id(), candidate.label(), amount);
+                hitsRemaining -= amount;
+                if ("hd".equals(candidate.id())) {
+                    newlyDamagedHeavyShips += amount;
+                }
+            }
+        }
+        return createAutoAssignment(hitsRemaining, assignments);
+    }
+
+    private static AutoAssignment createAutoAssignment(int remainingHits, List<PlannedCasualty> assignments) {
+        int assignedHits = assignments.stream().mapToInt(PlannedCasualty::count).sum();
+        String summary = assignments.isEmpty()
                 ? "no units were available"
                 : String.join(
                         ", ",
-                        losses.entrySet().stream()
-                                .map(entry -> entry.getKey() + " x" + entry.getValue())
+                        assignments.stream()
+                                .map(assignment -> casualtyEmoji(assignment.id()) + " " + assignment.label() + " x"
+                                        + assignment.count())
                                 .toList());
-        return new AutoAssignment(hits - hitsRemaining, hitsRemaining, summary);
+        return new AutoAssignment(assignedHits, remainingHits, summary, assignments);
+    }
+
+    private static void addPlannedCasualty(List<PlannedCasualty> assignments, String casualtyId, String label) {
+        addPlannedCasualty(assignments, casualtyId, label, 1);
+    }
+
+    private static void addPlannedCasualty(
+            List<PlannedCasualty> assignments, String casualtyId, String label, int amount) {
+        for (int i = 0; i < assignments.size(); i++) {
+            PlannedCasualty current = assignments.get(i);
+            if (current.id().equals(casualtyId)) {
+                assignments.set(i, new PlannedCasualty(casualtyId, label, current.count() + amount));
+                return;
+            }
+        }
+        assignments.add(new PlannedCasualty(casualtyId, label, amount));
+    }
+
+    private static String casualtyEmoji(String casualtyId) {
+        return switch (casualtyId) {
+            case "rebel" -> MiscEmojis.rebel_unit.toString();
+            case "pirate" -> MiscEmojis.pirate.toString();
+            case "si" -> MiscEmojis.infantry.toString();
+            case "hd", "hx", "g", "fls", "ls" -> MiscEmojis.ship.toString();
+            default ->
+                switch (casualtyId.charAt(1)) {
+                    case 'i' -> MiscEmojis.infantry.toString();
+                    case 'c' -> MiscEmojis.cavalry.toString();
+                    case 'a' -> MiscEmojis.artillery.toString();
+                    default -> "";
+                };
+        };
     }
 
     private static List<Casualty> getAvailableCasualties(Game game, Player target, String area) {
@@ -459,7 +540,9 @@ public class RollCombatDiceService {
 
     private record CombatRequest(String area, int hits, String casualtyId) {}
 
-    record AutoAssignment(int assignedHits, int remainingHits, String summary) {}
+    record AutoAssignment(int assignedHits, int remainingHits, String summary, List<PlannedCasualty> assignments) {}
+
+    private record PlannedCasualty(String id, String label, int count) {}
 
     public static CharacterModel getLeaderForBattle(String realm, String area, Game game) {
         Player pr = game.getPlayerByRealmOrColor(realm);
