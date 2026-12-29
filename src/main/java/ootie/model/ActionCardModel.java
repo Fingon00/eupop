@@ -13,6 +13,11 @@ public class ActionCardModel implements ModelInterface, EmbeddableModel {
     private String name;
     private ComponentSource source = ComponentSource.base;
     private String type;
+    private String text;
+    private Integer monarchPowerCost;
+    private Integer ducatCost;
+
+    private Integer uses;
 
     @Override
     public boolean isValid() {
