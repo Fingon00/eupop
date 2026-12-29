@@ -8,6 +8,7 @@ import ootie.game.Player;
 import ootie.image.Mapper;
 import ootie.message.MessageHelper;
 import ootie.service.action.administrative.ColonizeService;
+import ootie.service.drawCardsPhase.DrawCardsPhaseService;
 import ootie.service.finalscoring.FinalScoringService;
 
 public class CleanupService {
@@ -50,7 +51,7 @@ public class CleanupService {
         if (game.getEventDeckForCurrentAge().isEmpty()) {
             endOfAgeRoutine(game);
         } else {
-
+            DrawCardsPhaseService.drawCardsPhase(game);
         }
     }
 
