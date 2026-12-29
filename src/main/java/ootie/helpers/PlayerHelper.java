@@ -8,7 +8,6 @@ import net.dv8tion.jda.api.utils.FileUpload;
 import ootie.ResourceHelper;
 import ootie.game.Army;
 import ootie.game.Fleet;
-import ootie.game.Game;
 import ootie.game.Player;
 import ootie.image.ImageHelper;
 import ootie.message.MessageHelper;
@@ -176,18 +175,6 @@ public class PlayerHelper {
         drawFleet(player, player.getFleet(), g, 1240);
         drawForceCharacters(player, g, color);
         return finalImage;
-    }
-
-    public static void drawActionCard(Player player, String type, Game game) {
-        if ("administrative".equalsIgnoreCase(type)) {
-            player.getActionCards().add(game.getAdministrativeActionCardDeck().removeFirst());
-        }
-        if ("military".equalsIgnoreCase(type)) {
-            player.getActionCards().add(game.getMilitaryActionCardDeck().removeFirst());
-        }
-        if ("diplomatic".equalsIgnoreCase(type)) {
-            player.getActionCards().add(game.getDiplomaticActionCardDeck().removeFirst());
-        }
     }
 
     public static void showActionCards(Player player) {

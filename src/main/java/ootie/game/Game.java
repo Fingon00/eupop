@@ -8,8 +8,10 @@ import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
+import java.util.stream.Collectors;
 import lombok.Getter;
 import lombok.Setter;
 import net.dv8tion.jda.api.entities.Guild;
@@ -20,6 +22,7 @@ import ootie.discord.JdaService;
 import ootie.helpers.Constants;
 import ootie.image.Mapper;
 import ootie.json.JsonMapperManager;
+import ootie.message.MessageHelper;
 import ootie.model.ActionCardModel;
 import ootie.model.ProvinceModel;
 import org.apache.commons.lang3.StringUtils;
@@ -579,6 +582,74 @@ public class Game extends GameProperties {
                     break;
             }
         }
+    }
+
+    public void drawActionCard(Player player, String type) {
+        if (type == null) {
+            throw new IllegalArgumentException("Action Card type cannot be null");
+        }
+
+        switch (type.toLowerCase(Locale.ROOT)) {
+            case "administrative" ->
+                drawFromActionCardDeck(
+                        player,
+                        "Administrative",
+                        getAdministrativeActionCardDeck(),
+                        getAdministrativeActionCardDeckDiscard());
+            case "military" ->
+                drawFromActionCardDeck(
+                        player, "Military", getMilitaryActionCardDeck(), getMilitaryActionCardDeckDiscard());
+            case "diplomatic" ->
+                drawFromActionCardDeck(
+                        player, "Diplomatic", getDiplomaticActionCardDeck(), getDiplomaticActionCardDeckDiscard());
+            default -> throw new IllegalArgumentException("Unknown Action Card type: " + type);
+        }
+    }
+
+    private void drawFromActionCardDeck(Player player, String type, List<String> deck, List<String> discardPile) {
+        if (deck.isEmpty()) {
+            if (discardPile.isEmpty()) {
+                throw new IllegalStateException(
+                        "Cannot draw an Action Card: the " + type + " deck and discard pile are empty.");
+            }
+
+            List<String> cardsToShuffle;
+            List<String> cardsLeftInDiscard;
+            if (discardPile.size() > 5) {
+                int firstTopDiscardIndex = discardPile.size() - 5;
+                cardsToShuffle = new ArrayList<>(discardPile.subList(0, firstTopDiscardIndex));
+                cardsLeftInDiscard = new ArrayList<>(discardPile.subList(firstTopDiscardIndex, discardPile.size()));
+            } else {
+                cardsToShuffle = new ArrayList<>(discardPile);
+                cardsLeftInDiscard = new ArrayList<>();
+            }
+
+            discardPile.clear();
+            discardPile.addAll(cardsLeftInDiscard);
+            Collections.shuffle(cardsToShuffle);
+            deck.addAll(cardsToShuffle);
+
+            String remainingDiscards = cardsLeftInDiscard.isEmpty()
+                    ? "No cards remain in the discard pile."
+                    : "These cards remain in the discard pile: "
+                            + cardsLeftInDiscard.stream()
+                                    .map(id -> {
+                                        ActionCardModel card =
+                                                Mapper.getActionCards().get(id);
+                                        if (card == null) {
+                                            throw new IllegalStateException(
+                                                    "Unknown Action Card in discard pile: " + id);
+                                        }
+                                        return card.getNameRepresentation();
+                                    })
+                                    .collect(Collectors.joining(", "))
+                            + ".";
+            MessageHelper.sendMessageToChannel(
+                    getActionsChannel(),
+                    "The " + type + " Action Card deck was empty and has been shuffled. " + remainingDiscards);
+        }
+
+        player.getActionCards().add(deck.removeFirst());
     }
 
     public void newGameSetup() {

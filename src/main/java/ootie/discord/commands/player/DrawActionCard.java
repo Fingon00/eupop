@@ -23,7 +23,7 @@ class DrawActionCard extends GameStateSubcommand {
         Game game = getGame();
         Player player = getPlayer();
         String type = event.getOption(Constants.AC_TYPE).getAsString();
-        PlayerHelper.drawActionCard(player, type, game);
+        game.drawActionCard(player, type);
         PlayerHelper.showActionCards(player);
     }
 }
