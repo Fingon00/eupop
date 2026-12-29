@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+
 import lombok.Getter;
 import lombok.Setter;
 
@@ -19,6 +20,7 @@ public class GameProperties {
     private String name;
     private String scenario;
     private boolean hasEnded;
+    private boolean usesDefyingDestiny;
     // Decks
     private List<String> diplomaticActionCardDeck = new ArrayList<>();
     private List<String> militaryActionCardDeck = new ArrayList<>();
