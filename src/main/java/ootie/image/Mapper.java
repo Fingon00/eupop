@@ -18,6 +18,7 @@ import ootie.model.CharacterModel;
 import ootie.model.EventModel;
 import ootie.model.IdeaModel;
 import ootie.model.MilestoneModel;
+import ootie.model.MissionModel;
 import ootie.model.ModelInterface;
 import ootie.model.PowerStruggleModel;
 import ootie.model.ProvinceModel;
@@ -42,6 +43,7 @@ public class Mapper {
     private static final Map<String, CharacterModel> characters = new HashMap<>();
     private static final Map<String, ActionCardModel> actionCards = new HashMap<>();
     private static final Map<String, IdeaModel> ideas = new HashMap<>();
+    private static final Map<String, MissionModel> missions = new HashMap<>();
     private static final Map<String, SetupCardModel> setupCards = new HashMap<>();
     private static final Map<String, TradeCardModel> tradeCards = new HashMap<>();
     private static final Map<String, BotCardModel> botCards = new HashMap<>();
@@ -69,6 +71,7 @@ public class Mapper {
         importJsonObjectsFromFolder("characters", characters, CharacterModel.class);
         importJsonObjectsFromFolder("actioncards", actionCards, ActionCardModel.class);
         importJsonObjectsFromFolder("ideas", ideas, IdeaModel.class);
+        importJsonObjectsFromFolder("missions", missions, MissionModel.class);
         importJsonObjectsFromFolder("setupcards", setupCards, SetupCardModel.class);
         importJsonObjectsFromFolder("tradecards", tradeCards, TradeCardModel.class);
         importJsonObjectsFromFolder("powerstruggles", powerStruggles, PowerStruggleModel.class);
@@ -124,6 +127,10 @@ public class Mapper {
 
     public static Map<String, IdeaModel> getIdeas() {
         return new HashMap<>(ideas);
+    }
+
+    public static Map<String, MissionModel> getMissions() {
+        return new HashMap<>(missions);
     }
 
     public static Map<String, AreaModel> getAreas() {

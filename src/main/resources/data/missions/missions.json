@@ -799,10 +799,10 @@
         "startingMission": false
     },
     {
-        "id": "Ottomans_1D",
+        "id": "Mamluks_1D",
         "name": "Control the Spice Trade",
         "code": "1D",
-        "realm": "Ottomans",
+        "realm": "Mamluks",
         "prestige": 2,
         "goal": "Occupy 2+ Trade Protection slots adjacent to the Indian Ocean Trade Node and 2+ Trade Protection slots adjacent to the Alexandria Trade Node.",
         "effect": "Gain 2 Trade Power.",
@@ -816,10 +816,10 @@
         "startingMission": true
     },
     {
-        "id": "Ottomans_2A",
+        "id": "Mamluks_2A",
         "name": "Pacify the Bedouins",
         "code": "2A",
-        "realm": "Ottomans",
+        "realm": "Mamluks",
         "prestige": 4,
         "goal": "Own or Vassalize 3+ of Hejaz, Najd, Yemen, and Hormuz.",
         "effect": "Gain 1 Military Power or 1 Light Ship in the Indian Ocean. You may pay 3 Military Power to Research the “Noble Knights” Idea.",
@@ -835,10 +835,10 @@
         "startingMission": false
     },
     {
-        "id": "Ottomans_2H",
+        "id": "Mamluks_2H",
         "name": "Charm the Beyliks",
         "code": "2H",
-        "realm": "Ottomans",
+        "realm": "Mamluks",
         "prestige": 2,
         "goal": "Either have 1+ Vassal token in Karaman or Kurdistan, or have an Alliance or Royal Marriage with 2+ different Non-Player Realms there.",
         "effect": "Gain 2 Influence in an Area adjacent to your Realm.",
@@ -853,10 +853,10 @@
         "startingMission": false
     },
     {
-        "id": "Ottomans_4O",
+        "id": "Mamluks_4O",
         "name": "Restore the Caliphate",
         "code": "4O",
-        "realm": "Ottomans",
+        "realm": "Mamluks",
         "prestige": 7,
         "goal": "Own or Vassalize 9+ Provinces in Northern Morocco, Algiers, Tunisia, Tripolitania, Kurdistan, or Iraq.",
         "effect": "Gain 2 Military Power and Stability in 2 of these Areas where you Own all Provinces.",
@@ -2101,7 +2101,8 @@
             "2B"
         ],
         "unlocks": [
-            "3D",
+            "2B",
+            "3E",
             "4C"
         ],
         "source": "base",
@@ -2135,9 +2136,7 @@
         "prerequisiteMissions": [
             "2D"
         ],
-        "unlocks": [
-            "4C"
-        ],
+        "unlocks": [],
         "source": "base",
         "startingMission": false
     },
@@ -2259,18 +2258,19 @@
         "startingMission": false
     },
     {
-        "id": "Russia_3B",
+        "id": "Russia_2C",
         "name": "Control the Volga",
-        "code": "3B",
+        "code": "2C",
         "realm": "Russia",
         "prestige": 5,
         "goal": "Own or Vassalize Provinces with a total Tax Value of 6 among Kazan, Volga, or any Provinces in SARATOV or ASTRAKHAN.",
         "effect": "Gain a Claim token in CRIMEA, Nogai, or Tyumen.",
         "prerequisiteMissions": [
-            "2C"
+            "1C"
         ],
         "unlocks": [
-            "3C"
+            "3C",
+            "3B"
         ],
         "source": "base",
         "startingMission": false
@@ -2287,7 +2287,10 @@
             "1A",
             "1C"
         ],
-        "unlocks": [],
+        "unlocks": [
+            "3C",
+            "3D"
+        ],
         "source": "base",
         "startingMission": false
     },
@@ -2714,7 +2717,8 @@
         "goal": "Own or Vassalize all Provinces in WALLACHIA & BULGARIA.",
         "effect": "Gain 3 Military Power.",
         "prerequisiteMissions": [
-            "2D"
+            "2D",
+            "3A"
         ],
         "unlocks": [
             "3E"
@@ -2764,7 +2768,7 @@
         "goal": "Own or Vassalize 3+ Provinces adjacent to SAXONY.",
         "effect": "Gain a total of 3 Influence cubes in any Areas within the HRE.",
         "prerequisiteMissions": [
-            "3A"
+            "3B"
         ],
         "unlocks": [],
         "source": "base",

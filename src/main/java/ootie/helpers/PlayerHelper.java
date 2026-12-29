@@ -8,9 +8,12 @@ import net.dv8tion.jda.api.utils.FileUpload;
 import ootie.ResourceHelper;
 import ootie.game.Army;
 import ootie.game.Fleet;
+import ootie.game.Game;
 import ootie.game.Player;
 import ootie.image.ImageHelper;
+import ootie.image.Mapper;
 import ootie.message.MessageHelper;
+import ootie.model.ActionCardModel;
 import ootie.service.image.FileUploadService;
 
 public class PlayerHelper {
@@ -207,6 +210,32 @@ public class PlayerHelper {
         BufferedImage cardImage = ImageHelper.read(ResourceHelper.getInstance().getCharacterFile(ac));
         FileUpload fileUpload = FileUploadService.createFileUpload(cardImage, "actioncard");
         MessageHelper.sendFileUploadToChannel(player.getActionsChannel(), fileUpload);
+    }
+
+    public static void announceActionCardDiscard(Game game, Player player, String actionCardId) {
+        ActionCardModel actionCard = Mapper.getActionCards().get(actionCardId);
+        if (actionCard == null) {
+            throw new IllegalArgumentException("Unknown Action Card: " + actionCardId);
+        }
+        String imagePath = ResourceHelper.getInstance().getCharacterFile(actionCardId);
+        if (imagePath == null) {
+            throw new IllegalStateException("Could not find image for Action Card: " + actionCardId);
+        }
+        BufferedImage cardImage = ImageHelper.read(imagePath);
+        if (cardImage == null) {
+            throw new IllegalStateException("Could not load image for Action Card: " + actionCardId);
+        }
+        FileUpload fileUpload = FileUploadService.createFileUpload(cardImage, actionCardId);
+        if (fileUpload == null) {
+            throw new IllegalStateException("Could not create image upload for Action Card: " + actionCardId);
+        }
+
+        MessageHelper.sendMessageWithFile(
+                game.getActionsChannel(),
+                fileUpload.setDescription(actionCard.getName()),
+                player.getRepresentation(false) + " discarded " + actionCard.getNameRepresentation() + ".",
+                false,
+                false);
     }
 
     public static void showMissions(Player player) {

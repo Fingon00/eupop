@@ -1,27 +1,24 @@
 package ootie.service.cleanup;
 
-import java.awt.image.BufferedImage;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 import net.dv8tion.jda.api.components.buttons.Button;
 import net.dv8tion.jda.api.entities.channel.concrete.ThreadChannel;
 import net.dv8tion.jda.api.events.interaction.component.ButtonInteractionEvent;
-import ootie.ResourceHelper;
 import ootie.discord.buttons.Buttons;
 import ootie.discord.routing.ButtonHandler;
 import ootie.game.Army;
 import ootie.game.Game;
 import ootie.game.Player;
 import ootie.helpers.Helper;
-import ootie.image.ImageHelper;
+import ootie.helpers.PlayerHelper;
 import ootie.image.Mapper;
 import ootie.message.MessageHelper;
 import ootie.model.ActionCardModel;
 import ootie.service.action.administrative.ColonizeService;
 import ootie.service.drawCardsPhase.DrawCardsPhaseService;
 import ootie.service.finalscoring.FinalScoringService;
-import ootie.service.image.FileUploadService;
 
 public class CleanupService {
 
@@ -35,6 +32,7 @@ public class CleanupService {
             addColonistsToPool(player);
             player.setChangedNatFocus(false);
             player.setUsedEvent(false);
+            player.setPassed(false);
             if (player.isBot()) {
                 player.setAlliances(new ArrayList<>());
             }
@@ -115,32 +113,10 @@ public class CleanupService {
     @ButtonHandler("cleanupDiscardActionCard~")
     public static void discardActionCard(Game game, Player player, ButtonInteractionEvent event, String buttonID) {
         String actionCardId = buttonID.substring("cleanupDiscardActionCard~".length());
-        ActionCardModel actionCard = Mapper.getActionCards().get(actionCardId);
-        if (actionCard == null) {
-            throw new IllegalArgumentException("Unknown Action Card: " + actionCardId);
-        }
-        String imagePath = ResourceHelper.getInstance().getCharacterFile(actionCardId);
-        if (imagePath == null) {
-            throw new IllegalStateException("Could not find image for Action Card: " + actionCardId);
-        }
-        BufferedImage cardImage = ImageHelper.read(imagePath);
-        if (cardImage == null) {
-            throw new IllegalStateException("Could not load image for Action Card: " + actionCardId);
-        }
-        var imageUpload = FileUploadService.createFileUpload(cardImage, actionCardId);
-        if (imageUpload == null) {
-            throw new IllegalStateException("Could not create image upload for Action Card: " + actionCardId);
-        }
-
         boolean stillOverLimit;
         boolean allPlayersWithinLimit = false;
         discardActionCard(game, player, actionCardId);
-        MessageHelper.sendMessageWithFile(
-                game.getActionsChannel(),
-                imageUpload.setDescription(actionCard.getName()),
-                player.getRepresentation(false) + " discarded " + actionCard.getNameRepresentation() + ".",
-                false,
-                false);
+        PlayerHelper.announceActionCardDiscard(game, player, actionCardId);
         stillOverLimit = player.getActionCards().size() > 5;
         allPlayersWithinLimit = !stillOverLimit
                 && game.getGamePlayers().stream()

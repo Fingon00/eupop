@@ -67,8 +67,13 @@ public class PlayerProperties {
     private List<String> coredAreas = new ArrayList<>();
     private List<String> botFocusCubes = new ArrayList<>();
     private List<String> actionCards = new ArrayList<>();
+    private List<String> actionCardsDrawnThisPhase = new ArrayList<>();
+    private boolean resolvedActionCardsThisPhase;
+    private List<String> completedMissions = new ArrayList<>();
     private List<String> missions = new ArrayList<>();
     private List<String> unusedMissions = new ArrayList<>();
+    private boolean resolvedMissionChoicesThisPhase;
+    private String missionToReplaceThisPhase;
     private List<String> ideas = new ArrayList<>();
     private List<String> botDeckDiscard = new ArrayList<>();
     private List<String> botDeck = new ArrayList<>();
