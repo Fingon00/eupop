@@ -15,10 +15,7 @@ public class PlayerProperties {
     private String realm;
     private String color;
     private String autoCompleteRepresentation;
-    // Channels & IDs
     private @Nullable String cardsInfoThreadID;
-    // State and settings
-    private boolean passed;
     private int ducats = 15;
     private int adminPower = 3;
     private int diploPower = 3;
@@ -41,6 +38,8 @@ public class PlayerProperties {
     private String militaryAdvisor;
     private String adminAdvisor;
     private String ruler;
+    private String botDifficulty = "Normal";
+    private String missionToReplaceThisPhase;
     private boolean isBot;
     private boolean isFirstPlayer;
     private boolean changedNatFocus;
@@ -48,7 +47,9 @@ public class PlayerProperties {
     private boolean defendingHRE;
     private boolean committedToCrusade;
     private boolean isExcommunicated;
-    private String botDifficulty = "Normal";
+    private boolean resolvedActionCardsThisPhase;
+    private boolean resolvedMissionChoicesThisPhase;
+    private boolean passed;
 
     // private Map<String, Integer> breakthroughTGs = new LinkedHashMap<>();
 
@@ -56,6 +57,7 @@ public class PlayerProperties {
     private List<String> alliances = new ArrayList<>();
     private List<String> truces = new ArrayList<>();
     private List<String> royalMarriages = new ArrayList<>();
+    private List<String> disputedSuccessions = new ArrayList<>();
     private List<String> claims = new ArrayList<>();
     private List<String> cbs = new ArrayList<>();
     private List<String> largeProvinces = new ArrayList<>();
@@ -68,16 +70,14 @@ public class PlayerProperties {
     private List<String> botFocusCubes = new ArrayList<>();
     private List<String> actionCards = new ArrayList<>();
     private List<String> actionCardsDrawnThisPhase = new ArrayList<>();
-    private boolean resolvedActionCardsThisPhase;
     private List<String> completedMissions = new ArrayList<>();
     private List<String> missions = new ArrayList<>();
     private List<String> unusedMissions = new ArrayList<>();
-    private boolean resolvedMissionChoicesThisPhase;
-    private String missionToReplaceThisPhase;
     private List<String> ideas = new ArrayList<>();
     private List<String> botDeckDiscard = new ArrayList<>();
     private List<String> botDeck = new ArrayList<>();
     private List<String> atWarWith = new ArrayList<>();
+    private List<String> casusBelli = new ArrayList<>();
     private List<String> singularInfantry = new ArrayList<>();
     private List<String> influence = new ArrayList<>();
     private List<String> completedMilestones = new ArrayList<>();

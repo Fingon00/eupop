@@ -147,6 +147,49 @@ public class Player extends PlayerProperties {
         MessageHelper.sendMessageToChannel(getCardsInfoThreadParentChannel(), announcement);
     }
 
+    public void loseStability() {
+        if (getStability() > -3) {
+            setStability(getStability() - 1);
+            MessageHelper.sendMessageToChannel(getActionsChannel(), getRepresentation() + " lost 1 stability. ");
+        } else {
+            if (getAdminPower() > 1) {
+                setAdminPower(getAdminPower() - 2);
+                MessageHelper.sendMessageToChannel(
+                        getActionsChannel(),
+                        getRepresentation() + " lost 2 administrative power instead of 1 stability. ");
+            } else {
+                int missingPower = 2;
+                if (getAdminPower() > 0) {
+                    setAdminPower(getAdminPower() - 1);
+                    MessageHelper.sendMessageToChannel(
+                            getActionsChannel(),
+                            getRepresentation() + " lost 1 administrative power instead of 1 stability. ");
+                    missingPower = 1;
+                }
+                for (int x = 0; x < missingPower; x++) {
+                    if (getMilitaryPower() > 0) {
+                        setMilitaryPower(getMilitaryPower() - 1);
+                        MessageHelper.sendMessageToChannel(
+                                getActionsChannel(),
+                                getRepresentation() + " lost 1 military power instead of 1 stability. ");
+                    } else {
+                        if (getDiploPower() > 0) {
+                            setDiploPower(getDiploPower() - 1);
+                            MessageHelper.sendMessageToChannel(
+                                    getActionsChannel(),
+                                    getRepresentation() + " lost 1 diplomatic power instead of 1 stability. ");
+                        } else {
+                            MessageHelper.sendMessageToChannel(
+                                    getActionsChannel(),
+                                    getRepresentation() + " ignores the loss of 1 stability due to nothing to lose. ");
+                            break;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
     public List<String> getCoreableAreas() {
         List<String> areas = new ArrayList<>();
         for (String province : getAllProvinces(false)) {

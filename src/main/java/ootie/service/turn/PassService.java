@@ -3,6 +3,7 @@ package ootie.service.turn;
 import ootie.game.Game;
 import ootie.game.Player;
 import ootie.message.MessageHelper;
+import ootie.service.peaceNrebels.PeaceNRebelsService;
 
 public class PassService {
 
@@ -15,7 +16,7 @@ public class PassService {
         if (nextPlayer != null) {
             TurnStartService.startTurn(nextPlayer, game);
         } else {
-            // TODO: Peace and rebels
+            PeaceNRebelsService.peaceNRebels(game);
         }
     }
 
