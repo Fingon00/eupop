@@ -158,7 +158,5 @@ public class PeaceNRebelsService {
         ReligiousDissentService.religiousDissent(game);
     }
 
-    public static void gainRemoveUnrest(Game game) {}
-
     public static void rollRebelDice(Game game) {}
 }

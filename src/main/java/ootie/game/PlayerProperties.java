@@ -51,6 +51,9 @@ public class PlayerProperties {
     private boolean resolvedMissionChoicesThisPhase;
     private boolean resolvedReligiousDissentThisPhase;
     private boolean resolvedVassalReligiousDissentThisPhase;
+    private boolean resolvedGainRemoveUnrestThisPhase;
+    private int gainRemoveUnrestAddRemainingThisPhase;
+    private int gainRemoveUnrestRemoveRemainingThisPhase;
     private boolean passed;
 
     // private Map<String, Integer> breakthroughTGs = new LinkedHashMap<>();

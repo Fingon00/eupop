@@ -320,6 +320,6 @@ public class ReligiousDissentService {
             }
             game.setStoredValue(RELIGIOUS_DISSENT_STAGE_KEY, "");
         }
-        PeaceNRebelsService.gainRemoveUnrest(game);
+        GainRemoveUnrestService.gainRemoveUnrest(game);
     }
 }
