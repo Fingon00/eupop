@@ -49,6 +49,8 @@ public class PlayerProperties {
     private boolean isExcommunicated;
     private boolean resolvedActionCardsThisPhase;
     private boolean resolvedMissionChoicesThisPhase;
+    private boolean resolvedReligiousDissentThisPhase;
+    private boolean resolvedVassalReligiousDissentThisPhase;
     private boolean passed;
 
     // private Map<String, Integer> breakthroughTGs = new LinkedHashMap<>();
@@ -58,6 +60,7 @@ public class PlayerProperties {
     private List<String> truces = new ArrayList<>();
     private List<String> royalMarriages = new ArrayList<>();
     private List<String> disputedSuccessions = new ArrayList<>();
+    private List<String> religiousDissentAreasToResolve = new ArrayList<>();
     private List<String> claims = new ArrayList<>();
     private List<String> cbs = new ArrayList<>();
     private List<String> largeProvinces = new ArrayList<>();
